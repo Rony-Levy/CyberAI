@@ -1,0 +1,52 @@
+[
+  {
+    "event_id": "evt-001",
+    "timestamp": "2026-12-20T02:11:04Z",
+    "source_ip": "185.220.101.4",
+    "user": "svc_deploy",
+    "hostname": "WIN-SRV-01",
+    "process": "lsass.exe",
+    "command_line": "",
+    "event_type": "failed_login"
+  },
+  {
+    "event_id": "evt-002",
+    "timestamp": "2026-12-20T02:11:12Z",
+    "source_ip": "185.220.101.4",
+    "user": "svc_deploy",
+    "hostname": "WIN-SRV-01",
+    "process": "lsass.exe",
+    "command_line": "",
+    "event_type": "failed_login"
+  },
+  {
+    "event_id": "evt-003",
+    "timestamp": "2026-12-20T02:11:20Z",
+    "source_ip": "185.220.101.4",
+    "user": "svc_deploy",
+    "hostname": "WIN-SRV-01",
+    "process": "lsass.exe",
+    "command_line": "",
+    "event_type": "failed_login"
+  },
+  {
+    "event_id": "evt-004",
+    "timestamp": "2026-12-20T02:12:45Z",
+    "source_ip": "185.220.101.4",
+    "user": "svc_deploy",
+    "hostname": "WIN-SRV-01",
+    "process": "explorer.exe",
+    "command_line": "",
+    "event_type": "successful_login"
+  },
+  {
+    "event_id": "evt-005",
+    "timestamp": "2026-12-20T02:13:10Z",
+    "source_ip": "185.220.101.4",
+    "user": "svc_deploy",
+    "hostname": "WIN-SRV-01",
+    "process": "powershell.exe",
+    "command_line": "powershell.exe -EncodedCommand SQBuAHYAbwBrAGUALQBXAGUAYgBSAGUAcQB1AGUAcwB0AA==",
+    "event_type": "process_creation"
+  }
+]

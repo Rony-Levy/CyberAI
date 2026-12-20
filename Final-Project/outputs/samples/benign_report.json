@@ -1,0 +1,27 @@
+{
+  "mode": "baseline_prototype",
+  "autonomous_containment_executed": false,
+  "classification": "benign",
+  "severity": "Low",
+  "risk_score": 0,
+  "mitre_techniques": [],
+  "event_count": 2,
+  "successful_logins": 1,
+  "suspicious_powershell_count": 0,
+  "threat_intelligence": [
+    {
+      "ip": "10.0.14.22",
+      "source": "simulated",
+      "abuse_confidence_score": 0,
+      "note": "Offline fixture score only. Unknown addresses contribute no points."
+    }
+  ],
+  "evidence": [
+    "No high-risk correlation rules triggered in baseline checks."
+  ],
+  "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+  "recommended_actions": [
+    "No containment required; log for routine baseline monitoring"
+  ],
+  "elapsed_seconds": 0.001
+}

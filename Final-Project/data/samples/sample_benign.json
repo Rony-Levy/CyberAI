@@ -1,0 +1,22 @@
+[
+  {
+    "event_id": "evt-101",
+    "timestamp": "2026-12-20T09:05:00Z",
+    "source_ip": "10.0.14.22",
+    "user": "admin_ops",
+    "hostname": "WIN-SRV-02",
+    "process": "explorer.exe",
+    "command_line": "",
+    "event_type": "successful_login"
+  },
+  {
+    "event_id": "evt-102",
+    "timestamp": "2026-12-20T09:15:00Z",
+    "source_ip": "10.0.14.22",
+    "user": "admin_ops",
+    "hostname": "WIN-SRV-02",
+    "process": "powershell.exe",
+    "command_line": "powershell.exe -File C:\\Scripts\\health_check.ps1",
+    "event_type": "process_creation"
+  }
+]

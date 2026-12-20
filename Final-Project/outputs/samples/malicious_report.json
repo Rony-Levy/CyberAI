@@ -1,0 +1,34 @@
+{
+  "mode": "baseline_prototype",
+  "autonomous_containment_executed": false,
+  "classification": "malicious",
+  "severity": "Critical",
+  "risk_score": 100,
+  "mitre_techniques": [
+    "T1059.001",
+    "T1078",
+    "T1110"
+  ],
+  "event_count": 5,
+  "successful_logins": 1,
+  "suspicious_powershell_count": 1,
+  "threat_intelligence": [
+    {
+      "ip": "185.220.101.4",
+      "source": "simulated",
+      "abuse_confidence_score": 78,
+      "note": "Offline fixture score only. Unknown addresses contribute no points."
+    }
+  ],
+  "evidence": [
+    "evt-003: repeated failed_login from 185.220.101.4 for svc_deploy",
+    "evt-004: off-hours successful_login after brute-force (2026-12-20T02:12:45Z)",
+    "evt-005: suspicious PowerShell command -> powershell.exe -EncodedCommand SQBuAHYAbwBrAGUALQBXAGUAYgBSAGUAcQB1AGUAcwB0AA=="
+  ],
+  "rationale": "Detected 3 MITRE technique(s) with max TI confidence 78; final remediation requires human-in-the-loop review.",
+  "recommended_actions": [
+    "Review source IP and consider containment with analyst approval",
+    "Inspect session logs and assess whether a credential reset is warranted"
+  ],
+  "elapsed_seconds": 0.001
+}
