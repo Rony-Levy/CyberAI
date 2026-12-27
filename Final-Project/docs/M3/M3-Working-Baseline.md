@@ -2,7 +2,7 @@
 
 **Rony Levy and Noa Cohen** · 20 December 2026
 
-[Setup guide](../../README.md) · [Python implementation](../../src/run_triage.py) · [Automated tests](../../tests/test_triage.py)
+[Project milestones](../../README.md#project-milestones) · [M3 notebook](../../notebooks/M3-Working-Baseline.ipynb) · [M4 integration](../M4/M4-AI-Integration.md) · [Setup guide](../../README.md#m3-setup) · [Python implementation](../../src/run_triage.py) · [Automated tests](../../tests/test_triage.py)
 
 ## 1. Project objective
 
@@ -22,7 +22,7 @@ From the repository root, run the following commands in a terminal where `python
 cd Final-Project
 python src/run_triage.py --input data/samples/sample_malicious.json --out outputs/run/malicious_report.json
 python src/run_triage.py --input data/samples/sample_benign.json --out outputs/run/benign_report.json
-python -m unittest discover -s tests -v
+python -m unittest discover -s tests -p "test_triage.py" -v
 python -m unittest discover -s checks -v
 ```
 
@@ -136,7 +136,7 @@ The remaining checks cover repeated detections, binary alert interpretation, net
 
 ### Benchmark protocol
 
-The two offline examples check reproducibility. Both matched the saved reports. The 36 combinations reuse sample events to test arithmetic. Neither set measures generalization. The full [M2 benchmark](../M2/M2-Architecture-and-Data.md) remains planned.
+The two offline examples check reproducibility. Both matched the saved reports. The 36 combinations reuse sample events to test arithmetic. Neither set measures generalization. M4 ran the [M2 benchmark](../M2/M2-Architecture-and-Data.md) and reports [the comparison](../M4/M4-AI-Integration.md#evaluation-protocol-and-results). The protocol below records the plan at M3.
 
 1. Freeze the rules before evaluation. Keep labels outside the inputs. Run each held-out scenario as one independent batch. Record the revision, mode, elapsed time, raw classification, score, evidence and techniques.
 2. Use 35 malicious cases (15 brute force, 10 compromise, 10 PowerShell) and 25 benign cases. Count `suspicious` and `malicious` as alerts. A true positive (TP) is an alert on a malicious case. A true negative (TN) is no alert on a benign case. A false positive (FP) is an alert on a benign case.
@@ -163,4 +163,8 @@ The runner treats command lines as data and never executes them. It recommends a
 
 Live enrichment requires both `--live` and an `ABUSEIPDB_API_KEY`. Keep the key in the local `.env` file. Only submit authorized public IP addresses. The tests simulate API responses and do not verify live service availability.
 
-M3 demonstrates a working pipeline on two examples. It cannot establish detection accuracy. Unrelated events in one file may inflate the combined score, and missing intelligence cannot prove an address is safe. M4 will evaluate 60 labeled cases and 10 additional adversarial variants, compare offline and live enrichment, and extend the prototype with LLM-assisted analysis, an analyst interface and an audit trail.
+M3 demonstrates a working pipeline on two examples. It cannot establish detection accuracy. Unrelated events in one file may inflate the combined score, and missing intelligence cannot prove an address is safe.
+
+### Handoff to M4
+
+M4 reuses this runner, checks both reference cases and compares the rules with a trained authentication detector. It evaluates 60 original cases, ten paired variants and a separate set of 60 fresh cases. The [M4 report](../M4/M4-AI-Integration.md) includes the offline results, analyst worksheet and replay audit. The planned LLM and live enrichment comparison remain future work. The commands above isolate the 12 baseline tests and six independent checks. The [full suite](../../README.md#verify-m3-and-m4) also runs the M4 tests.

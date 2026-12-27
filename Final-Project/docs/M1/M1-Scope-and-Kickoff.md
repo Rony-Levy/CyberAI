@@ -1,9 +1,12 @@
-
 # 🛡️ AI SOC Analyst — M1: Scope & Kickoff
 
 *An Autonomous AI System for Cyber Threat Detection, Analysis, and Prioritization*
 
 📅 **Due Date:** December 06, 2026 | 📌 **Milestone:** M1 | 🏷️ **Status:** Approved
+
+[Project milestones](../../README.md#project-milestones) · [Next · M2 architecture](../M2/M2-Architecture-and-Data.md)
+
+> **M4 implementation update.** The approved scope below records the original proposal. M3 implements the rule-based investigation. M4 adds a supervised authentication model and a local decision worksheet. The LLM agent, user history and analyst severity overrides remain design goals. See the [implementation and results](../M4/M4-AI-Integration.md).
 
 ## 🎯 1. Approved Topic
 
@@ -48,33 +51,26 @@ Development of an autonomous **AI SOC Analyst** agent designed to assist Blue Te
 | **MITRE ATT&CK Mapping Precision** | **≥ 85%** | Percentage of assigned Technique IDs matching manually validated ground-truth annotations. |
 | **Explainability & Traceability** | **100%** | Every generated incident report must include direct log evidence and a clear rationale justifying its classification, risk score, and recommendations. |
 
-The benchmark dataset will include both malicious and benign scenarios. Evaluation scenarios will be kept separate from scenarios used for prompt development and system configuration. All targets represent proposed success criteria to be validated during later project milestones.
+The benchmark dataset will include both malicious and benign scenarios. Evaluation scenarios will be kept separate from scenarios used for prompt development and system configuration. These targets define the original evaluation plan.
+
+**Evaluation update.** The original 60 cases informed the M4 threshold choice. A second 60-case set was evaluated at the fixed threshold. Ten text variants are scored separately. [Fresh validation](../M4/M4-AI-Integration.md#fresh-validation-with-the-threshold-fixed-at-075) met the recall goals and missed the accuracy and false positive goals. Technique labels are synthetic and human validation is pending.
 
 ## 🗂️ 5. Repository Plan
 
-### Planned Directory Structure (`Final-Project`)
+### Repository layout at M4
 
-```text
-Final-Project/
-├── docs/                 # Milestone deliverables (M1, M2...), architecture diagrams, and specs
-│   ├── M1/
-│   ├── M2/
-│   └── M3/
-├── outputs/              # Reference reports and generated runs
-├── data/                 # Simulated SIEM/EDR logs and benchmark attack scenarios
-├── src/
-│   ├── agents/           # LLM agent orchestration, prompt templates, and contextual analysis
-│   ├── ingestion/        # Security log parsers and normalization
-│   ├── enrichment/       # Threat Intelligence API connectors
-│   ├── detection/        # Detection rules, risk scoring, and MITRE mapping
-│   └── ui/               # Analyst dashboard and human review interface
-├── tests/                # Unit tests and automated evaluation scripts
-├── requirements.txt      # Python dependencies
-├── .env.example          # Environment variable template without secrets
-├── .gitignore            # Exclusion of sensitive configuration files
-└── README.md             # Main project documentation and setup instructions
-```
+The original plan grouped the code by responsibility. The prototype keeps those responsibilities in Python modules under [src](../../src) and shares the data and reports across milestones.
 
-All project work will be hosted in the existing [Rony-Levy/CyberAI](https://github.com/Rony-Levy/CyberAI) repository inside a dedicated `Final-Project/` folder. Each milestone (M1, M2, etc.) will be organized into its own subfolder with clear Markdown documentation, while source code, sample security logs, and tests will be cleanly separated. Rony and Noa will collaborate using feature branches, Pull Requests for code reviews, and GitHub Issues to track upcoming tasks and deadlines.
+| Location | Contents |
+|---|---|
+| [docs](../../docs) | Scope, architecture, baseline and AI integration in M1–M4 |
+| [src/run_triage.py](../../src/run_triage.py) | Normalization, enrichment, correlation, MITRE mapping and scoring |
+| [src/m4.py](../../src/m4.py) | Trained detector and combined decision |
+| [data](../../data) and [outputs](../../outputs) | Synthetic inputs, separate labels, model, reference reports, results and analyst tools |
+| [notebooks](../../notebooks) | M3 and M4 walkthroughs with saved outputs |
+| [tests](../../tests) and [checks](../../checks) | Regression tests and independent M3 checks |
+| [README](../../README.md) | Setup, dependencies and reproduction commands |
+
+The project lives under `Final-Project/` in [Rony-Levy/CyberAI](https://github.com/Rony-Levy/CyberAI). The original collaboration plan called for feature branches, pull requests and issues.
 
 The project will use simulated or appropriately anonymized security data. API keys and credentials will be managed through environment variables and will not be committed to the repository.

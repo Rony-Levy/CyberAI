@@ -2,7 +2,7 @@
 
 **Rony Levy and Noa Cohen** · 27 December 2026
 
-[Analyst review](../../outputs/m4/review.html) · [Run notebook](../../notebooks/M4-AI-Integration.ipynb) · [Metrics](../../outputs/m4/summary.json) · [Test log](../../outputs/m4/tests.txt)
+[Project milestones](../../README.md#project-milestones) · [Results dashboard](../../outputs/m4/review.html) · [Analyst worksheet](../../outputs/m4/analyst.html) · [Run notebook](../../notebooks/M4-AI-Integration.ipynb) · [Metrics](../../outputs/m4/summary.json) · [Test log](../../outputs/m4/tests.txt)
 
 ## How to verify the assignment
 
@@ -11,6 +11,12 @@
 | Implement an AI detector | [Train the classifier](../../src/train_m4.py) | [Model coefficients](../../data/m4/model.json) |
 | Integrate with the baseline | [Run both detectors](../../src/m4.py) | [C58 input](../../data/m4/demo.json) and [combined result](../../outputs/m4/demo.json) |
 | Record tool outputs | [Evaluation](../../src/evaluate_m4.py) | [70 records](../../outputs/m4/reports.json) and [60 validation records](../../outputs/m4/validation_reports.json) |
+
+## From the M1 proposal to the M4 detector
+
+[M1](../M1/M1-Scope-and-Kickoff.md) proposed an LLM-assisted analyst. [M2](../M2/M2-Architecture-and-Data.md) specified the data and evaluation criteria. [M3](../M3/M3-Working-Baseline.md) delivered the rule path. M4 implements the AI detection option. Logistic regression makes it possible to reconstruct a decision from event counts and weights, run without a service key and compare results against the same M3 rules. It cannot interpret free-text commands. PowerShell detection stays with M3. The LLM and a live enrichment comparison remain open.
+
+The M3 risk score and severity describe the rule result. M4 keeps them intact. The model score can elevate the combined classification to suspicious, even if the M3 score is zero. The [M3 example](../../outputs/samples/malicious_report.json) scores 100 on a five-event chain. The [M4 example](../../outputs/m4/demo.json) tests a different pattern across seven accounts.
 
 ## What changed
 
@@ -75,6 +81,8 @@ A model-only hit becomes suspicious. All M3 alerts remain active. The original s
 ## Evaluation protocol and results
 
 [Published M3 protocol](https://github.com/Rony-Levy/CyberAI/blob/main/Final-Project/docs/M3/M3-Working-Baseline.md#benchmark-protocol) · [Fixtures](../../data/m4/cases.json) · [Separate labels](../../data/m4/truth.json) · [Evaluator](../../src/evaluate_m4.py)
+
+The original and fresh sets use the same label schema. Each case has a family, binary threat label, critical flag, scenario severity, expected techniques and supporting event IDs. The original labels were extended after the first evaluation using the existing families, flags and input events. They retain the original decisions and expected techniques. Script evidence references the process event. The fresh generator excludes unrelated background events. Each paired variant inherits its parent’s label and event IDs. The detector never receives these labels.
 
 Each batch is independent. The 35 malicious cases comprise 8 single-account bursts, 7 cross-account bursts, 10 critical compromise scenarios and 10 inert PowerShell marker cases. The 25 benign examples include retries, maintenance and shared infrastructure. Labels and candidate techniques are assigned by scenario design and lack independent analyst validation. The ten text variants are scored separately. Suspicious and malicious both count as alerts.
 
@@ -156,4 +164,4 @@ The baseline source was downloaded from Rony-Levy/CyberAI, file revision c73648b
 
 ## Scope and limitations
 
-M4 implements the assignment's AI detection option with an offline classifier and a read-only HTML viewer. The proposed LLM assistant and live enrichment comparison remain future work. The classifier cannot assess novel command semantics. The small generated benchmark, repeated templates and common design assumptions limit generalization. A future evaluation should use separately annotated logs, additional shared-network cases and a threshold frozen before scoring. Only synthetic logs belong in the published outputs.
+M4 implements the assignment's AI detection option with an offline classifier and an offline dashboard and a local analyst worksheet. The classifier cannot assess novel command semantics. The small generated benchmark, repeated templates and common design assumptions limit generalization. A future evaluation should use separately annotated logs, additional shared-network cases and a threshold frozen before scoring. Only synthetic logs belong in the published outputs.

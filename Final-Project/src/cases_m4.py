@@ -34,8 +34,12 @@ def add(family, accounts, hour, gap, success=False, command="", critical=False):
                 "compromise": ["T1110", "T1078"], "script": ["T1059.001"],
                 "routine": []}[family]
     cases[key] = events
+    # Scenario labels are separate from model inputs and rule predictions.
+    severity = "critical" if critical else "high" if expected else "benign"
+    evidence = [e["event_id"] for e in events
+                if not command or e["event_type"] == "process_start"]
     labels[key] = dict(family=family, malicious=bool(expected), critical=critical,
-                       techniques=expected)
+                       severity=severity, techniques=expected, evidence_ids=evidence)
     return key
 
 

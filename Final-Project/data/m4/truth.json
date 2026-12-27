@@ -1,58 +1,96 @@
 {
   "C01": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3"
+    ],
     "family": "burst",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1110"
     ]
   },
   "C02": {
     "critical": false,
+    "evidence_ids": [
+      "e2"
+    ],
     "family": "script",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1059.001"
     ]
   },
   "C03": {
     "critical": false,
+    "evidence_ids": [
+      "e2"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C04": {
     "critical": false,
+    "evidence_ids": [
+      "e2"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C05": {
     "critical": false,
+    "evidence_ids": [
+      "e2"
+    ],
     "family": "script",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1059.001"
     ]
   },
   "C06": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C07": {
     "critical": false,
+    "evidence_ids": [
+      "e2"
+    ],
     "family": "script",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1059.001"
     ]
   },
   "C08": {
     "critical": true,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4"
+    ],
     "family": "compromise",
     "malicious": true,
+    "severity": "critical",
     "techniques": [
       "T1110",
       "T1078"
@@ -60,84 +98,176 @@
   },
   "C09": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7",
+      "e8",
+      "e9",
+      "e10"
+    ],
     "family": "spread",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1110"
     ]
   },
   "C10": {
     "critical": false,
+    "evidence_ids": [
+      "e2"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C11": {
     "critical": false,
+    "evidence_ids": [
+      "e2"
+    ],
     "family": "script",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1059.001"
     ]
   },
   "C12": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6"
+    ],
     "family": "burst",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1110"
     ]
   },
   "C13": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4"
+    ],
     "family": "burst",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1110"
     ]
   },
   "C14": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C15": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7",
+      "e8",
+      "e9",
+      "e10",
+      "e11"
+    ],
     "family": "spread",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1110"
     ]
   },
   "C16": {
     "critical": false,
+    "evidence_ids": [
+      "e1"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C17": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C18": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C19": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C20": {
     "critical": true,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5"
+    ],
     "family": "compromise",
     "malicious": true,
+    "severity": "critical",
     "techniques": [
       "T1110",
       "T1078"
@@ -145,8 +275,17 @@
   },
   "C21": {
     "critical": true,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6"
+    ],
     "family": "compromise",
     "malicious": true,
+    "severity": "critical",
     "techniques": [
       "T1110",
       "T1078"
@@ -154,42 +293,80 @@
   },
   "C22": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5"
+    ],
     "family": "burst",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1110"
     ]
   },
   "C23": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C24": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C25": {
     "critical": false,
+    "evidence_ids": [
+      "e1"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C26": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3"
+    ],
     "family": "burst",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1110"
     ]
   },
   "C27": {
     "critical": true,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5"
+    ],
     "family": "compromise",
     "malicious": true,
+    "severity": "critical",
     "techniques": [
       "T1110",
       "T1078"
@@ -197,8 +374,18 @@
   },
   "C28": {
     "critical": true,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7"
+    ],
     "family": "compromise",
     "malicious": true,
+    "severity": "critical",
     "techniques": [
       "T1110",
       "T1078"
@@ -206,8 +393,15 @@
   },
   "C29": {
     "critical": true,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4"
+    ],
     "family": "compromise",
     "malicious": true,
+    "severity": "critical",
     "techniques": [
       "T1110",
       "T1078"
@@ -215,66 +409,131 @@
   },
   "C30": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7",
+      "e8",
+      "e9"
+    ],
     "family": "spread",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1110"
     ]
   },
   "C31": {
     "critical": false,
+    "evidence_ids": [
+      "e2"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C32": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C33": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C34": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4"
+    ],
     "family": "burst",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1110"
     ]
   },
   "C35": {
     "critical": false,
+    "evidence_ids": [
+      "e2"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C36": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C37": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C38": {
     "critical": false,
+    "evidence_ids": [
+      "e1"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C39": {
     "critical": true,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6"
+    ],
     "family": "compromise",
     "malicious": true,
+    "severity": "critical",
     "techniques": [
       "T1110",
       "T1078"
@@ -282,58 +541,115 @@
   },
   "C40": {
     "critical": false,
+    "evidence_ids": [
+      "e1"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C41": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7"
+    ],
     "family": "burst",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1110"
     ]
   },
   "C42": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C43": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C44": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7",
+      "e8"
+    ],
     "family": "spread",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1110"
     ]
   },
   "C45": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5"
+    ],
     "family": "spread",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1110"
     ]
   },
   "C46": {
     "critical": false,
+    "evidence_ids": [
+      "e2"
+    ],
     "family": "script",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1059.001"
     ]
   },
   "C47": {
     "critical": true,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5"
+    ],
     "family": "compromise",
     "malicious": true,
+    "severity": "critical",
     "techniques": [
       "T1110",
       "T1078"
@@ -341,16 +657,27 @@
   },
   "C48": {
     "critical": false,
+    "evidence_ids": [
+      "e2"
+    ],
     "family": "script",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1059.001"
     ]
   },
   "C49": {
     "critical": true,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4"
+    ],
     "family": "compromise",
     "malicious": true,
+    "severity": "critical",
     "techniques": [
       "T1110",
       "T1078"
@@ -358,62 +685,111 @@
   },
   "C50": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5"
+    ],
     "family": "burst",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1110"
     ]
   },
   "C51": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C52": {
     "critical": false,
+    "evidence_ids": [
+      "e2"
+    ],
     "family": "script",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1059.001"
     ]
   },
   "C53": {
     "critical": false,
+    "evidence_ids": [
+      "e2"
+    ],
     "family": "script",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1059.001"
     ]
   },
   "C54": {
     "critical": false,
+    "evidence_ids": [
+      "e2"
+    ],
     "family": "script",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1059.001"
     ]
   },
   "C55": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6"
+    ],
     "family": "spread",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1110"
     ]
   },
   "C56": {
     "critical": false,
+    "evidence_ids": [
+      "e2"
+    ],
     "family": "script",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1059.001"
     ]
   },
   "C57": {
     "critical": true,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7"
+    ],
     "family": "compromise",
     "malicious": true,
+    "severity": "critical",
     "techniques": [
       "T1110",
       "T1078"
@@ -421,22 +797,43 @@
   },
   "C58": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7"
+    ],
     "family": "spread",
     "malicious": true,
+    "severity": "high",
     "techniques": [
       "T1110"
     ]
   },
   "C59": {
     "critical": false,
+    "evidence_ids": [
+      "e2"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   },
   "C60": {
     "critical": false,
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4"
+    ],
     "family": "routine",
     "malicious": false,
+    "severity": "benign",
     "techniques": []
   }
 }

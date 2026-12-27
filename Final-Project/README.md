@@ -1,8 +1,23 @@
-# AI SOC Analyst | M4 AI Integration
+# AI SOC Analyst | M1–M4
 
 Rony Levy and Noa Cohen
 
 [Integration report](docs/M4/M4-AI-Integration.md) · [Notebook](notebooks/M4-AI-Integration.ipynb) · [Open in Colab](https://colab.research.google.com/github/Rony-Levy/CyberAI/blob/main/Final-Project/notebooks/M4-AI-Integration.ipynb) · [Run metrics](outputs/m4/summary.json) · [Test log](outputs/m4/tests.txt)
+
+## Project milestones
+
+| Milestone | Contribution | What carries forward |
+|---|---|---|
+| [M1 · Scope](docs/M1/M1-Scope-and-Kickoff.md) | Define the SOC investigation and success criteria | The analyst makes the final decision. |
+| [M2 · Architecture and data](docs/M2/M2-Architecture-and-Data.md) | Specify eight event fields, threat categories and an evaluation protocol | Synthetic events and separate labels support repeatable comparisons. |
+| [M3 · Working baseline](docs/M3/M3-Working-Baseline.md) | Apply rules, IP enrichment and a 0–100 risk score | [Two reference investigations](notebooks/M3-Working-Baseline.ipynb) establish expected behavior. |
+| [M4 · AI integration](docs/M4/M4-AI-Integration.md) | Add an offline authentication classifier and an analyst worksheet | [The notebook](notebooks/M4-AI-Integration.ipynb) compares rules and model decisions on the same events. |
+
+**Follow one investigation.** M1 describes repeated failures, an off-hours success and a PowerShell event. M3 turns those [five events](data/samples/sample_malicious.json) into a [critical report](outputs/samples/malicious_report.json) with a risk score of 100. [M4 regression tests](tests/test_m4_samples.py) preserve that result and the benign reference. [Case C58](outputs/m4/demo.json) shows what the model adds when failures span accounts.
+
+**Scope at M4.** The prototype runs offline. It retains the M3 rule score and adds a separate model score. The LLM agent and live versus offline enrichment comparison remain future work. M3 provides an optional live IP lookup. The worksheet records analyst decisions locally. No component executes containment.
+
+## M4 results
 
 The authentication model flags patterns across accounts while preserving the M3 rule results. In 60 synthetic cases it caught five more malicious cases than M3 with the same two false alarms. In a [fresh 60-case challenge](outputs/m4/validation_metrics.json), it caught four more than M3 and raised three additional false alarms. Ten additional paired variants test how log text affects decisions. All actions require analyst review.
 

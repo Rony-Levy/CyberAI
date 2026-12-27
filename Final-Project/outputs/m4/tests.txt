@@ -44,7 +44,7 @@ test_unknown_address (test_triage.BaselineTests.test_unknown_address) ... ok
 test_utc (test_triage.BaselineTests.test_utc) ... ok
 
 ----------------------------------------------------------------------
-Ran 44 tests in 0.191s
+Ran 44 tests in 0.230s
 
 OK
 test_binary_alert_policy (test_m3.MilestoneChecks.test_binary_alert_policy) ... ok
@@ -55,6 +55,6 @@ test_score_matrix (test_m3.MilestoneChecks.test_score_matrix) ... ok
 test_untrusted_text_is_inert (test_m3.MilestoneChecks.test_untrusted_text_is_inert) ... ok
 
 ----------------------------------------------------------------------
-Ran 6 tests in 0.010s
+Ran 6 tests in 0.011s
 
 OK

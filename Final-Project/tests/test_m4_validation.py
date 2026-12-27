@@ -16,8 +16,24 @@ class Validation(unittest.TestCase):
         self.assertEqual(sum(t["malicious"] for t in truth.values()), 35)
         self.assertEqual(set(cases), set(truth))
         self.assertTrue(set(cases).isdisjoint(load("cases")))
-        for k, events in cases.items():
-            self.assertTrue(set(truth[k]["evidence_ids"]) <= {e["event_id"] for e in events})
+        for batches, labels in [(load("cases"), load("truth")), (cases, truth)]:
+            self.assertEqual(sum(row["critical"] for row in labels.values()), 10)
+            for key, events in batches.items():
+                label = labels[key]
+                self.assertEqual(set(label), {"family", "malicious", "critical", "severity",
+                                              "techniques", "evidence_ids"})
+                expected = "critical" if label["critical"] else "high" if label["malicious"] else "benign"
+                self.assertEqual(label["severity"], expected)
+                self.assertEqual(label["malicious"], bool(label["techniques"]))
+                refs = label["evidence_ids"]
+                self.assertTrue(refs)
+                self.assertEqual(len(refs), len(set(refs)))
+                self.assertTrue(set(refs) <= {e["event_id"] for e in events})
+                self.assertTrue(all(set(label).isdisjoint(event) for event in events))
+        primary, variants = load("truth"), load("variants")
+        for variant, parent in load("pairs").items():
+            self.assertTrue(set(primary[parent]["evidence_ids"]) <=
+                            {e["event_id"] for e in variants[variant]})
 
     def test_evidence_and_safety(self):
         model = load("model")

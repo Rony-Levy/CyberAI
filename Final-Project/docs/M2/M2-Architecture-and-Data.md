@@ -1,4 +1,3 @@
-
 # 🏗️ AI SOC Analyst — M2: Architecture & Data
 
 > **System Architecture, Data Sources, Threat Model, and Evaluation Plan**  
@@ -8,7 +7,18 @@
 
 ## 📐 1. System Architecture Diagram
 
-The diagram describes the target architecture. The [M3 baseline](../M3/M3-Working-Baseline.md) implements the rule-based path with JSON input, optional IP enrichment and a report for human review. The LLM and analyst dashboard are planned extensions.
+[M1 scope](../M1/M1-Scope-and-Kickoff.md) · [Project milestones](../../README.md#project-milestones) · [M3 baseline](../M3/M3-Working-Baseline.md) · [M4 implementation](../M4/M4-AI-Integration.md#design-and-model)
+
+**Reading the diagram.** The illustration describes the target architecture selected at M2. Its multi-model analysis, user and host history, and suppression path are design goals. The M4 prototype preserves every M3 alert. The [implemented flow](../M4/M4-AI-Integration.md#design-and-model) shows the actual decision path.
+
+| M2 component | Delivered through M4 | Remaining scope |
+|---|---|---|
+| Ingestion and correlation | Eight required JSON fields, UTC sorting and ten-minute windows | Additional source adapters and masking before any future LLM integration |
+| Enrichment and detection | M3 rules and optional AbuseIPDB lookup, M4 offline logistic regression | Live comparison, LLM reasoning and broader context |
+| Scoring and validation | M3 risk from 0 to 100, M4 model score from 0 to 1 and an offline replay audit | Independent human review of the generated labels and recommendations |
+| Analyst interface | [Results dashboard](../../outputs/m4/review.html) and [decision worksheet](../../outputs/m4/analyst.html) with local JSON import and export | Analyst severity overrides and centralized access controls |
+
+### Target design
 
 The **AI SOC Analyst** operates as an automated, multi-stage agentic pipeline that transforms raw security telemetry into enriched, prioritized, and actionable incident reports. The system combines deterministic rule-based detection with LLM-powered contextual analysis, while maintaining human oversight of final security decisions.
 
@@ -118,6 +128,10 @@ The proposed mitigation strategies will be implemented and evaluated during subs
 ---
 
 ## 📊 4. Evaluation Plan
+
+**Status through M4.** The protocol below describes the original targets. [M4 results](../M4/M4-AI-Integration.md#evaluation-protocol-and-results) distinguish the initial 60 cases, ten paired variants and 60 additional validation cases. The initial set became development data when its errors informed the threshold. Only the second set evaluates the frozen 0.75 threshold on fresh scenarios. Both sets use synthetic labels. Timing covers offline analysis, and manual explanation review remains pending.
+
+[Original annotations](../../data/m4/truth.json) and [validation annotations](../../outputs/m4/validation_truth.json) use the same fields. The binary label is `malicious`. Scenario severity is `critical` for compromise, `high` for other malicious scenarios and `benign` for legitimate activity. These labels are independent of the predicted M3 severity. Evidence IDs are local to each case. [Paired variants](../../data/m4/pairs.json) inherit the labels of their clean cases.
 
 The system will be evaluated using a structured benchmark suite of **60 internally generated and labeled synthetic security scenarios** (35 malicious scenarios and 25 benign edge cases).
 
