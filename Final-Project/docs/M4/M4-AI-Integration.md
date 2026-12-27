@@ -4,6 +4,14 @@
 
 [Analyst review](../../outputs/m4/review.html) · [Run notebook](../../notebooks/M4-AI-Integration.ipynb) · [Metrics](../../outputs/m4/summary.json) · [Test log](../../outputs/m4/tests.txt)
 
+## How to verify the assignment
+
+| Requirement | Implementation | Evidence |
+|---|---|---|
+| Implement an AI detector | [Train the classifier](../../src/train_m4.py) | [Model coefficients](../../data/m4/model.json) |
+| Integrate with the baseline | [Run both detectors](../../src/m4.py) | [C58 input](../../data/m4/demo.json) and [combined result](../../outputs/m4/demo.json) |
+| Record tool outputs | [Evaluation](../../src/evaluate_m4.py) | [70 records](../../outputs/m4/reports.json) and [60 validation records](../../outputs/m4/validation_reports.json) |
+
 ## What changed
 
 M3 counts failures for each source and account. One source can generate a noticeable burst across several accounts without any individual account reaching three failures. M4 adds a trained authentication detector alongside the unchanged [M3 runner](../../src/run_triage.py). Both detectors operate on the same normalized events. The analyst sees the original rule score, model evidence and final decision separately.
@@ -19,6 +27,7 @@ cd Final-Project
 python src/m4.py --input data/m4/demo.json --out outputs/m4/demo.json
 python src/evaluate_m4.py
 python src/validation_m4.py
+python src/review_cases.py
 python -m unittest discover -s tests -v
 python -m unittest discover -s checks -v
 ```
@@ -27,7 +36,7 @@ To rebuild the model and fixtures, run `python src/train_m4.py` and `python src/
 
 ## Regression checks
 
-The [reference tests](../../tests/test_m4_samples.py) replay both original M3 samples. Every baseline field matches the saved M3 reports after excluding elapsed time. The integrated decisions remain benign and malicious respectively. The [test log](../../outputs/m4/tests.txt) includes 12 original unit tests, six independent checks and 19 M4 tests.
+The [reference tests](../../tests/test_m4_samples.py) replay both original M3 samples. Every baseline field matches the saved M3 reports after excluding elapsed time. The integrated decisions remain benign and malicious respectively. The [test log](../../outputs/m4/tests.txt) includes 12 original unit tests, six independent checks and 24 M4 tests.
 
 ## Evidence walkthrough
 
@@ -92,6 +101,25 @@ The [generator](../../src/validation_m4.py) uses seed 20270103, shuffled event o
 [Inputs](../../outputs/m4/validation_inputs.json) · [Separate labels and expected evidence](../../outputs/m4/validation_truth.json) · [Decisions](../../outputs/m4/validation_reports.json) · [Metrics](../../outputs/m4/validation_metrics.json)
 
 The [automated audit](../../tests/test_m4_validation.py) checks evidence references, rationale presence and read-only behavior across 130 reports. Manual assessment of explanation quality by the project team remains outstanding.
+
+## Why threshold changes alone cannot resolve shared gateways
+
+The [audit](../../outputs/m4/audit.json) groups the 120 labeled cases by the exact five model inputs after excluding M3 alerts. Four groups have conflicting labels. Each has one failure per account and no recovery. The ten paired variants are excluded from this calculation.
+
+| Accounts | Malicious cases | Benign cases | Fewest possible errors |
+|---:|---|---|---:|
+| 5 | C45, H14, H57 | H30, H59 | 2 |
+| 6 | C55, H07 | C19 | 1 |
+| 7 | C58, H13, H15 | H37, H39 | 2 |
+| 8 | C44, H25, H54 | H10 | 1 |
+
+Any deterministic decision using only these features and the M3 alert flag assigns the same outcome to each member of a group. Even the better choice in each row makes at least **six errors** in total. This is a lower bound on this sample only. It excludes the three false alarms already triggered by M3. The current system makes 11 errors in 120 labeled cases. The raw logs can contain additional information, so this bound does not apply to richer models.
+
+## Human review
+
+Download [analyst.html](../../outputs/m4/analyst.html) and open it locally. Begin with C58 and H37. Both have a score of 0.80221. Inspect the log IDs, rule points, model contributions and recommendation before comparing the labels. The worksheet omits ground truth. Complete the five M2 criteria, select a disposition and record the review. Export the JSON before closing. Keep reviewer notes private.
+
+[Audit code](../../src/review_cases.py) recalculates risk points and model contributions, checks cited IDs and verifies the combined decision for 130 records. These checks do not establish the quality of a recommendation. No human reviews are prefilled. The worksheet cannot execute a response.
 
 ## Tool outputs and trust boundaries
 

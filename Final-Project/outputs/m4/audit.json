@@ -1,0 +1,86 @@
+{
+  "verified": 130,
+  "features": [
+    "peak_pair",
+    "peak_source",
+    "accounts",
+    "recovery_depth",
+    "night_recovery"
+  ],
+  "mixed_groups": [
+    {
+      "features": [
+        1,
+        6,
+        6,
+        0,
+        0
+      ],
+      "malicious": [
+        "C55",
+        "H07"
+      ],
+      "benign": [
+        "C19"
+      ],
+      "minimum_errors": 1
+    },
+    {
+      "features": [
+        1,
+        8,
+        8,
+        0,
+        0
+      ],
+      "malicious": [
+        "C44",
+        "H25",
+        "H54"
+      ],
+      "benign": [
+        "H10"
+      ],
+      "minimum_errors": 1
+    },
+    {
+      "features": [
+        1,
+        5,
+        5,
+        0,
+        0
+      ],
+      "malicious": [
+        "C45",
+        "H14",
+        "H57"
+      ],
+      "benign": [
+        "H30",
+        "H59"
+      ],
+      "minimum_errors": 2
+    },
+    {
+      "features": [
+        1,
+        7,
+        7,
+        0,
+        0
+      ],
+      "malicious": [
+        "C58",
+        "H13",
+        "H15"
+      ],
+      "benign": [
+        "H37",
+        "H39"
+      ],
+      "minimum_errors": 2
+    }
+  ],
+  "minimum_conflicting_errors": 6
+}

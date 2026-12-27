@@ -6,6 +6,8 @@ Rony Levy and Noa Cohen
 
 The authentication model flags patterns across accounts while preserving the M3 rule results. In 60 synthetic cases it caught five more malicious cases than M3 with the same two false alarms. In a [fresh 60-case challenge](outputs/m4/validation_metrics.json), it caught four more than M3 and raised three additional false alarms. Ten additional paired variants test how log text affects decisions. All actions require analyst review.
 
+**Review the evidence.** Download [analyst.html](outputs/m4/analyst.html) and open it locally. Compare C58 and H37 to see why an identical score can have two different ground-truth labels. [Audit results](outputs/m4/audit.json) cover all 130 records. Export any recorded decisions before closing the worksheet.
+
 ## Reproduce M4
 
 Run from Final-Project with Python 3.10+ using only the standard library.
@@ -14,6 +16,7 @@ Run from Final-Project with Python 3.10+ using only the standard library.
 python src/m4.py --input data/m4/demo.json --out outputs/m4/demo.json
 python src/evaluate_m4.py
 python src/validation_m4.py
+python src/review_cases.py
 python -m unittest discover -s tests -v
 python -m unittest discover -s checks -v
 ```

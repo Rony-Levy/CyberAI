@@ -10,6 +10,11 @@ test_separate_truth (test_m4.TestIntegration.test_separate_truth) ... ok
 test_time_order (test_m4.TestIntegration.test_time_order) ... ok
 test_time_window (test_m4.TestIntegration.test_time_window) ... ok
 test_variants (test_m4.TestIntegration.test_variants) ... ok
+test_bad_risk (test_m4_audit.AuditTests.test_bad_risk) ... ok
+test_modified_decision (test_m4_audit.AuditTests.test_modified_decision) ... ok
+test_modified_score (test_m4_audit.AuditTests.test_modified_score) ... ok
+test_original (test_m4_audit.AuditTests.test_original) ... ok
+test_unknown_event (test_m4_audit.AuditTests.test_unknown_event) ... ok
 test_benign_reference (test_m4_samples.ReferenceReports.test_benign_reference) ... ok
 test_malicious_reference (test_m4_samples.ReferenceReports.test_malicious_reference) ... ok
 test_ambiguous_pair (test_m4_validation.Validation.test_ambiguous_pair) ... ok
@@ -31,7 +36,7 @@ test_unknown_address (test_triage.BaselineTests.test_unknown_address) ... ok
 test_utc (test_triage.BaselineTests.test_utc) ... ok
 
 ----------------------------------------------------------------------
-Ran 31 tests in 0.146s
+Ran 36 tests in 0.184s
 
 OK
 test_binary_alert_policy (test_m3.MilestoneChecks.test_binary_alert_policy) ... ok
@@ -42,6 +47,6 @@ test_score_matrix (test_m3.MilestoneChecks.test_score_matrix) ... ok
 test_untrusted_text_is_inert (test_m3.MilestoneChecks.test_untrusted_text_is_inert) ... ok
 
 ----------------------------------------------------------------------
-Ran 6 tests in 0.009s
+Ran 6 tests in 0.008s
 
 OK
