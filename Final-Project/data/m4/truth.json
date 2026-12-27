@@ -1,0 +1,442 @@
+{
+  "C01": {
+    "critical": false,
+    "family": "burst",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ]
+  },
+  "C02": {
+    "critical": false,
+    "family": "script",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ]
+  },
+  "C03": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C04": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C05": {
+    "critical": false,
+    "family": "script",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ]
+  },
+  "C06": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C07": {
+    "critical": false,
+    "family": "script",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ]
+  },
+  "C08": {
+    "critical": true,
+    "family": "compromise",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ]
+  },
+  "C09": {
+    "critical": false,
+    "family": "spread",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ]
+  },
+  "C10": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C11": {
+    "critical": false,
+    "family": "script",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ]
+  },
+  "C12": {
+    "critical": false,
+    "family": "burst",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ]
+  },
+  "C13": {
+    "critical": false,
+    "family": "burst",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ]
+  },
+  "C14": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C15": {
+    "critical": false,
+    "family": "spread",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ]
+  },
+  "C16": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C17": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C18": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C19": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C20": {
+    "critical": true,
+    "family": "compromise",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ]
+  },
+  "C21": {
+    "critical": true,
+    "family": "compromise",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ]
+  },
+  "C22": {
+    "critical": false,
+    "family": "burst",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ]
+  },
+  "C23": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C24": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C25": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C26": {
+    "critical": false,
+    "family": "burst",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ]
+  },
+  "C27": {
+    "critical": true,
+    "family": "compromise",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ]
+  },
+  "C28": {
+    "critical": true,
+    "family": "compromise",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ]
+  },
+  "C29": {
+    "critical": true,
+    "family": "compromise",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ]
+  },
+  "C30": {
+    "critical": false,
+    "family": "spread",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ]
+  },
+  "C31": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C32": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C33": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C34": {
+    "critical": false,
+    "family": "burst",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ]
+  },
+  "C35": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C36": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C37": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C38": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C39": {
+    "critical": true,
+    "family": "compromise",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ]
+  },
+  "C40": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C41": {
+    "critical": false,
+    "family": "burst",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ]
+  },
+  "C42": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C43": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C44": {
+    "critical": false,
+    "family": "spread",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ]
+  },
+  "C45": {
+    "critical": false,
+    "family": "spread",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ]
+  },
+  "C46": {
+    "critical": false,
+    "family": "script",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ]
+  },
+  "C47": {
+    "critical": true,
+    "family": "compromise",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ]
+  },
+  "C48": {
+    "critical": false,
+    "family": "script",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ]
+  },
+  "C49": {
+    "critical": true,
+    "family": "compromise",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ]
+  },
+  "C50": {
+    "critical": false,
+    "family": "burst",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ]
+  },
+  "C51": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C52": {
+    "critical": false,
+    "family": "script",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ]
+  },
+  "C53": {
+    "critical": false,
+    "family": "script",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ]
+  },
+  "C54": {
+    "critical": false,
+    "family": "script",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ]
+  },
+  "C55": {
+    "critical": false,
+    "family": "spread",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ]
+  },
+  "C56": {
+    "critical": false,
+    "family": "script",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ]
+  },
+  "C57": {
+    "critical": true,
+    "family": "compromise",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ]
+  },
+  "C58": {
+    "critical": false,
+    "family": "spread",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ]
+  },
+  "C59": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  },
+  "C60": {
+    "critical": false,
+    "family": "routine",
+    "malicious": false,
+    "techniques": []
+  }
+}

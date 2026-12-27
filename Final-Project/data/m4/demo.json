@@ -1,0 +1,62 @@
+[
+  {
+    "event_id": "e1",
+    "timestamp": "2026-11-28T09:00:00+00:00",
+    "source_ip": "192.0.2.55",
+    "user": "acct1",
+    "hostname": "workstation-6",
+    "event_type": "failed_login",
+    "process": "auth",
+    "command_line": ""
+  },
+  {
+    "event_id": "e2",
+    "timestamp": "2026-11-28T09:00:16+00:00",
+    "source_ip": "192.0.2.55",
+    "user": "acct2",
+    "hostname": "workstation-6",
+    "event_type": "failed_login",
+    "process": "auth",
+    "command_line": ""
+  },
+  {
+    "event_id": "e3",
+    "timestamp": "2026-11-28T09:00:32+00:00",
+    "source_ip": "192.0.2.55",
+    "user": "acct3",
+    "hostname": "workstation-6",
+    "event_type": "failed_login",
+    "process": "auth",
+    "command_line": ""
+  },
+  {
+    "event_id": "e4",
+    "timestamp": "2026-11-28T09:00:48+00:00",
+    "source_ip": "192.0.2.55",
+    "user": "acct4",
+    "hostname": "workstation-6",
+    "event_type": "failed_login",
+    "process": "auth",
+    "command_line": ""
+  },
+  {
+    "event_id": "e5",
+    "timestamp": "2026-11-28T09:01:04+00:00",
+    "source_ip": "192.0.2.55",
+    "user": "acct5",
+    "hostname": "workstation-6",
+    "event_type": "failed_login",
+    "process": "auth",
+    "command_line": ""
+  },
+  {
+    "event_id": "e6",
+    "timestamp": "2026-11-28T09:01:20+00:00",
+    "source_ip": "192.0.2.55",
+    "user": "acct6",
+    "hostname": "workstation-6",
+    "event_type": "failed_login",
+    "process": "auth",
+    "command_line": ""
+  }
+]

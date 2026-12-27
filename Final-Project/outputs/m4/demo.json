@@ -1,0 +1,85 @@
+{
+  "baseline": {
+    "mode": "baseline_prototype",
+    "autonomous_containment_executed": false,
+    "classification": "benign",
+    "severity": "Low",
+    "risk_score": 0,
+    "mitre_techniques": [],
+    "event_count": 6,
+    "successful_logins": 0,
+    "suspicious_powershell_count": 0,
+    "threat_intelligence": [
+      {
+        "ip": "192.0.2.55",
+        "source": "simulated",
+        "abuse_confidence_score": 0,
+        "note": "Offline fixture score only. Unknown addresses contribute no points."
+      }
+    ],
+    "evidence": [
+      "No high-risk correlation rules triggered in baseline checks."
+    ],
+    "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+    "recommended_actions": [
+      "No containment required; log for routine baseline monitoring"
+    ]
+  },
+  "features": {
+    "peak_pair": 1,
+    "peak_source": 6,
+    "accounts": 6,
+    "recovery_depth": 0,
+    "night_recovery": 0
+  },
+  "evidence_ids": {
+    "peak_pair": [
+      "e1"
+    ],
+    "peak_source": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6"
+    ],
+    "accounts": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6"
+    ],
+    "recovery_depth": [],
+    "night_recovery": []
+  },
+  "logit_contributions": {
+    "peak_pair": 0.24411692677007077,
+    "peak_source": 6.122234104591119,
+    "accounts": -2.0105668530879655,
+    "recovery_depth": -0.0,
+    "night_recovery": 0.0
+  },
+  "model_score": 0.67148214,
+  "threshold": 0.5,
+  "model_alert": true,
+  "alert": true,
+  "classification": "suspicious",
+  "candidate_techniques": [
+    "T1110"
+  ],
+  "reason": "Authentication model crossed the review threshold.",
+  "analyst_step": "Verify source ownership and session history before any action.",
+  "tools": [
+    "M3 validation",
+    "offline IP lookup",
+    "M3 rules",
+    "logistic regression"
+  ],
+  "network_calls": 0,
+  "autonomous_containment_executed": false,
+  "baseline_ms": 2.63623,
+  "total_ms": 2.70484
+}

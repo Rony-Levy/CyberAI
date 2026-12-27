@@ -1,0 +1,21 @@
+{
+  "features": [
+    "peak_pair",
+    "peak_source",
+    "accounts",
+    "recovery_depth",
+    "night_recovery"
+  ],
+  "intercept": -3.6408879484555956,
+  "weights": {
+    "peak_pair": 0.24411692677007077,
+    "peak_source": 1.0203723507651865,
+    "accounts": -0.3350944755146609,
+    "recovery_depth": -0.042088496241628116,
+    "night_recovery": 1.0177108652425462
+  },
+  "threshold": 0.5,
+  "algorithm": "L2 logistic regression",
+  "seed": 412,
+  "rows": 800
+}

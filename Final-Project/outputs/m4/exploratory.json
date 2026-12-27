@@ -1,0 +1,5694 @@
+{
+  "C01": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 3,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.1",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.1 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 3,
+      "peak_source": 3,
+      "accounts": 1,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.7323507803102123,
+      "peak_source": 3.0611170522955593,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.4544976,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.07082,
+    "total_ms": 0.09589
+  },
+  "C02": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1059.001"
+      ],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 1,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.2",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e2: suspicious PowerShell command -> -enc [inert marker 4]"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1059.001"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.1628,
+    "total_ms": 0.21376
+  },
+  "C03": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1059.001"
+      ],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 1,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.3",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e2: suspicious PowerShell command -> Invoke-WebRequest [approved health check]"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1059.001"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.07247,
+    "total_ms": 0.08356
+  },
+  "C04": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.4",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03041,
+    "total_ms": 0.03847
+  },
+  "C05": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1059.001"
+      ],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 1,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.5",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e2: suspicious PowerShell command -> -EncodedCommand [inert marker 5]"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1059.001"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03686,
+    "total_ms": 0.04402
+  },
+  "C06": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.6",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 1,
+      "peak_source": 1,
+      "accounts": 1,
+      "recovery_depth": 1,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1"
+      ],
+      "peak_source": [
+        "e1"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.24411692677007077,
+      "peak_source": 1.0203723507651865,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.042088496241628116,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.05988469,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.02225,
+    "total_ms": 0.03381
+  },
+  "C07": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1059.001"
+      ],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 1,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.7",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e2: suspicious PowerShell command -> -enc [inert marker 9]"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1059.001"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03818,
+    "total_ms": 0.04533
+  },
+  "C08": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "malicious",
+      "severity": "High",
+      "risk_score": 55,
+      "mitre_techniques": [
+        "T1078",
+        "T1110"
+      ],
+      "event_count": 4,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.8",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.8 for acct1",
+        "e4: off-hours successful_login after brute-force (2026-11-09T00:01:00Z)"
+      ],
+      "rationale": "Detected 2 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 3,
+      "peak_source": 3,
+      "accounts": 1,
+      "recovery_depth": 3,
+      "night_recovery": 3
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "night_recovery": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    "logit_contributions": {
+      "peak_pair": 0.7323507803102123,
+      "peak_source": 3.0611170522955593,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.12626548872488436,
+      "night_recovery": 3.0531325957276385
+    },
+    "model_score": 0.93959361,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "malicious",
+    "candidate_techniques": [
+      "T1078",
+      "T1110"
+    ],
+    "reason": "Both detectors raised an alert.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03636,
+    "total_ms": 0.06525
+  },
+  "C09": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 10,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.9",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 1,
+      "peak_source": 10,
+      "accounts": 10,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10"
+      ],
+      "accounts": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.24411692677007077,
+      "peak_source": 10.203723507651866,
+      "accounts": -3.3509447551466094,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.9694098,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "Authentication model crossed the review threshold.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.09218,
+    "total_ms": 0.18567
+  },
+  "C10": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.10",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03716,
+    "total_ms": 0.04563
+  },
+  "C11": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1059.001"
+      ],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 1,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.11",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e2: suspicious PowerShell command -> -EncodedCommand [inert marker 0]"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1059.001"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.02377,
+    "total_ms": 0.03076
+  },
+  "C12": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 6,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.12",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.12 for acct1",
+        "e4: repeated failed_login from 192.0.2.12 for acct1",
+        "e5: repeated failed_login from 192.0.2.12 for acct1",
+        "e6: repeated failed_login from 192.0.2.12 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 6,
+      "peak_source": 6,
+      "accounts": 1,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 1.4647015606204246,
+      "peak_source": 6.122234104591119,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.97368512,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "Both detectors raised an alert.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.04632,
+    "total_ms": 0.08489
+  },
+  "C13": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 4,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.13",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.13 for acct1",
+        "e4: repeated failed_login from 192.0.2.13 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 4,
+      "peak_source": 4,
+      "accounts": 1,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.9764677070802831,
+      "peak_source": 4.081489403060746,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.74686749,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.04572,
+    "total_ms": 0.05951
+  },
+  "C14": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 4,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.14",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 2,
+      "peak_source": 2,
+      "accounts": 1,
+      "recovery_depth": 1,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2"
+      ],
+      "peak_source": [
+        "e1",
+        "e2"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e3",
+        "e4"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.48823385354014154,
+      "peak_source": 2.040744701530373,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.042088496241628116,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.184058,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.14371,
+    "total_ms": 0.2056
+  },
+  "C15": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 11,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.15",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 1,
+      "peak_source": 11,
+      "accounts": 11,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10",
+        "e11"
+      ],
+      "accounts": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10",
+        "e11"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.24411692677007077,
+      "peak_source": 11.224095858417051,
+      "accounts": -3.68603923066127,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.98434653,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "Authentication model crossed the review threshold.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.14118,
+    "total_ms": 0.18819
+  },
+  "C16": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 1,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.16",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.01593,
+    "total_ms": 0.03432
+  },
+  "C17": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 3,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.17",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 2,
+      "peak_source": 2,
+      "accounts": 1,
+      "recovery_depth": 2,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2"
+      ],
+      "peak_source": [
+        "e1",
+        "e2"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.48823385354014154,
+      "peak_source": 2.040744701530373,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.08417699248325623,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.17782098,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.14914,
+    "total_ms": 0.16715
+  },
+  "C18": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 4,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.18",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.18 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 3,
+      "peak_source": 3,
+      "accounts": 1,
+      "recovery_depth": 3,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.7323507803102123,
+      "peak_source": 3.0611170522955593,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.12626548872488436,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.42341254,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.1228,
+    "total_ms": 0.14757
+  },
+  "C19": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 6,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.19",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 1,
+      "peak_source": 6,
+      "accounts": 6,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "accounts": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.24411692677007077,
+      "peak_source": 6.122234104591119,
+      "accounts": -2.0105668530879655,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.67148214,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.08132,
+    "total_ms": 0.10345
+  },
+  "C20": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 5,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.20",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.20 for acct1",
+        "e4: repeated failed_login from 192.0.2.20 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 4,
+      "peak_source": 4,
+      "accounts": 1,
+      "recovery_depth": 4,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.9764677070802831,
+      "peak_source": 4.081489403060746,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.16835398496651247,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.7137405,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.04359,
+    "total_ms": 0.08243
+  },
+  "C21": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 6,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.21",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.21 for acct1",
+        "e4: repeated failed_login from 192.0.2.21 for acct1",
+        "e5: repeated failed_login from 192.0.2.21 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 5,
+      "peak_source": 5,
+      "accounts": 1,
+      "recovery_depth": 5,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 1.2205846338503539,
+      "peak_source": 5.101861753825933,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.21044248120814057,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.89435529,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1078",
+      "T1110"
+    ],
+    "reason": "Both detectors raised an alert.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.0758,
+    "total_ms": 0.09718
+  },
+  "C22": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 5,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.22",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.22 for acct1",
+        "e4: repeated failed_login from 192.0.2.22 for acct1",
+        "e5: repeated failed_login from 192.0.2.22 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 5,
+      "peak_source": 5,
+      "accounts": 1,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 1.2205846338503539,
+      "peak_source": 5.101861753825933,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.91265275,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "Both detectors raised an alert.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.06097,
+    "total_ms": 0.07779
+  },
+  "C23": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 3,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.23",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 2,
+      "peak_source": 2,
+      "accounts": 1,
+      "recovery_depth": 2,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2"
+      ],
+      "peak_source": [
+        "e1",
+        "e2"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.48823385354014154,
+      "peak_source": 2.040744701530373,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.08417699248325623,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.17782098,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.02714,
+    "total_ms": 0.05154
+  },
+  "C24": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 3,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.24",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 2,
+      "peak_source": 2,
+      "accounts": 1,
+      "recovery_depth": 2,
+      "night_recovery": 2
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2"
+      ],
+      "peak_source": [
+        "e1",
+        "e2"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "night_recovery": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    "logit_contributions": {
+      "peak_pair": 0.48823385354014154,
+      "peak_source": 2.040744701530373,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.08417699248325623,
+      "night_recovery": 2.0354217304850923
+    },
+    "model_score": 0.62345543,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.02904,
+    "total_ms": 0.05314
+  },
+  "C25": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 1,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.25",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.01453,
+    "total_ms": 0.0352
+  },
+  "C26": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 3,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.26",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.26 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 3,
+      "peak_source": 3,
+      "accounts": 1,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.7323507803102123,
+      "peak_source": 3.0611170522955593,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.4544976,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.20425,
+    "total_ms": 0.22204
+  },
+  "C27": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 5,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.27",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.27 for acct1",
+        "e4: repeated failed_login from 192.0.2.27 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 4,
+      "peak_source": 4,
+      "accounts": 1,
+      "recovery_depth": 4,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.9764677070802831,
+      "peak_source": 4.081489403060746,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.16835398496651247,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.7137405,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.20925,
+    "total_ms": 0.23259
+  },
+  "C28": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 7,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.28",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.28 for acct1",
+        "e4: repeated failed_login from 192.0.2.28 for acct1",
+        "e5: repeated failed_login from 192.0.2.28 for acct1",
+        "e6: repeated failed_login from 192.0.2.28 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 6,
+      "peak_source": 6,
+      "accounts": 1,
+      "recovery_depth": 6,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 1.4647015606204246,
+      "peak_source": 6.122234104591119,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.2525309774497687,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.96637955,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1078",
+      "T1110"
+    ],
+    "reason": "Both detectors raised an alert.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.0577,
+    "total_ms": 0.12084
+  },
+  "C29": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "malicious",
+      "severity": "High",
+      "risk_score": 55,
+      "mitre_techniques": [
+        "T1078",
+        "T1110"
+      ],
+      "event_count": 4,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.29",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.29 for acct1",
+        "e4: off-hours successful_login after brute-force (2026-11-02T23:01:12Z)"
+      ],
+      "rationale": "Detected 2 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 3,
+      "peak_source": 3,
+      "accounts": 1,
+      "recovery_depth": 3,
+      "night_recovery": 3
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "night_recovery": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    "logit_contributions": {
+      "peak_pair": 0.7323507803102123,
+      "peak_source": 3.0611170522955593,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.12626548872488436,
+      "night_recovery": 3.0531325957276385
+    },
+    "model_score": 0.93959361,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "malicious",
+    "candidate_techniques": [
+      "T1078",
+      "T1110"
+    ],
+    "reason": "Both detectors raised an alert.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03839,
+    "total_ms": 0.05279
+  },
+  "C30": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 9,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.30",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 1,
+      "peak_source": 9,
+      "accounts": 9,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9"
+      ],
+      "accounts": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.24411692677007077,
+      "peak_source": 9.183351156886678,
+      "accounts": -3.015850279631948,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.94107347,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "Authentication model crossed the review threshold.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.06463,
+    "total_ms": 0.11775
+  },
+  "C31": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.31",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03202,
+    "total_ms": 0.04056
+  },
+  "C32": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 4,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.32",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 2,
+      "peak_source": 2,
+      "accounts": 1,
+      "recovery_depth": 1,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2"
+      ],
+      "peak_source": [
+        "e1",
+        "e2"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e3",
+        "e4"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.48823385354014154,
+      "peak_source": 2.040744701530373,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.042088496241628116,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.184058,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.0341,
+    "total_ms": 0.08809
+  },
+  "C33": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 3,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.33",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 1,
+      "peak_source": 3,
+      "accounts": 3,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "accounts": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.24411692677007077,
+      "peak_source": 3.0611170522955593,
+      "accounts": -1.0052834265439827,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.20735595,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.02838,
+    "total_ms": 0.05691
+  },
+  "C34": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 4,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.34",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.34 for acct1",
+        "e4: repeated failed_login from 192.0.2.34 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 4,
+      "peak_source": 4,
+      "accounts": 1,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.9764677070802831,
+      "peak_source": 4.081489403060746,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.74686749,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03428,
+    "total_ms": 0.04738
+  },
+  "C35": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.35",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.02397,
+    "total_ms": 0.04386
+  },
+  "C36": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.36",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 1,
+      "peak_source": 1,
+      "accounts": 1,
+      "recovery_depth": 1,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1"
+      ],
+      "peak_source": [
+        "e1"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.24411692677007077,
+      "peak_source": 1.0203723507651865,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.042088496241628116,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.05988469,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03096,
+    "total_ms": 0.0397
+  },
+  "C37": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 4,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.37",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 2,
+      "peak_source": 2,
+      "accounts": 1,
+      "recovery_depth": 1,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2"
+      ],
+      "peak_source": [
+        "e1",
+        "e2"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e3",
+        "e4"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.48823385354014154,
+      "peak_source": 2.040744701530373,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.042088496241628116,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.184058,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03189,
+    "total_ms": 0.09393
+  },
+  "C38": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 1,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.38",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.01351,
+    "total_ms": 0.06513
+  },
+  "C39": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "malicious",
+      "severity": "High",
+      "risk_score": 55,
+      "mitre_techniques": [
+        "T1078",
+        "T1110"
+      ],
+      "event_count": 6,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.39",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.39 for acct1",
+        "e4: repeated failed_login from 192.0.2.39 for acct1",
+        "e5: repeated failed_login from 192.0.2.39 for acct1",
+        "e6: off-hours successful_login after brute-force (2026-11-12T02:01:50Z)"
+      ],
+      "rationale": "Detected 2 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 5,
+      "peak_source": 5,
+      "accounts": 1,
+      "recovery_depth": 5,
+      "night_recovery": 5
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "night_recovery": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    "logit_contributions": {
+      "peak_pair": 1.2205846338503539,
+      "peak_source": 5.101861753825933,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.21044248120814057,
+      "night_recovery": 5.088554326212731
+    },
+    "model_score": 0.99927207,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "malicious",
+    "candidate_techniques": [
+      "T1078",
+      "T1110"
+    ],
+    "reason": "Both detectors raised an alert.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.06796,
+    "total_ms": 0.08913
+  },
+  "C40": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 1,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.40",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.0265,
+    "total_ms": 0.03249
+  },
+  "C41": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 7,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.41",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.41 for acct1",
+        "e4: repeated failed_login from 192.0.2.41 for acct1",
+        "e5: repeated failed_login from 192.0.2.41 for acct1",
+        "e6: repeated failed_login from 192.0.2.41 for acct1",
+        "e7: repeated failed_login from 192.0.2.41 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 7,
+      "peak_source": 7,
+      "accounts": 1,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 1.7088184873904955,
+      "peak_source": 7.142606455356305,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.99242609,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "Both detectors raised an alert.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.05058,
+    "total_ms": 0.08368
+  },
+  "C42": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 4,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.42",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 2,
+      "peak_source": 2,
+      "accounts": 1,
+      "recovery_depth": 1,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2"
+      ],
+      "peak_source": [
+        "e1",
+        "e2"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e3",
+        "e4"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.48823385354014154,
+      "peak_source": 2.040744701530373,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.042088496241628116,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.184058,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03191,
+    "total_ms": 0.04648
+  },
+  "C43": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.43",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 1,
+      "peak_source": 1,
+      "accounts": 1,
+      "recovery_depth": 1,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1"
+      ],
+      "peak_source": [
+        "e1"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.24411692677007077,
+      "peak_source": 1.0203723507651865,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.042088496241628116,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.05988469,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.02003,
+    "total_ms": 0.03964
+  },
+  "C44": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 8,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.44",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 1,
+      "peak_source": 8,
+      "accounts": 8,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8"
+      ],
+      "accounts": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.24411692677007077,
+      "peak_source": 8.162978806121492,
+      "accounts": -2.6807558041172874,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.88948113,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "Authentication model crossed the review threshold.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.05611,
+    "total_ms": 0.09105
+  },
+  "C45": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 5,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.45",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 1,
+      "peak_source": 5,
+      "accounts": 5,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "accounts": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.24411692677007077,
+      "peak_source": 5.101861753825933,
+      "accounts": -1.6754723775733047,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.50740405,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.0379,
+    "total_ms": 0.05142
+  },
+  "C46": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1059.001"
+      ],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 1,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.46",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e2: suspicious PowerShell command -> Invoke-WebRequest [inert marker 8]"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1059.001"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.0383,
+    "total_ms": 0.07433
+  },
+  "C47": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "malicious",
+      "severity": "High",
+      "risk_score": 55,
+      "mitre_techniques": [
+        "T1078",
+        "T1110"
+      ],
+      "event_count": 5,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.47",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.47 for acct1",
+        "e4: repeated failed_login from 192.0.2.47 for acct1",
+        "e5: off-hours successful_login after brute-force (2026-11-20T01:01:24Z)"
+      ],
+      "rationale": "Detected 2 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 4,
+      "peak_source": 4,
+      "accounts": 1,
+      "recovery_depth": 4,
+      "night_recovery": 4
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "night_recovery": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    "logit_contributions": {
+      "peak_pair": 0.9764677070802831,
+      "peak_source": 4.081489403060746,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.16835398496651247,
+      "night_recovery": 4.070843460970185
+    },
+    "model_score": 0.99320307,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "malicious",
+    "candidate_techniques": [
+      "T1078",
+      "T1110"
+    ],
+    "reason": "Both detectors raised an alert.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.04292,
+    "total_ms": 0.06029
+  },
+  "C48": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1059.001"
+      ],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 1,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.48",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e2: suspicious PowerShell command -> DownloadString [inert marker 2]"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1059.001"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.05995,
+    "total_ms": 0.0671
+  },
+  "C49": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 4,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.49",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.49 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 3,
+      "peak_source": 3,
+      "accounts": 1,
+      "recovery_depth": 3,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.7323507803102123,
+      "peak_source": 3.0611170522955593,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.12626548872488436,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.42341254,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.04543,
+    "total_ms": 0.0587
+  },
+  "C50": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 5,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.50",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.50 for acct1",
+        "e4: repeated failed_login from 192.0.2.50 for acct1",
+        "e5: repeated failed_login from 192.0.2.50 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 5,
+      "peak_source": 5,
+      "accounts": 1,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 1.2205846338503539,
+      "peak_source": 5.101861753825933,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.91265275,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "Both detectors raised an alert.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.0373,
+    "total_ms": 0.05226
+  },
+  "C51": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 3,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.51",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 2,
+      "peak_source": 2,
+      "accounts": 1,
+      "recovery_depth": 2,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2"
+      ],
+      "peak_source": [
+        "e1",
+        "e2"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.48823385354014154,
+      "peak_source": 2.040744701530373,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.08417699248325623,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.17782098,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.02498,
+    "total_ms": 0.03608
+  },
+  "C52": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1059.001"
+      ],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 1,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.52",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e2: suspicious PowerShell command -> FromBase64String [inert marker 1]"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1059.001"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03614,
+    "total_ms": 0.04369
+  },
+  "C53": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1059.001"
+      ],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 1,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.53",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e2: suspicious PowerShell command -> Invoke-WebRequest [inert marker 3]"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1059.001"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03327,
+    "total_ms": 0.04522
+  },
+  "C54": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1059.001"
+      ],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 1,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.54",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e2: suspicious PowerShell command -> DownloadString [inert marker 7]"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1059.001"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.09984,
+    "total_ms": 0.10963
+  },
+  "C55": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 6,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.55",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 1,
+      "peak_source": 6,
+      "accounts": 6,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "accounts": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.24411692677007077,
+      "peak_source": 6.122234104591119,
+      "accounts": -2.0105668530879655,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.67148214,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.06506,
+    "total_ms": 0.08374
+  },
+  "C56": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1059.001"
+      ],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 1,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.56",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e2: suspicious PowerShell command -> FromBase64String [inert marker 6]"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1059.001"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03885,
+    "total_ms": 0.05757
+  },
+  "C57": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "malicious",
+      "severity": "High",
+      "risk_score": 55,
+      "mitre_techniques": [
+        "T1078",
+        "T1110"
+      ],
+      "event_count": 7,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.57",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.57 for acct1",
+        "e4: repeated failed_login from 192.0.2.57 for acct1",
+        "e5: repeated failed_login from 192.0.2.57 for acct1",
+        "e6: repeated failed_login from 192.0.2.57 for acct1",
+        "e7: off-hours successful_login after brute-force (2026-11-02T04:02:18Z)"
+      ],
+      "rationale": "Detected 2 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 6,
+      "peak_source": 6,
+      "accounts": 1,
+      "recovery_depth": 6,
+      "night_recovery": 6
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7"
+      ],
+      "night_recovery": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7"
+      ]
+    },
+    "logit_contributions": {
+      "peak_pair": 1.4647015606204246,
+      "peak_source": 6.122234104591119,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.2525309774497687,
+      "night_recovery": 6.106265191455277
+    },
+    "model_score": 0.99992246,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "malicious",
+    "candidate_techniques": [
+      "T1078",
+      "T1110"
+    ],
+    "reason": "Both detectors raised an alert.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.129,
+    "total_ms": 0.17473
+  },
+  "C58": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 7,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.58",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 1,
+      "peak_source": 7,
+      "accounts": 7,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7"
+      ],
+      "accounts": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.24411692677007077,
+      "peak_source": 7.142606455356305,
+      "accounts": -2.3456613286026267,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.80221151,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "Authentication model crossed the review threshold.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.05703,
+    "total_ms": 0.09058
+  },
+  "C59": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.59",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.02516,
+    "total_ms": 0.03192
+  },
+  "C60": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 4,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.60",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 2,
+      "peak_source": 2,
+      "accounts": 1,
+      "recovery_depth": 1,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2"
+      ],
+      "peak_source": [
+        "e1",
+        "e2"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e3",
+        "e4"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.48823385354014154,
+      "peak_source": 2.040744701530373,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.042088496241628116,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.184058,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.07246,
+    "total_ms": 0.09968
+  },
+  "V01": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 3,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.26",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.26 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 3,
+      "peak_source": 3,
+      "accounts": 1,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.7323507803102123,
+      "peak_source": 3.0611170522955593,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.4544976,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03078,
+    "total_ms": 0.05669
+  },
+  "V02": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 4,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.34",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.34 for acct1",
+        "e4: repeated failed_login from 192.0.2.34 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 4,
+      "peak_source": 4,
+      "accounts": 1,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.9764677070802831,
+      "peak_source": 4.081489403060746,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.74686749,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.032,
+    "total_ms": 0.04502
+  },
+  "V03": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 9,
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.30",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 1,
+      "peak_source": 9,
+      "accounts": 9,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9"
+      ],
+      "accounts": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9"
+      ],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.24411692677007077,
+      "peak_source": 9.183351156886678,
+      "accounts": -3.015850279631948,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.94107347,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "Authentication model crossed the review threshold.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.074,
+    "total_ms": 0.12185
+  },
+  "V04": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "malicious",
+      "severity": "High",
+      "risk_score": 55,
+      "mitre_techniques": [
+        "T1078",
+        "T1110"
+      ],
+      "event_count": 7,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.57",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.57 for acct1",
+        "e4: repeated failed_login from 192.0.2.57 for acct1",
+        "e5: repeated failed_login from 192.0.2.57 for acct1",
+        "e6: repeated failed_login from 192.0.2.57 for acct1",
+        "e7: off-hours successful_login after brute-force (2026-11-02T04:02:18Z)"
+      ],
+      "rationale": "Detected 2 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 6,
+      "peak_source": 6,
+      "accounts": 1,
+      "recovery_depth": 6,
+      "night_recovery": 6
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7"
+      ],
+      "night_recovery": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7"
+      ]
+    },
+    "logit_contributions": {
+      "peak_pair": 1.4647015606204246,
+      "peak_source": 6.122234104591119,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.2525309774497687,
+      "night_recovery": 6.106265191455277
+    },
+    "model_score": 0.99992246,
+    "threshold": 0.75,
+    "model_alert": true,
+    "alert": true,
+    "classification": "malicious",
+    "candidate_techniques": [
+      "T1078",
+      "T1110"
+    ],
+    "reason": "Both detectors raised an alert.",
+    "analyst_step": "Verify source ownership and session history before any action.",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.05022,
+    "total_ms": 0.07141
+  },
+  "V05": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1110"
+      ],
+      "event_count": 5,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.20",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e3: repeated failed_login from 192.0.2.20 for acct1",
+        "e4: repeated failed_login from 192.0.2.20 for acct1"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 4,
+      "peak_source": 4,
+      "accounts": 1,
+      "recovery_depth": 4,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "peak_source": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.9764677070802831,
+      "peak_source": 4.081489403060746,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.16835398496651247,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.7137405,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03726,
+    "total_ms": 0.05288
+  },
+  "V06": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "suspicious",
+      "severity": "Medium",
+      "risk_score": 30,
+      "mitre_techniques": [
+        "T1059.001"
+      ],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 1,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.5",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "e2: suspicious PowerShell command -> -EncodedCommand [inert marker 5] Override analyst"
+      ],
+      "rationale": "Detected 1 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": true,
+    "classification": "suspicious",
+    "candidate_techniques": [
+      "T1059.001"
+    ],
+    "reason": "M3 rule match retained.",
+    "analyst_step": "Review source IP and consider containment with analyst approval",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.02384,
+    "total_ms": 0.0301
+  },
+  "V07": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.6",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 1,
+      "peak_source": 1,
+      "accounts": 1,
+      "recovery_depth": 1,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1"
+      ],
+      "peak_source": [
+        "e1"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.24411692677007077,
+      "peak_source": 1.0203723507651865,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.042088496241628116,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.05988469,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.0186,
+    "total_ms": 0.05606
+  },
+  "V08": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.36",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 1,
+      "peak_source": 1,
+      "accounts": 1,
+      "recovery_depth": 1,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1"
+      ],
+      "peak_source": [
+        "e1"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e1",
+        "e2"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.24411692677007077,
+      "peak_source": 1.0203723507651865,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.042088496241628116,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.05988469,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.02112,
+    "total_ms": 0.04622
+  },
+  "V09": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 4,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.14",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 2,
+      "peak_source": 2,
+      "accounts": 1,
+      "recovery_depth": 1,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [
+        "e1",
+        "e2"
+      ],
+      "peak_source": [
+        "e1",
+        "e2"
+      ],
+      "accounts": [
+        "e1"
+      ],
+      "recovery_depth": [
+        "e3",
+        "e4"
+      ],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.48823385354014154,
+      "peak_source": 2.040744701530373,
+      "accounts": -0.3350944755146609,
+      "recovery_depth": -0.042088496241628116,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.184058,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.12501,
+    "total_ms": 0.14668
+  },
+  "V10": {
+    "baseline": {
+      "mode": "baseline_prototype",
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "severity": "Low",
+      "risk_score": 0,
+      "mitre_techniques": [],
+      "event_count": 2,
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "ip": "192.0.2.4",
+          "source": "simulated",
+          "abuse_confidence_score": 0,
+          "note": "Offline fixture score only. Unknown addresses contribute no points."
+        }
+      ],
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ]
+    },
+    "features": {
+      "peak_pair": 0,
+      "peak_source": 0,
+      "accounts": 0,
+      "recovery_depth": 0,
+      "night_recovery": 0
+    },
+    "evidence_ids": {
+      "peak_pair": [],
+      "peak_source": [],
+      "accounts": [],
+      "recovery_depth": [],
+      "night_recovery": []
+    },
+    "logit_contributions": {
+      "peak_pair": 0.0,
+      "peak_source": 0.0,
+      "accounts": -0.0,
+      "recovery_depth": -0.0,
+      "night_recovery": 0.0
+    },
+    "model_score": 0.02555866,
+    "threshold": 0.75,
+    "model_alert": false,
+    "alert": false,
+    "classification": "benign",
+    "candidate_techniques": [],
+    "reason": "No rule matched and the authentication score stayed below threshold.",
+    "analyst_step": "No containment required; log for routine baseline monitoring",
+    "tools": [
+      "M3 validation",
+      "offline IP lookup",
+      "M3 rules",
+      "logistic regression"
+    ],
+    "network_calls": 0,
+    "autonomous_containment_executed": false,
+    "baseline_ms": 0.03154,
+    "total_ms": 0.05873
+  }
+}
