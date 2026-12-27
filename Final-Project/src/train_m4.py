@@ -41,7 +41,7 @@ def train():
                 grad[j] += error * value / len(rows)
         w = [v - 0.12 * g for v, g in zip(w, grad)]
     return dict(features=list(FEATURES), intercept=w[0], weights=dict(zip(FEATURES, w[1:])),
-                threshold=0.5, algorithm="L2 logistic regression", seed=412, rows=len(rows))
+                threshold=0.75, algorithm="L2 logistic regression", seed=412, rows=len(rows))
 
 
 if __name__ == "__main__":

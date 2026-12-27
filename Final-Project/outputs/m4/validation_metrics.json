@@ -1,0 +1,113 @@
+{
+  "0.75": {
+    "mapping_exact": 0.85,
+    "counts": {
+      "TN": 21,
+      "exact": 51,
+      "matches": 40,
+      "assigned": 44,
+      "expected": 45,
+      "TP": 32,
+      "critical": 10,
+      "found": 10,
+      "FN": 3,
+      "FP": 4
+    },
+    "accuracy": 0.88333,
+    "precision": 0.88889,
+    "recall": 0.91429,
+    "fpr": 0.16,
+    "f1": 0.90141,
+    "critical_recall": 1.0,
+    "mapping_precision": 0.90909,
+    "mapping_recall": 0.88889,
+    "min_ms": 0.03644,
+    "mean_ms": 0.0979625,
+    "p95_ms": 0.18349,
+    "median_ms": 0.08285000000000001,
+    "max_ms": 0.67023,
+    "errors": [
+      "H07",
+      "H10",
+      "H14",
+      "H36",
+      "H37",
+      "H39",
+      "H57"
+    ]
+  },
+  "M3": {
+    "mapping_exact": 0.8,
+    "counts": {
+      "TN": 24,
+      "exact": 48,
+      "matches": 34,
+      "assigned": 35,
+      "expected": 45,
+      "TP": 28,
+      "critical": 10,
+      "found": 10,
+      "FN": 7,
+      "FP": 1
+    },
+    "accuracy": 0.86667,
+    "precision": 0.96552,
+    "recall": 0.8,
+    "fpr": 0.04,
+    "f1": 0.875,
+    "critical_recall": 1.0,
+    "mapping_precision": 0.97143,
+    "mapping_recall": 0.75556,
+    "min_ms": 0.02992,
+    "mean_ms": 0.07600716666666667,
+    "p95_ms": 0.14339,
+    "median_ms": 0.06019,
+    "max_ms": 0.64864,
+    "errors": [
+      "H07",
+      "H13",
+      "H14",
+      "H15",
+      "H25",
+      "H36",
+      "H54",
+      "H57"
+    ]
+  },
+  "0.5": {
+    "mapping_exact": 0.86667,
+    "counts": {
+      "TN": 19,
+      "exact": 52,
+      "matches": 43,
+      "assigned": 49,
+      "expected": 45,
+      "TP": 35,
+      "critical": 10,
+      "found": 10,
+      "FP": 6,
+      "FN": 0
+    },
+    "accuracy": 0.9,
+    "precision": 0.85366,
+    "recall": 1.0,
+    "fpr": 0.24,
+    "f1": 0.92105,
+    "critical_recall": 1.0,
+    "mapping_precision": 0.87755,
+    "mapping_recall": 0.95556,
+    "min_ms": 0.02831,
+    "mean_ms": 0.0747655,
+    "p95_ms": 0.14046,
+    "median_ms": 0.06398999999999999,
+    "max_ms": 0.16516,
+    "errors": [
+      "H10",
+      "H30",
+      "H36",
+      "H37",
+      "H39",
+      "H59"
+    ]
+  }
+}

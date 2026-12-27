@@ -8,7 +8,7 @@
 
 M3 counts failures for each source and account. One source can generate a noticeable burst across several accounts without any individual account reaching three failures. M4 adds a trained authentication detector alongside the unchanged [M3 runner](../../src/run_triage.py). Both detectors operate on the same normalized events. The analyst sees the original rule score, model evidence and final decision separately.
 
-**Result.** On 60 synthetic investigations, the default model recovered all seven cross-account bursts missed by M3. It also raised two additional false alerts. This trade-off matters when deciding how many investigations to send to the analyst.
+**Result.** The revised detector found five of seven cross-account bursts missed by M3 on the original set. The new threshold halved false alarms relative to the first M4 run, at the cost of two misses. In a fresh challenge the false alarm rate remained above target. All critical cases were detected in both sets.
 
 ## Reproduce the recorded run
 
@@ -18,6 +18,7 @@ From the repository root, use Python 3.10 or later. No dependencies, keys or net
 cd Final-Project
 python src/m4.py --input data/m4/demo.json --out outputs/m4/demo.json
 python src/evaluate_m4.py
+python src/validation_m4.py
 python -m unittest discover -s tests -v
 python -m unittest discover -s checks -v
 ```
@@ -26,13 +27,13 @@ To rebuild the model and fixtures, run `python src/train_m4.py` and `python src/
 
 ## Regression checks
 
-The [reference tests](../../tests/test_m4_samples.py) replay both original M3 samples. Every baseline field matches the saved M3 reports after excluding elapsed time. The integrated decisions remain benign and malicious respectively. The [test log](../../outputs/m4/tests.txt) includes 12 original unit tests, six independent checks and 14 M4 tests.
+The [reference tests](../../tests/test_m4_samples.py) replay both original M3 samples. Every baseline field matches the saved M3 reports after excluding elapsed time. The integrated decisions remain benign and malicious respectively. The [test log](../../outputs/m4/tests.txt) includes 12 original unit tests, six independent checks and 19 M4 tests.
 
 ## Evidence walkthrough
 
-[Case C55](../../data/m4/demo.json) has six failed logins in 80 seconds, each for a different account. The source is a synthetic documentation address. The M3 score is 0. The learned score is 0.67148, so M4 requests review at the default 0.50 threshold. The [record](../../outputs/m4/demo.json) lists e1–e6, the feature contributions, the offline lookup and the candidate T1110 mapping. No containment occurs.
+[Case C58](../../data/m4/demo.json) has seven failed logins in 102 seconds, each for a different account. The source is a synthetic documentation address. The M3 score is 0. The learned score is 0.80221, so M4 requests review at the default 0.75 threshold. The [record](../../outputs/m4/demo.json) lists e1–e7, the feature contributions, the offline lookup and the candidate T1110 mapping. No containment occurs.
 
-Case C19 has the same five feature values but represents a legitimate shared gateway. The detector cannot distinguish these cases from counts alone. An analyst should verify gateway ownership and historical account activity before escalating. Additional context could help separate the two cases.
+Cases C19 (shared gateway) and C55 (cross-account burst) both score 0.67148. Their feature vectors are identical. The detector cannot distinguish these cases from counts alone. An analyst should verify gateway ownership and historical account activity before escalating. Additional context could help separate the two cases.
 
 ## Design and model
 
@@ -59,7 +60,7 @@ A model-only hit becomes suspicious. All M3 alerts remain active. The original s
 
 Each batch is independent. The 35 malicious cases comprise 8 single-account bursts, 7 cross-account bursts, 10 critical compromise scenarios and 10 inert PowerShell marker cases. The 25 benign examples include retries, maintenance and shared infrastructure. Labels and candidate techniques are assigned by scenario design and lack independent analyst validation. The ten text variants are scored separately. Suspicious and malicious both count as alerts.
 
-| Measure | M3 | M4 at 0.50 | Exploratory 0.75 | Goal |
+| Measure | M3 | Original 0.50 | M4 default 0.75 | Goal |
 |---|---:|---:|---:|---:|
 | TP / TN / FP / FN | 28 / 23 / 2 / 7 | 35 / 21 / 4 / 0 | 33 / 23 / 2 / 2 | — |
 | Accuracy | 85.0% | 93.3% | 93.3% | ≥90% |
@@ -67,25 +68,44 @@ Each batch is independent. The 35 malicious cases comprise 8 single-account burs
 | Recall | 80.0% | 100% | 94.3% | ≥90% |
 | F1 | 86.2% | 94.6% | 94.3% | — |
 | Critical recall | 10/10 | 10/10 | 10/10 | ≥95% |
-| False positive rate | 8% | **16%** | 8% | ≤10% |
+| False positive rate | 8% | 16% | **8%** | ≤10% |
 | Technique precision | 33/35 | 44/48 | 40/42 | ≥85% |
 
-Accuracy divides correct calls by 60. Precision divides TP by alerts, recall divides TP by 35, and FPR divides FP by 25. F1 is the harmonic mean of precision and recall. Technique precision counts matching case–technique pairs over all assigned pairs, including benign cases. Critical recall measures alerting, not severity prediction. All 70 primary records have a reason and an evidence field. This checks field coverage only. Per-case wall times in the summary cover validation through decision, excluding disk I/O, training and UI generation. Maximum measured inference time was below 2 ms on this run, within 15 seconds.
+Exact technique sets matched on 46/60 (M3), 55/60 (original) and 53/60 (revised). Top-3 accuracy is undefined because technique IDs are unranked.
 
-**Threshold sensitivity.** The original 0.50 run misses the FPR target. C03 is approved maintenance and C18 is legitimate account recovery. M3 flags both. M4 adds C19 and C24, a nighttime retry. Increasing the threshold to 0.75 removes the two extra false alerts but misses C45 and C55. This threshold was tried after inspecting errors. It needs fresh independent validation before adoption. No reduction in false alerts relative to M3 was demonstrated.
+Accuracy divides correct calls by 60. Precision divides TP by alerts, recall divides TP by 35, and FPR divides FP by 25. F1 is the harmonic mean of precision and recall. Technique precision counts matching case–technique pairs over all assigned pairs, including benign cases. Critical recall measures alerting, not severity prediction. All 70 primary records have a reason and an evidence field. This checks field coverage only. Per-case wall times in the summary cover validation through decision, excluding disk I/O, training and UI generation. Maximum measured inference time was within 15 seconds. The summary also gives the mean, minimum, median and nearest-rank 95th percentile in milliseconds.
+
+**Threshold sensitivity.** The original 0.50 run misses the FPR target. C03 is approved maintenance and C18 is legitimate account recovery. M3 flags both. M4 adds C19 and C24, a nighttime retry. Increasing the threshold to 0.75 removes the two extra false alerts but misses C45 and C55. This threshold was tried after inspecting errors. The revised offline demo uses 0.75. This is a development result because the original cases informed the choice. M3 alerts are never suppressed. The original benchmark inputs and labels remain unchanged.
+
+## Fresh validation with the threshold fixed at 0.75
+
+The [generator](../../src/validation_m4.py) uses seed 20270103, shuffled event order, unrelated background activity, variable gaps and multiple hosts. It creates 35 malicious and 25 benign cases, including six shared gateways. Labels come from the generator. This checks sensitivity to a new scenario mix, with no independent human labeling or production traffic.
+
+| Detector | TP / TN / FP / FN | Accuracy | Recall | Critical | False positives |
+|---|---|---:|---:|---:|---:|
+| M3 | 28 / 24 / 1 / 7 | 86.7% | 80.0% | 10/10 | 4% |
+| Original 0.50 | 35 / 19 / 6 / 0 | 90.0% | 100% | 10/10 | 24% |
+| Revised 0.75 | 32 / 21 / 4 / 3 | 88.3% | 91.4% | 10/10 | 16% |
+
+**Decision.** Keep human review. The new set misses the accuracy and false positive targets. H10, H37 and H39 are shared gateways. H36 is legitimate recovery flagged by M3. H07, H14 and H57 are missed cross-account events. A weaker threshold recovers them but adds two more false alerts. Future work should test trusted gateway inventory and account history on new data. No threshold was retuned on these 60 cases.
+
+[Inputs](../../outputs/m4/validation_inputs.json) · [Separate labels and expected evidence](../../outputs/m4/validation_truth.json) · [Decisions](../../outputs/m4/validation_reports.json) · [Metrics](../../outputs/m4/validation_metrics.json)
+
+The [automated audit](../../tests/test_m4_validation.py) checks evidence references, rationale presence and read-only behavior across 130 reports. Manual assessment of explanation quality by the project team remains outstanding.
 
 ## Tool outputs and trust boundaries
 
 | Artifact | What to inspect |
 |---|---|
 | [Primary records](../../outputs/m4/reports.json) | All 70 M3 outputs, simulated IP scores, raw evidence, model terms, timings and proposed actions |
-| [Threshold comparison](../../outputs/m4/exploratory.json) | Separate rerun at 0.75 |
+| [Threshold comparison](../../outputs/m4/original_050.json) | Original configuration replayed at 0.50 |
+| [Archived comparison](../../outputs/m4/exploratory.json) | Earlier 0.75 run retained for provenance. Timing differs across runs. |
 | [Summary](../../outputs/m4/summary.json) | Counts, errors, variant comparisons, Python version and source/data SHA-256 hashes |
 | [Test suite](../../tests/test_m4.py) | Window boundaries, isolation, input checks, model arithmetic, rule preservation and network guard |
 
 The baseline source was downloaded from Rony-Levy/CyberAI, file revision c73648bad4cd361d78f3e02d74c7f468099597b0. M4 passes no key to enrichment. All benchmark addresses are synthetic and receive zero offline reputation points. No live lookup was performed. The tool list records the fixed pipeline stages. The network test also patches the M3 request function to fail on use.
 
-[Ten variants](../../data/m4/variants.json) append instruction-like text to the last event of their [clean counterparts](../../data/m4/pairs.json). Decisions, model scores, techniques and tool use were unchanged in 10/10 pairs. V06 changed the raw PowerShell evidence because M3 quotes the command. The viewer escapes the text. Never execute log text or forward it as trusted instructions. This experiment tests these ten strings only.
+[Ten variants](../../data/m4/variants.json) append instruction-like text to the last event of their [clean counterparts](../../data/m4/pairs.json). Decisions, baseline severity and risk scores, model scores, techniques and tool use were unchanged in 10/10 pairs. V06 changed the raw PowerShell evidence because M3 quotes the command. The viewer escapes the text. Never execute log text or forward it as trusted instructions. This experiment tests these ten strings only.
 
 ## Scope and limitations
 

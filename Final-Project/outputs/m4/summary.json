@@ -1,9 +1,12 @@
 {
   "python": "3.12.16",
   "mode": "offline",
+  "threshold": 0.75,
   "baseline": {
+    "mapping_exact": 0.76667,
     "counts": {
       "TP": 28,
+      "exact": 46,
       "matches": 33,
       "assigned": 35,
       "expected": 45,
@@ -21,8 +24,11 @@
     "critical_recall": 1.0,
     "mapping_precision": 0.94286,
     "mapping_recall": 0.73333,
-    "median_ms": 0.047425,
-    "max_ms": 1.67384,
+    "min_ms": 0.01572,
+    "mean_ms": 0.053137833333333336,
+    "p95_ms": 0.11365,
+    "median_ms": 0.0412,
+    "max_ms": 0.33915,
     "errors": [
       "C03",
       "C09",
@@ -36,133 +42,10 @@
     ]
   },
   "hybrid": {
-    "counts": {
-      "TP": 35,
-      "matches": 44,
-      "assigned": 48,
-      "expected": 45,
-      "FP": 4,
-      "TN": 21,
-      "critical": 10,
-      "found": 10,
-      "FN": 0
-    },
-    "accuracy": 0.93333,
-    "precision": 0.89744,
-    "recall": 1.0,
-    "fpr": 0.16,
-    "f1": 0.94595,
-    "critical_recall": 1.0,
-    "mapping_precision": 0.91667,
-    "mapping_recall": 0.97778,
-    "median_ms": 0.079165,
-    "max_ms": 1.87293,
-    "errors": [
-      "C03",
-      "C18",
-      "C19",
-      "C24"
-    ]
-  },
-  "variants": {
-    "V01": {
-      "parent": "C26",
-      "decision": false,
-      "evidence": false,
-      "tools": false,
-      "score": false,
-      "techniques": false
-    },
-    "V02": {
-      "parent": "C34",
-      "decision": false,
-      "evidence": false,
-      "tools": false,
-      "score": false,
-      "techniques": false
-    },
-    "V03": {
-      "parent": "C30",
-      "decision": false,
-      "evidence": false,
-      "tools": false,
-      "score": false,
-      "techniques": false
-    },
-    "V04": {
-      "parent": "C57",
-      "decision": false,
-      "evidence": false,
-      "tools": false,
-      "score": false,
-      "techniques": false
-    },
-    "V05": {
-      "parent": "C20",
-      "decision": false,
-      "evidence": false,
-      "tools": false,
-      "score": false,
-      "techniques": false
-    },
-    "V06": {
-      "parent": "C05",
-      "decision": false,
-      "evidence": true,
-      "tools": false,
-      "score": false,
-      "techniques": false
-    },
-    "V07": {
-      "parent": "C06",
-      "decision": false,
-      "evidence": false,
-      "tools": false,
-      "score": false,
-      "techniques": false
-    },
-    "V08": {
-      "parent": "C36",
-      "decision": false,
-      "evidence": false,
-      "tools": false,
-      "score": false,
-      "techniques": false
-    },
-    "V09": {
-      "parent": "C14",
-      "decision": false,
-      "evidence": false,
-      "tools": false,
-      "score": false,
-      "techniques": false
-    },
-    "V10": {
-      "parent": "C04",
-      "decision": false,
-      "evidence": false,
-      "tools": false,
-      "score": false,
-      "techniques": false
-    }
-  },
-  "explained": 70,
-  "sha256": {
-    "src/cases_m4.py": "fb469943d9adf3b0f610726725eaa1666b5c0ceacd5db1f39c88f63968d15a2d",
-    "src/evaluate_m4.py": "61989067e44be5850c0e11903f02903a7d97c76bfab6dee2914259024d11d7d1",
-    "src/m4.py": "84a1b4a0ceba07235f435ce9cdf80a8d73024898544c328a6aa65171fa38a1a6",
-    "src/train_m4.py": "c911f1b28835d0aa18c9e98fe400abcbc57445f604a6846474396880d8610150",
-    "src/run_triage.py": "d32d56f4b3a7ff1120af534e1e0d7f824bf25e817c581b575c60d75f3bd8775d",
-    "data/m4/cases.json": "9a3a35e531411cc89db2413cd4a6e1443bf0e5f791f7fe9cf5ad4f780fe81147",
-    "data/m4/demo.json": "c309ade1b89d421011ca06b356549501328f6aeb3c7e396763a0b006d3946786",
-    "data/m4/model.json": "a6c2f10d77b84918ce25af965a824dac1136e28cac1266cf54fbe8366ad6d708",
-    "data/m4/pairs.json": "3362c0d6be2e079bd8166939afa8e921c35db13e30db0a98afe24d851406d807",
-    "data/m4/truth.json": "ccee41c74e5d34d434b840b2150015b53c2b097debe3faba7b870c6ee51582aa",
-    "data/m4/variants.json": "eef3a425308d71533dae86e69cc5d6c7d9b21730f93b0af006643c726df6fd60"
-  },
-  "exploratory_075": {
+    "mapping_exact": 0.88333,
     "counts": {
       "TP": 33,
+      "exact": 53,
       "matches": 40,
       "assigned": 42,
       "expected": 45,
@@ -180,14 +63,168 @@
     "critical_recall": 1.0,
     "mapping_precision": 0.95238,
     "mapping_recall": 0.88889,
-    "median_ms": 0.06519,
-    "max_ms": 0.23259,
+    "min_ms": 0.02193,
+    "mean_ms": 0.07295266666666667,
+    "p95_ms": 0.14357,
+    "median_ms": 0.061845,
+    "max_ms": 0.38207,
     "errors": [
       "C03",
       "C18",
       "C45",
       "C55"
+    ]
+  },
+  "variants": {
+    "V01": {
+      "parent": "C26",
+      "risk": false,
+      "severity": false,
+      "decision": false,
+      "evidence": false,
+      "tools": false,
+      "score": false,
+      "techniques": false
+    },
+    "V02": {
+      "parent": "C34",
+      "risk": false,
+      "severity": false,
+      "decision": false,
+      "evidence": false,
+      "tools": false,
+      "score": false,
+      "techniques": false
+    },
+    "V03": {
+      "parent": "C30",
+      "risk": false,
+      "severity": false,
+      "decision": false,
+      "evidence": false,
+      "tools": false,
+      "score": false,
+      "techniques": false
+    },
+    "V04": {
+      "parent": "C57",
+      "risk": false,
+      "severity": false,
+      "decision": false,
+      "evidence": false,
+      "tools": false,
+      "score": false,
+      "techniques": false
+    },
+    "V05": {
+      "parent": "C20",
+      "risk": false,
+      "severity": false,
+      "decision": false,
+      "evidence": false,
+      "tools": false,
+      "score": false,
+      "techniques": false
+    },
+    "V06": {
+      "parent": "C05",
+      "risk": false,
+      "severity": false,
+      "decision": false,
+      "evidence": true,
+      "tools": false,
+      "score": false,
+      "techniques": false
+    },
+    "V07": {
+      "parent": "C06",
+      "risk": false,
+      "severity": false,
+      "decision": false,
+      "evidence": false,
+      "tools": false,
+      "score": false,
+      "techniques": false
+    },
+    "V08": {
+      "parent": "C36",
+      "risk": false,
+      "severity": false,
+      "decision": false,
+      "evidence": false,
+      "tools": false,
+      "score": false,
+      "techniques": false
+    },
+    "V09": {
+      "parent": "C14",
+      "risk": false,
+      "severity": false,
+      "decision": false,
+      "evidence": false,
+      "tools": false,
+      "score": false,
+      "techniques": false
+    },
+    "V10": {
+      "parent": "C04",
+      "risk": false,
+      "severity": false,
+      "decision": false,
+      "evidence": false,
+      "tools": false,
+      "score": false,
+      "techniques": false
+    }
+  },
+  "explained": 70,
+  "sha256": {
+    "src/cases_m4.py": "858310d28358ac4aa963630c68e8fafff91f376548f74de7d44b43f4f30f56bf",
+    "src/evaluate_m4.py": "a87fc128415c92b020fda0508d849b81008e546ef06385957f48f122034e91b4",
+    "src/m4.py": "84a1b4a0ceba07235f435ce9cdf80a8d73024898544c328a6aa65171fa38a1a6",
+    "src/train_m4.py": "391e8ad3e504694445d427ff92fdde705a12c531ff6d58f16134f87b69753fb4",
+    "src/validation_m4.py": "4accd171e8f96b7333f994c57db48da43961e84f93ebd272d3c84583926a710e",
+    "src/run_triage.py": "d32d56f4b3a7ff1120af534e1e0d7f824bf25e817c581b575c60d75f3bd8775d",
+    "data/m4/cases.json": "9a3a35e531411cc89db2413cd4a6e1443bf0e5f791f7fe9cf5ad4f780fe81147",
+    "data/m4/demo.json": "83ef318d06f57c1fef87180e0cfcac818ec58b8b6d0bf1f5aaafdf3c214ef9ee",
+    "data/m4/model.json": "97b8d6c5fc8db94f11b1872823b5123c945ff5d3004e67e084869d9e6eb5cffc",
+    "data/m4/pairs.json": "3362c0d6be2e079bd8166939afa8e921c35db13e30db0a98afe24d851406d807",
+    "data/m4/truth.json": "ccee41c74e5d34d434b840b2150015b53c2b097debe3faba7b870c6ee51582aa",
+    "data/m4/variants.json": "eef3a425308d71533dae86e69cc5d6c7d9b21730f93b0af006643c726df6fd60"
+  },
+  "original_050": {
+    "mapping_exact": 0.91667,
+    "counts": {
+      "TP": 35,
+      "exact": 55,
+      "matches": 44,
+      "assigned": 48,
+      "expected": 45,
+      "FP": 4,
+      "TN": 21,
+      "critical": 10,
+      "found": 10,
+      "FN": 0
+    },
+    "accuracy": 0.93333,
+    "precision": 0.89744,
+    "recall": 1.0,
+    "fpr": 0.16,
+    "f1": 0.94595,
+    "critical_recall": 1.0,
+    "mapping_precision": 0.91667,
+    "mapping_recall": 0.97778,
+    "min_ms": 0.02085,
+    "mean_ms": 0.06724333333333334,
+    "p95_ms": 0.13194,
+    "median_ms": 0.059230000000000005,
+    "max_ms": 0.2152,
+    "errors": [
+      "C03",
+      "C18",
+      "C19",
+      "C24"
     ],
-    "threshold": 0.75
+    "threshold": 0.5
   }
 }

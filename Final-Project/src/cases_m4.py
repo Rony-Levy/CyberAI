@@ -75,4 +75,4 @@ for i, parent in enumerate(list(labels)[::6]):
 
 for name, obj in [("cases", cases), ("truth", labels), ("variants", variants), ("pairs", pairs)]:
     (DATA / (name+".json")).write_text(json.dumps(obj, sort_keys=True, indent=2)+"\n")
-(DATA / "demo.json").write_text(json.dumps(cases[list(labels)[9]], indent=2)+"\n")
+(DATA / "demo.json").write_text(json.dumps(cases[list(labels)[10]], indent=2)+"\n")

@@ -6,12 +6,12 @@
     "severity": "Low",
     "risk_score": 0,
     "mitre_techniques": [],
-    "event_count": 6,
+    "event_count": 7,
     "successful_logins": 0,
     "suspicious_powershell_count": 0,
     "threat_intelligence": [
       {
-        "ip": "192.0.2.55",
+        "ip": "192.0.2.58",
         "source": "simulated",
         "abuse_confidence_score": 0,
         "note": "Offline fixture score only. Unknown addresses contribute no points."
@@ -27,8 +27,8 @@
   },
   "features": {
     "peak_pair": 1,
-    "peak_source": 6,
-    "accounts": 6,
+    "peak_source": 7,
+    "accounts": 7,
     "recovery_depth": 0,
     "night_recovery": 0
   },
@@ -42,7 +42,8 @@
       "e3",
       "e4",
       "e5",
-      "e6"
+      "e6",
+      "e7"
     ],
     "accounts": [
       "e1",
@@ -50,20 +51,21 @@
       "e3",
       "e4",
       "e5",
-      "e6"
+      "e6",
+      "e7"
     ],
     "recovery_depth": [],
     "night_recovery": []
   },
   "logit_contributions": {
     "peak_pair": 0.24411692677007077,
-    "peak_source": 6.122234104591119,
-    "accounts": -2.0105668530879655,
+    "peak_source": 7.142606455356305,
+    "accounts": -2.3456613286026267,
     "recovery_depth": -0.0,
     "night_recovery": 0.0
   },
-  "model_score": 0.67148214,
-  "threshold": 0.5,
+  "model_score": 0.80221151,
+  "threshold": 0.75,
   "model_alert": true,
   "alert": true,
   "classification": "suspicious",
@@ -80,6 +82,6 @@
   ],
   "network_calls": 0,
   "autonomous_containment_executed": false,
-  "baseline_ms": 2.63623,
-  "total_ms": 2.70484
+  "baseline_ms": 0.18263,
+  "total_ms": 0.23336
 }

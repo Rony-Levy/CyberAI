@@ -1,0 +1,2962 @@
+{
+  "H01": [
+    {
+      "event_id": "H01-2",
+      "timestamp": "2026-12-02T23:00:52+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.1",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H01-0",
+      "timestamp": "2026-12-02T23:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.101",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H01-1",
+      "timestamp": "2026-12-02T23:00:23+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.1",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H02": [
+    {
+      "event_id": "H02-3",
+      "timestamp": "2026-12-03T04:01:36+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.2",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H02-2",
+      "timestamp": "2026-12-03T04:00:51+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.2",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H02-4",
+      "timestamp": "2026-12-03T04:02:01+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.2",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H02-1",
+      "timestamp": "2026-12-03T04:00:43+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.2",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H02-6",
+      "timestamp": "2026-12-03T04:02:30+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.2",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H02-5",
+      "timestamp": "2026-12-03T04:02:21+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.2",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H02-0",
+      "timestamp": "2026-12-03T04:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.102",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H03": [
+    {
+      "event_id": "H03-2",
+      "timestamp": "2026-12-04T00:00:59+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.3",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H03-4",
+      "timestamp": "2026-12-04T00:01:50+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.3",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H03-3",
+      "timestamp": "2026-12-04T00:01:23+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.3",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H03-5",
+      "timestamp": "2026-12-04T00:01:57+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.3",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H03-0",
+      "timestamp": "2026-12-04T00:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.103",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H03-1",
+      "timestamp": "2026-12-04T00:00:32+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.3",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H04": [
+    {
+      "event_id": "H04-1",
+      "timestamp": "2026-12-05T10:00:03+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.4",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H04-0",
+      "timestamp": "2026-12-05T10:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.104",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H04-2",
+      "timestamp": "2026-12-05T10:00:08+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.4",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H05": [
+    {
+      "event_id": "H05-0",
+      "timestamp": "2026-12-06T05:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.105",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H05-1",
+      "timestamp": "2026-12-06T05:00:25+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.5",
+      "hostname": "host-3",
+      "event_type": "process_start",
+      "process": "powershell.exe",
+      "command_line": "Get-Date [inert fixture]"
+    }
+  ],
+  "H06": [
+    {
+      "event_id": "H06-1",
+      "timestamp": "2026-12-07T15:00:16+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.6",
+      "hostname": "host-2",
+      "event_type": "process_start",
+      "process": "powershell.exe",
+      "command_line": "Get-Date [inert fixture]"
+    },
+    {
+      "event_id": "H06-0",
+      "timestamp": "2026-12-07T15:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.106",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H07": [
+    {
+      "event_id": "H07-4",
+      "timestamp": "2026-12-08T13:01:39+00:00",
+      "user": "user4",
+      "source_ip": "198.51.100.7",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H07-6",
+      "timestamp": "2026-12-08T13:02:25+00:00",
+      "user": "user6",
+      "source_ip": "198.51.100.7",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H07-3",
+      "timestamp": "2026-12-08T13:01:14+00:00",
+      "user": "user3",
+      "source_ip": "198.51.100.7",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H07-1",
+      "timestamp": "2026-12-08T13:00:43+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.7",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H07-2",
+      "timestamp": "2026-12-08T13:01:04+00:00",
+      "user": "user2",
+      "source_ip": "198.51.100.7",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H07-5",
+      "timestamp": "2026-12-08T13:02:07+00:00",
+      "user": "user5",
+      "source_ip": "198.51.100.7",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H07-0",
+      "timestamp": "2026-12-08T13:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.107",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H08": [
+    {
+      "event_id": "H08-1",
+      "timestamp": "2026-12-09T00:00:30+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.8",
+      "hostname": "host-3",
+      "event_type": "process_start",
+      "process": "powershell.exe",
+      "command_line": "DownloadString [inert fixture]"
+    },
+    {
+      "event_id": "H08-0",
+      "timestamp": "2026-12-09T00:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.108",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H09": [
+    {
+      "event_id": "H09-3",
+      "timestamp": "2026-12-10T20:00:38+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.9",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H09-1",
+      "timestamp": "2026-12-10T20:00:13+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.9",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H09-6",
+      "timestamp": "2026-12-10T20:01:50+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.9",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H09-0",
+      "timestamp": "2026-12-10T20:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.109",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H09-2",
+      "timestamp": "2026-12-10T20:00:24+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.9",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H09-4",
+      "timestamp": "2026-12-10T20:01:02+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.9",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H09-5",
+      "timestamp": "2026-12-10T20:01:17+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.9",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H10": [
+    {
+      "event_id": "H10-5",
+      "timestamp": "2026-12-11T06:01:47+00:00",
+      "user": "user5",
+      "source_ip": "198.51.100.10",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H10-1",
+      "timestamp": "2026-12-11T06:00:16+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.10",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H10-7",
+      "timestamp": "2026-12-11T06:02:32+00:00",
+      "user": "user7",
+      "source_ip": "198.51.100.10",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H10-2",
+      "timestamp": "2026-12-11T06:00:41+00:00",
+      "user": "user2",
+      "source_ip": "198.51.100.10",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H10-6",
+      "timestamp": "2026-12-11T06:02:26+00:00",
+      "user": "user6",
+      "source_ip": "198.51.100.10",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H10-3",
+      "timestamp": "2026-12-11T06:01:05+00:00",
+      "user": "user3",
+      "source_ip": "198.51.100.10",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H10-4",
+      "timestamp": "2026-12-11T06:01:11+00:00",
+      "user": "user4",
+      "source_ip": "198.51.100.10",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H10-8",
+      "timestamp": "2026-12-11T06:02:42+00:00",
+      "user": "user8",
+      "source_ip": "198.51.100.10",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H10-0",
+      "timestamp": "2026-12-11T06:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.110",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H11": [
+    {
+      "event_id": "H11-1",
+      "timestamp": "2026-12-12T09:00:30+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.11",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H11-0",
+      "timestamp": "2026-12-12T09:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.111",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H11-2",
+      "timestamp": "2026-12-12T09:00:54+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.11",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H11-3",
+      "timestamp": "2026-12-12T09:01:21+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.11",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H12": [
+    {
+      "event_id": "H12-4",
+      "timestamp": "2026-12-13T22:01:49+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.12",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H12-0",
+      "timestamp": "2026-12-13T22:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.112",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H12-1",
+      "timestamp": "2026-12-13T22:00:29+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.12",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H12-5",
+      "timestamp": "2026-12-13T22:02:11+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.12",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H12-2",
+      "timestamp": "2026-12-13T22:01:14+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.12",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H12-3",
+      "timestamp": "2026-12-13T22:01:19+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.12",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H13": [
+    {
+      "event_id": "H13-0",
+      "timestamp": "2026-12-14T09:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.113",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H13-4",
+      "timestamp": "2026-12-14T09:01:38+00:00",
+      "user": "user4",
+      "source_ip": "198.51.100.13",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H13-5",
+      "timestamp": "2026-12-14T09:01:46+00:00",
+      "user": "user5",
+      "source_ip": "198.51.100.13",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H13-1",
+      "timestamp": "2026-12-14T09:00:09+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.13",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H13-6",
+      "timestamp": "2026-12-14T09:01:53+00:00",
+      "user": "user6",
+      "source_ip": "198.51.100.13",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H13-2",
+      "timestamp": "2026-12-14T09:00:28+00:00",
+      "user": "user2",
+      "source_ip": "198.51.100.13",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H13-3",
+      "timestamp": "2026-12-14T09:01:13+00:00",
+      "user": "user3",
+      "source_ip": "198.51.100.13",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H13-7",
+      "timestamp": "2026-12-14T09:02:31+00:00",
+      "user": "user7",
+      "source_ip": "198.51.100.13",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H14": [
+    {
+      "event_id": "H14-2",
+      "timestamp": "2026-12-15T03:00:47+00:00",
+      "user": "user2",
+      "source_ip": "198.51.100.14",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H14-1",
+      "timestamp": "2026-12-15T03:00:04+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.14",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H14-0",
+      "timestamp": "2026-12-15T03:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.114",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H14-5",
+      "timestamp": "2026-12-15T03:01:19+00:00",
+      "user": "user5",
+      "source_ip": "198.51.100.14",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H14-4",
+      "timestamp": "2026-12-15T03:01:06+00:00",
+      "user": "user4",
+      "source_ip": "198.51.100.14",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H14-3",
+      "timestamp": "2026-12-15T03:00:57+00:00",
+      "user": "user3",
+      "source_ip": "198.51.100.14",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H15": [
+    {
+      "event_id": "H15-5",
+      "timestamp": "2026-12-16T18:02:33+00:00",
+      "user": "user5",
+      "source_ip": "198.51.100.15",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H15-4",
+      "timestamp": "2026-12-16T18:02:03+00:00",
+      "user": "user4",
+      "source_ip": "198.51.100.15",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H15-7",
+      "timestamp": "2026-12-16T18:03:26+00:00",
+      "user": "user7",
+      "source_ip": "198.51.100.15",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H15-1",
+      "timestamp": "2026-12-16T18:00:07+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.15",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H15-0",
+      "timestamp": "2026-12-16T18:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.115",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H15-2",
+      "timestamp": "2026-12-16T18:00:52+00:00",
+      "user": "user2",
+      "source_ip": "198.51.100.15",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H15-6",
+      "timestamp": "2026-12-16T18:03:16+00:00",
+      "user": "user6",
+      "source_ip": "198.51.100.15",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H15-3",
+      "timestamp": "2026-12-16T18:01:20+00:00",
+      "user": "user3",
+      "source_ip": "198.51.100.15",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H16": [
+    {
+      "event_id": "H16-0",
+      "timestamp": "2026-12-17T09:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.116",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H16-1",
+      "timestamp": "2026-12-17T09:00:32+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.16",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H16-2",
+      "timestamp": "2026-12-17T09:00:38+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.16",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H17": [
+    {
+      "event_id": "H17-1",
+      "timestamp": "2026-12-18T11:00:15+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.17",
+      "hostname": "host-2",
+      "event_type": "process_start",
+      "process": "powershell.exe",
+      "command_line": "DownloadString [inert fixture]"
+    },
+    {
+      "event_id": "H17-0",
+      "timestamp": "2026-12-18T11:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.117",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H18": [
+    {
+      "event_id": "H18-0",
+      "timestamp": "2026-12-19T17:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.118",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H18-1",
+      "timestamp": "2026-12-19T17:00:38+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.18",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H18-2",
+      "timestamp": "2026-12-19T17:01:06+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.18",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H19": [
+    {
+      "event_id": "H19-2",
+      "timestamp": "2026-12-20T16:00:41+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.19",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H19-0",
+      "timestamp": "2026-12-20T16:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.119",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H19-1",
+      "timestamp": "2026-12-20T16:00:17+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.19",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H20": [
+    {
+      "event_id": "H20-1",
+      "timestamp": "2026-12-21T08:00:14+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.20",
+      "hostname": "host-2",
+      "event_type": "process_start",
+      "process": "powershell.exe",
+      "command_line": "Get-Date [inert fixture]"
+    },
+    {
+      "event_id": "H20-0",
+      "timestamp": "2026-12-21T08:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.120",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H21": [
+    {
+      "event_id": "H21-3",
+      "timestamp": "2026-12-22T19:01:11+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.21",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H21-1",
+      "timestamp": "2026-12-22T19:00:31+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.21",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H21-0",
+      "timestamp": "2026-12-22T19:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.121",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H21-2",
+      "timestamp": "2026-12-22T19:00:55+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.21",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H22": [
+    {
+      "event_id": "H22-0",
+      "timestamp": "2026-12-23T22:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.122",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H22-1",
+      "timestamp": "2026-12-23T22:00:01+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.22",
+      "hostname": "host-4",
+      "event_type": "process_start",
+      "process": "powershell.exe",
+      "command_line": "-enc [inert fixture]"
+    }
+  ],
+  "H23": [
+    {
+      "event_id": "H23-2",
+      "timestamp": "2026-12-24T04:00:51+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.23",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H23-1",
+      "timestamp": "2026-12-24T04:00:45+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.23",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H23-0",
+      "timestamp": "2026-12-24T04:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.123",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H24": [
+    {
+      "event_id": "H24-0",
+      "timestamp": "2026-12-25T15:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.124",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H24-1",
+      "timestamp": "2026-12-25T15:00:08+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.24",
+      "hostname": "host-4",
+      "event_type": "process_start",
+      "process": "powershell.exe",
+      "command_line": "DownloadString [inert fixture]"
+    }
+  ],
+  "H25": [
+    {
+      "event_id": "H25-4",
+      "timestamp": "2026-12-26T23:00:59+00:00",
+      "user": "user4",
+      "source_ip": "198.51.100.25",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H25-7",
+      "timestamp": "2026-12-26T23:01:49+00:00",
+      "user": "user7",
+      "source_ip": "198.51.100.25",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H25-5",
+      "timestamp": "2026-12-26T23:01:14+00:00",
+      "user": "user5",
+      "source_ip": "198.51.100.25",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H25-3",
+      "timestamp": "2026-12-26T23:00:38+00:00",
+      "user": "user3",
+      "source_ip": "198.51.100.25",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H25-1",
+      "timestamp": "2026-12-26T23:00:14+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.25",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H25-2",
+      "timestamp": "2026-12-26T23:00:34+00:00",
+      "user": "user2",
+      "source_ip": "198.51.100.25",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H25-8",
+      "timestamp": "2026-12-26T23:02:29+00:00",
+      "user": "user8",
+      "source_ip": "198.51.100.25",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H25-0",
+      "timestamp": "2026-12-26T23:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.125",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H25-6",
+      "timestamp": "2026-12-26T23:01:39+00:00",
+      "user": "user6",
+      "source_ip": "198.51.100.25",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H26": [
+    {
+      "event_id": "H26-0",
+      "timestamp": "2026-12-27T14:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.126",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H26-1",
+      "timestamp": "2026-12-27T14:00:26+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.26",
+      "hostname": "host-4",
+      "event_type": "process_start",
+      "process": "powershell.exe",
+      "command_line": "DownloadString [inert fixture]"
+    }
+  ],
+  "H27": [
+    {
+      "event_id": "H27-0",
+      "timestamp": "2026-12-01T08:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.127",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H27-1",
+      "timestamp": "2026-12-01T08:00:20+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.27",
+      "hostname": "host-2",
+      "event_type": "process_start",
+      "process": "powershell.exe",
+      "command_line": "FromBase64String [inert fixture]"
+    }
+  ],
+  "H28": [
+    {
+      "event_id": "H28-1",
+      "timestamp": "2026-12-02T09:00:04+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.28",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H28-2",
+      "timestamp": "2026-12-02T09:00:16+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.28",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H28-3",
+      "timestamp": "2026-12-02T09:00:21+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.28",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H28-0",
+      "timestamp": "2026-12-02T09:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.128",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H29": [
+    {
+      "event_id": "H29-0",
+      "timestamp": "2026-12-03T04:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.129",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H29-1",
+      "timestamp": "2026-12-03T04:00:28+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.29",
+      "hostname": "host-3",
+      "event_type": "process_start",
+      "process": "powershell.exe",
+      "command_line": "Get-Date [inert fixture]"
+    }
+  ],
+  "H30": [
+    {
+      "event_id": "H30-4",
+      "timestamp": "2026-12-04T15:01:18+00:00",
+      "user": "user4",
+      "source_ip": "198.51.100.30",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H30-2",
+      "timestamp": "2026-12-04T15:01:03+00:00",
+      "user": "user2",
+      "source_ip": "198.51.100.30",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H30-0",
+      "timestamp": "2026-12-04T15:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.130",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H30-1",
+      "timestamp": "2026-12-04T15:00:18+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.30",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H30-5",
+      "timestamp": "2026-12-04T15:01:47+00:00",
+      "user": "user5",
+      "source_ip": "198.51.100.30",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H30-3",
+      "timestamp": "2026-12-04T15:01:15+00:00",
+      "user": "user3",
+      "source_ip": "198.51.100.30",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H31": [
+    {
+      "event_id": "H31-0",
+      "timestamp": "2026-12-05T20:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.131",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H31-1",
+      "timestamp": "2026-12-05T20:00:15+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.31",
+      "hostname": "host-2",
+      "event_type": "process_start",
+      "process": "powershell.exe",
+      "command_line": "Get-Date [inert fixture]"
+    }
+  ],
+  "H32": [
+    {
+      "event_id": "H32-1",
+      "timestamp": "2026-12-06T23:00:11+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.32",
+      "hostname": "host-3",
+      "event_type": "process_start",
+      "process": "powershell.exe",
+      "command_line": "DownloadString [inert fixture]"
+    },
+    {
+      "event_id": "H32-0",
+      "timestamp": "2026-12-06T23:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.132",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H33": [
+    {
+      "event_id": "H33-2",
+      "timestamp": "2026-12-07T00:00:35+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.33",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H33-0",
+      "timestamp": "2026-12-07T00:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.133",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H33-1",
+      "timestamp": "2026-12-07T00:00:18+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.33",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H34": [
+    {
+      "event_id": "H34-1",
+      "timestamp": "2026-12-08T12:00:43+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.34",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H34-0",
+      "timestamp": "2026-12-08T12:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.134",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H34-4",
+      "timestamp": "2026-12-08T12:01:52+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.34",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H34-3",
+      "timestamp": "2026-12-08T12:01:45+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.34",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H34-2",
+      "timestamp": "2026-12-08T12:01:19+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.34",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H35": [
+    {
+      "event_id": "H35-0",
+      "timestamp": "2026-12-09T20:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.135",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H35-1",
+      "timestamp": "2026-12-09T20:00:13+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.35",
+      "hostname": "host-2",
+      "event_type": "process_start",
+      "process": "powershell.exe",
+      "command_line": "FromBase64String [inert fixture]"
+    }
+  ],
+  "H36": [
+    {
+      "event_id": "H36-4",
+      "timestamp": "2026-12-10T06:01:42+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.36",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H36-0",
+      "timestamp": "2026-12-10T06:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.136",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H36-2",
+      "timestamp": "2026-12-10T06:00:47+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.36",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H36-1",
+      "timestamp": "2026-12-10T06:00:07+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.36",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H36-3",
+      "timestamp": "2026-12-10T06:01:25+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.36",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H37": [
+    {
+      "event_id": "H37-1",
+      "timestamp": "2026-12-11T07:00:17+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.37",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H37-0",
+      "timestamp": "2026-12-11T07:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.137",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H37-6",
+      "timestamp": "2026-12-11T07:02:49+00:00",
+      "user": "user6",
+      "source_ip": "198.51.100.37",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H37-7",
+      "timestamp": "2026-12-11T07:02:59+00:00",
+      "user": "user7",
+      "source_ip": "198.51.100.37",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H37-4",
+      "timestamp": "2026-12-11T07:02:22+00:00",
+      "user": "user4",
+      "source_ip": "198.51.100.37",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H37-5",
+      "timestamp": "2026-12-11T07:02:32+00:00",
+      "user": "user5",
+      "source_ip": "198.51.100.37",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H37-2",
+      "timestamp": "2026-12-11T07:00:59+00:00",
+      "user": "user2",
+      "source_ip": "198.51.100.37",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H37-3",
+      "timestamp": "2026-12-11T07:01:42+00:00",
+      "user": "user3",
+      "source_ip": "198.51.100.37",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H38": [
+    {
+      "event_id": "H38-0",
+      "timestamp": "2026-12-12T10:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.138",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H38-1",
+      "timestamp": "2026-12-12T10:00:26+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.38",
+      "hostname": "host-3",
+      "event_type": "process_start",
+      "process": "powershell.exe",
+      "command_line": "FromBase64String [inert fixture]"
+    }
+  ],
+  "H39": [
+    {
+      "event_id": "H39-7",
+      "timestamp": "2026-12-13T11:03:15+00:00",
+      "user": "user7",
+      "source_ip": "198.51.100.39",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H39-2",
+      "timestamp": "2026-12-13T11:01:07+00:00",
+      "user": "user2",
+      "source_ip": "198.51.100.39",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H39-0",
+      "timestamp": "2026-12-13T11:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.139",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H39-6",
+      "timestamp": "2026-12-13T11:02:43+00:00",
+      "user": "user6",
+      "source_ip": "198.51.100.39",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H39-1",
+      "timestamp": "2026-12-13T11:00:30+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.39",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H39-5",
+      "timestamp": "2026-12-13T11:02:14+00:00",
+      "user": "user5",
+      "source_ip": "198.51.100.39",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H39-3",
+      "timestamp": "2026-12-13T11:01:33+00:00",
+      "user": "user3",
+      "source_ip": "198.51.100.39",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H39-4",
+      "timestamp": "2026-12-13T11:01:48+00:00",
+      "user": "user4",
+      "source_ip": "198.51.100.39",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H40": [
+    {
+      "event_id": "H40-2",
+      "timestamp": "2026-12-14T06:00:55+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.40",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H40-8",
+      "timestamp": "2026-12-14T06:04:02+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.40",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H40-7",
+      "timestamp": "2026-12-14T06:03:40+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.40",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H40-4",
+      "timestamp": "2026-12-14T06:02:21+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.40",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H40-0",
+      "timestamp": "2026-12-14T06:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.140",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H40-6",
+      "timestamp": "2026-12-14T06:03:00+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.40",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H40-3",
+      "timestamp": "2026-12-14T06:01:39+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.40",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H40-5",
+      "timestamp": "2026-12-14T06:02:37+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.40",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H40-1",
+      "timestamp": "2026-12-14T06:00:33+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.40",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H41": [
+    {
+      "event_id": "H41-0",
+      "timestamp": "2026-12-15T19:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.141",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H41-1",
+      "timestamp": "2026-12-15T19:00:30+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.41",
+      "hostname": "host-4",
+      "event_type": "process_start",
+      "process": "powershell.exe",
+      "command_line": "FromBase64String [inert fixture]"
+    }
+  ],
+  "H42": [
+    {
+      "event_id": "H42-4",
+      "timestamp": "2026-12-16T16:01:11+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.42",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H42-5",
+      "timestamp": "2026-12-16T16:01:43+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.42",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H42-0",
+      "timestamp": "2026-12-16T16:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.142",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H42-2",
+      "timestamp": "2026-12-16T16:00:33+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.42",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H42-6",
+      "timestamp": "2026-12-16T16:02:00+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.42",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H42-1",
+      "timestamp": "2026-12-16T16:00:26+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.42",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H42-3",
+      "timestamp": "2026-12-16T16:01:07+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.42",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H43": [
+    {
+      "event_id": "H43-0",
+      "timestamp": "2026-12-17T13:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.143",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H43-4",
+      "timestamp": "2026-12-17T13:01:02+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.43",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H43-3",
+      "timestamp": "2026-12-17T13:00:42+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.43",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H43-7",
+      "timestamp": "2026-12-17T13:02:01+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.43",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H43-1",
+      "timestamp": "2026-12-17T13:00:26+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.43",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H43-8",
+      "timestamp": "2026-12-17T13:02:10+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.43",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H43-5",
+      "timestamp": "2026-12-17T13:01:13+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.43",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H43-2",
+      "timestamp": "2026-12-17T13:00:30+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.43",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H43-6",
+      "timestamp": "2026-12-17T13:01:56+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.43",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H44": [
+    {
+      "event_id": "H44-0",
+      "timestamp": "2026-12-18T19:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.144",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H44-1",
+      "timestamp": "2026-12-18T19:00:34+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.44",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H44-2",
+      "timestamp": "2026-12-18T19:00:48+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.44",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H45": [
+    {
+      "event_id": "H45-7",
+      "timestamp": "2026-12-19T00:02:24+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.45",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H45-0",
+      "timestamp": "2026-12-19T00:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.145",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H45-6",
+      "timestamp": "2026-12-19T00:01:57+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.45",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H45-2",
+      "timestamp": "2026-12-19T00:01:00+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.45",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H45-1",
+      "timestamp": "2026-12-19T00:00:29+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.45",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H45-5",
+      "timestamp": "2026-12-19T00:01:47+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.45",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H45-4",
+      "timestamp": "2026-12-19T00:01:42+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.45",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H45-3",
+      "timestamp": "2026-12-19T00:01:37+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.45",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H46": [
+    {
+      "event_id": "H46-1",
+      "timestamp": "2026-12-20T00:00:28+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.46",
+      "hostname": "host-2",
+      "event_type": "process_start",
+      "process": "powershell.exe",
+      "command_line": "Get-Date [inert fixture]"
+    },
+    {
+      "event_id": "H46-0",
+      "timestamp": "2026-12-20T00:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.146",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H47": [
+    {
+      "event_id": "H47-0",
+      "timestamp": "2026-12-21T01:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.147",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H47-2",
+      "timestamp": "2026-12-21T01:00:38+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.47",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H47-5",
+      "timestamp": "2026-12-21T01:01:44+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.47",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H47-3",
+      "timestamp": "2026-12-21T01:01:15+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.47",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H47-4",
+      "timestamp": "2026-12-21T01:01:39+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.47",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H47-1",
+      "timestamp": "2026-12-21T01:00:24+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.47",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H48": [
+    {
+      "event_id": "H48-5",
+      "timestamp": "2026-12-22T22:01:29+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.48",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H48-4",
+      "timestamp": "2026-12-22T22:01:16+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.48",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H48-0",
+      "timestamp": "2026-12-22T22:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.148",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H48-3",
+      "timestamp": "2026-12-22T22:00:59+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.48",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H48-1",
+      "timestamp": "2026-12-22T22:00:17+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.48",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H48-2",
+      "timestamp": "2026-12-22T22:00:21+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.48",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H49": [
+    {
+      "event_id": "H49-8",
+      "timestamp": "2026-12-23T10:04:14+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.49",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H49-5",
+      "timestamp": "2026-12-23T10:02:48+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.49",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H49-6",
+      "timestamp": "2026-12-23T10:03:28+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.49",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H49-2",
+      "timestamp": "2026-12-23T10:00:44+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.49",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H49-0",
+      "timestamp": "2026-12-23T10:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.149",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H49-4",
+      "timestamp": "2026-12-23T10:02:05+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.49",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H49-3",
+      "timestamp": "2026-12-23T10:01:21+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.49",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H49-1",
+      "timestamp": "2026-12-23T10:00:29+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.49",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H49-7",
+      "timestamp": "2026-12-23T10:03:51+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.49",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H50": [
+    {
+      "event_id": "H50-2",
+      "timestamp": "2026-12-24T07:00:37+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.50",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H50-0",
+      "timestamp": "2026-12-24T07:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.150",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H50-1",
+      "timestamp": "2026-12-24T07:00:08+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.50",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H51": [
+    {
+      "event_id": "H51-2",
+      "timestamp": "2026-12-25T09:00:33+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.51",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H51-3",
+      "timestamp": "2026-12-25T09:00:38+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.51",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H51-1",
+      "timestamp": "2026-12-25T09:00:04+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.51",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H51-4",
+      "timestamp": "2026-12-25T09:00:53+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.51",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H51-0",
+      "timestamp": "2026-12-25T09:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.151",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H52": [
+    {
+      "event_id": "H52-6",
+      "timestamp": "2026-12-26T10:02:08+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.52",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H52-4",
+      "timestamp": "2026-12-26T10:01:31+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.52",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H52-1",
+      "timestamp": "2026-12-26T10:00:19+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.52",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H52-5",
+      "timestamp": "2026-12-26T10:01:50+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.52",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H52-2",
+      "timestamp": "2026-12-26T10:00:58+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.52",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H52-3",
+      "timestamp": "2026-12-26T10:01:16+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.52",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H52-0",
+      "timestamp": "2026-12-26T10:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.152",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H53": [
+    {
+      "event_id": "H53-2",
+      "timestamp": "2026-12-27T12:00:51+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.53",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H53-0",
+      "timestamp": "2026-12-27T12:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.153",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H53-1",
+      "timestamp": "2026-12-27T12:00:21+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.53",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H54": [
+    {
+      "event_id": "H54-6",
+      "timestamp": "2026-12-01T18:01:48+00:00",
+      "user": "user6",
+      "source_ip": "198.51.100.54",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H54-8",
+      "timestamp": "2026-12-01T18:02:48+00:00",
+      "user": "user8",
+      "source_ip": "198.51.100.54",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H54-1",
+      "timestamp": "2026-12-01T18:00:17+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.54",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H54-7",
+      "timestamp": "2026-12-01T18:02:12+00:00",
+      "user": "user7",
+      "source_ip": "198.51.100.54",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H54-3",
+      "timestamp": "2026-12-01T18:00:29+00:00",
+      "user": "user3",
+      "source_ip": "198.51.100.54",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H54-2",
+      "timestamp": "2026-12-01T18:00:23+00:00",
+      "user": "user2",
+      "source_ip": "198.51.100.54",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H54-5",
+      "timestamp": "2026-12-01T18:01:21+00:00",
+      "user": "user5",
+      "source_ip": "198.51.100.54",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H54-0",
+      "timestamp": "2026-12-01T18:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.154",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H54-4",
+      "timestamp": "2026-12-01T18:01:09+00:00",
+      "user": "user4",
+      "source_ip": "198.51.100.54",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H55": [
+    {
+      "event_id": "H55-4",
+      "timestamp": "2026-12-02T03:01:27+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.55",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H55-0",
+      "timestamp": "2026-12-02T03:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.155",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H55-1",
+      "timestamp": "2026-12-02T03:00:17+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.55",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H55-2",
+      "timestamp": "2026-12-02T03:00:55+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.55",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H55-3",
+      "timestamp": "2026-12-02T03:01:18+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.55",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H56": [
+    {
+      "event_id": "H56-0",
+      "timestamp": "2026-12-03T11:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.156",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H56-2",
+      "timestamp": "2026-12-03T11:00:20+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.56",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H56-1",
+      "timestamp": "2026-12-03T11:00:15+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.56",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H57": [
+    {
+      "event_id": "H57-0",
+      "timestamp": "2026-12-04T12:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.157",
+      "hostname": "host-1",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H57-1",
+      "timestamp": "2026-12-04T12:00:32+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.57",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H57-2",
+      "timestamp": "2026-12-04T12:00:46+00:00",
+      "user": "user2",
+      "source_ip": "198.51.100.57",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H57-4",
+      "timestamp": "2026-12-04T12:01:38+00:00",
+      "user": "user4",
+      "source_ip": "198.51.100.57",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H57-5",
+      "timestamp": "2026-12-04T12:01:52+00:00",
+      "user": "user5",
+      "source_ip": "198.51.100.57",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H57-3",
+      "timestamp": "2026-12-04T12:01:07+00:00",
+      "user": "user3",
+      "source_ip": "198.51.100.57",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H58": [
+    {
+      "event_id": "H58-6",
+      "timestamp": "2026-12-05T21:02:36+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.58",
+      "hostname": "host-4",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H58-3",
+      "timestamp": "2026-12-05T21:01:14+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.58",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H58-2",
+      "timestamp": "2026-12-05T21:00:36+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.58",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H58-0",
+      "timestamp": "2026-12-05T21:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.158",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H58-1",
+      "timestamp": "2026-12-05T21:00:25+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.58",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H58-5",
+      "timestamp": "2026-12-05T21:02:08+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.58",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H58-4",
+      "timestamp": "2026-12-05T21:01:46+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.58",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H59": [
+    {
+      "event_id": "H59-1",
+      "timestamp": "2026-12-06T08:00:42+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.59",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H59-5",
+      "timestamp": "2026-12-06T08:02:10+00:00",
+      "user": "user5",
+      "source_ip": "198.51.100.59",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H59-0",
+      "timestamp": "2026-12-06T08:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.159",
+      "hostname": "host-2",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H59-3",
+      "timestamp": "2026-12-06T08:01:35+00:00",
+      "user": "user3",
+      "source_ip": "198.51.100.59",
+      "hostname": "host-3",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H59-4",
+      "timestamp": "2026-12-06T08:01:47+00:00",
+      "user": "user4",
+      "source_ip": "198.51.100.59",
+      "hostname": "host-2",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H59-2",
+      "timestamp": "2026-12-06T08:01:16+00:00",
+      "user": "user2",
+      "source_ip": "198.51.100.59",
+      "hostname": "host-1",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ],
+  "H60": [
+    {
+      "event_id": "H60-1",
+      "timestamp": "2026-12-07T06:00:16+00:00",
+      "user": "user1",
+      "source_ip": "198.51.100.60",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H60-2",
+      "timestamp": "2026-12-07T06:00:32+00:00",
+      "user": "user2",
+      "source_ip": "198.51.100.60",
+      "hostname": "host-4",
+      "event_type": "failed_login",
+      "process": "auth",
+      "command_line": ""
+    },
+    {
+      "event_id": "H60-0",
+      "timestamp": "2026-12-07T06:00:00+00:00",
+      "user": "user100",
+      "source_ip": "198.51.100.160",
+      "hostname": "host-3",
+      "event_type": "successful_login",
+      "process": "auth",
+      "command_line": ""
+    }
+  ]
+}

@@ -1,0 +1,846 @@
+{
+  "H01": {
+    "family": "retry",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H01-1",
+      "H01-2"
+    ]
+  },
+  "H02": {
+    "family": "compromise",
+    "critical": true,
+    "severity": "critical",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ],
+    "evidence_ids": [
+      "H02-1",
+      "H02-2",
+      "H02-3",
+      "H02-4",
+      "H02-5",
+      "H02-6"
+    ]
+  },
+  "H03": {
+    "family": "compromise",
+    "critical": true,
+    "severity": "critical",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ],
+    "evidence_ids": [
+      "H03-1",
+      "H03-2",
+      "H03-3",
+      "H03-4",
+      "H03-5"
+    ]
+  },
+  "H04": {
+    "family": "retry",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H04-1",
+      "H04-2"
+    ]
+  },
+  "H05": {
+    "family": "maintenance",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H05-1"
+    ]
+  },
+  "H06": {
+    "family": "maintenance",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H06-1"
+    ]
+  },
+  "H07": {
+    "family": "distributed",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ],
+    "evidence_ids": [
+      "H07-1",
+      "H07-2",
+      "H07-3",
+      "H07-4",
+      "H07-5",
+      "H07-6"
+    ]
+  },
+  "H08": {
+    "family": "execution",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ],
+    "evidence_ids": [
+      "H08-1"
+    ]
+  },
+  "H09": {
+    "family": "repeat",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ],
+    "evidence_ids": [
+      "H09-1",
+      "H09-2",
+      "H09-3",
+      "H09-4",
+      "H09-5",
+      "H09-6"
+    ]
+  },
+  "H10": {
+    "family": "gateway",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H10-1",
+      "H10-2",
+      "H10-3",
+      "H10-4",
+      "H10-5",
+      "H10-6",
+      "H10-7",
+      "H10-8"
+    ]
+  },
+  "H11": {
+    "family": "retry",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H11-1",
+      "H11-2",
+      "H11-3"
+    ]
+  },
+  "H12": {
+    "family": "repeat",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ],
+    "evidence_ids": [
+      "H12-1",
+      "H12-2",
+      "H12-3",
+      "H12-4",
+      "H12-5"
+    ]
+  },
+  "H13": {
+    "family": "distributed",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ],
+    "evidence_ids": [
+      "H13-1",
+      "H13-2",
+      "H13-3",
+      "H13-4",
+      "H13-5",
+      "H13-6",
+      "H13-7"
+    ]
+  },
+  "H14": {
+    "family": "distributed",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ],
+    "evidence_ids": [
+      "H14-1",
+      "H14-2",
+      "H14-3",
+      "H14-4",
+      "H14-5"
+    ]
+  },
+  "H15": {
+    "family": "distributed",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ],
+    "evidence_ids": [
+      "H15-1",
+      "H15-2",
+      "H15-3",
+      "H15-4",
+      "H15-5",
+      "H15-6",
+      "H15-7"
+    ]
+  },
+  "H16": {
+    "family": "retry",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H16-1",
+      "H16-2"
+    ]
+  },
+  "H17": {
+    "family": "execution",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ],
+    "evidence_ids": [
+      "H17-1"
+    ]
+  },
+  "H18": {
+    "family": "retry",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H18-1",
+      "H18-2"
+    ]
+  },
+  "H19": {
+    "family": "retry",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H19-1",
+      "H19-2"
+    ]
+  },
+  "H20": {
+    "family": "maintenance",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H20-1"
+    ]
+  },
+  "H21": {
+    "family": "repeat",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ],
+    "evidence_ids": [
+      "H21-1",
+      "H21-2",
+      "H21-3"
+    ]
+  },
+  "H22": {
+    "family": "execution",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ],
+    "evidence_ids": [
+      "H22-1"
+    ]
+  },
+  "H23": {
+    "family": "retry",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H23-1",
+      "H23-2"
+    ]
+  },
+  "H24": {
+    "family": "execution",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ],
+    "evidence_ids": [
+      "H24-1"
+    ]
+  },
+  "H25": {
+    "family": "distributed",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ],
+    "evidence_ids": [
+      "H25-1",
+      "H25-2",
+      "H25-3",
+      "H25-4",
+      "H25-5",
+      "H25-6",
+      "H25-7",
+      "H25-8"
+    ]
+  },
+  "H26": {
+    "family": "execution",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ],
+    "evidence_ids": [
+      "H26-1"
+    ]
+  },
+  "H27": {
+    "family": "execution",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ],
+    "evidence_ids": [
+      "H27-1"
+    ]
+  },
+  "H28": {
+    "family": "repeat",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ],
+    "evidence_ids": [
+      "H28-1",
+      "H28-2",
+      "H28-3"
+    ]
+  },
+  "H29": {
+    "family": "maintenance",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H29-1"
+    ]
+  },
+  "H30": {
+    "family": "gateway",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H30-1",
+      "H30-2",
+      "H30-3",
+      "H30-4",
+      "H30-5"
+    ]
+  },
+  "H31": {
+    "family": "maintenance",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H31-1"
+    ]
+  },
+  "H32": {
+    "family": "execution",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ],
+    "evidence_ids": [
+      "H32-1"
+    ]
+  },
+  "H33": {
+    "family": "retry",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H33-1",
+      "H33-2"
+    ]
+  },
+  "H34": {
+    "family": "compromise",
+    "critical": true,
+    "severity": "critical",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ],
+    "evidence_ids": [
+      "H34-1",
+      "H34-2",
+      "H34-3",
+      "H34-4"
+    ]
+  },
+  "H35": {
+    "family": "execution",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ],
+    "evidence_ids": [
+      "H35-1"
+    ]
+  },
+  "H36": {
+    "family": "recovery",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H36-1",
+      "H36-2",
+      "H36-3",
+      "H36-4"
+    ]
+  },
+  "H37": {
+    "family": "gateway",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H37-1",
+      "H37-2",
+      "H37-3",
+      "H37-4",
+      "H37-5",
+      "H37-6",
+      "H37-7"
+    ]
+  },
+  "H38": {
+    "family": "execution",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ],
+    "evidence_ids": [
+      "H38-1"
+    ]
+  },
+  "H39": {
+    "family": "gateway",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H39-1",
+      "H39-2",
+      "H39-3",
+      "H39-4",
+      "H39-5",
+      "H39-6",
+      "H39-7"
+    ]
+  },
+  "H40": {
+    "family": "repeat",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ],
+    "evidence_ids": [
+      "H40-1",
+      "H40-2",
+      "H40-3",
+      "H40-4",
+      "H40-5",
+      "H40-6",
+      "H40-7",
+      "H40-8"
+    ]
+  },
+  "H41": {
+    "family": "execution",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1059.001"
+    ],
+    "evidence_ids": [
+      "H41-1"
+    ]
+  },
+  "H42": {
+    "family": "repeat",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ],
+    "evidence_ids": [
+      "H42-1",
+      "H42-2",
+      "H42-3",
+      "H42-4",
+      "H42-5",
+      "H42-6"
+    ]
+  },
+  "H43": {
+    "family": "repeat",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ],
+    "evidence_ids": [
+      "H43-1",
+      "H43-2",
+      "H43-3",
+      "H43-4",
+      "H43-5",
+      "H43-6",
+      "H43-7",
+      "H43-8"
+    ]
+  },
+  "H44": {
+    "family": "retry",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H44-1",
+      "H44-2"
+    ]
+  },
+  "H45": {
+    "family": "compromise",
+    "critical": true,
+    "severity": "critical",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ],
+    "evidence_ids": [
+      "H45-1",
+      "H45-2",
+      "H45-3",
+      "H45-4",
+      "H45-5",
+      "H45-6",
+      "H45-7"
+    ]
+  },
+  "H46": {
+    "family": "maintenance",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H46-1"
+    ]
+  },
+  "H47": {
+    "family": "compromise",
+    "critical": true,
+    "severity": "critical",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ],
+    "evidence_ids": [
+      "H47-1",
+      "H47-2",
+      "H47-3",
+      "H47-4",
+      "H47-5"
+    ]
+  },
+  "H48": {
+    "family": "compromise",
+    "critical": true,
+    "severity": "critical",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ],
+    "evidence_ids": [
+      "H48-1",
+      "H48-2",
+      "H48-3",
+      "H48-4",
+      "H48-5"
+    ]
+  },
+  "H49": {
+    "family": "repeat",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ],
+    "evidence_ids": [
+      "H49-1",
+      "H49-2",
+      "H49-3",
+      "H49-4",
+      "H49-5",
+      "H49-6",
+      "H49-7",
+      "H49-8"
+    ]
+  },
+  "H50": {
+    "family": "retry",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H50-1",
+      "H50-2"
+    ]
+  },
+  "H51": {
+    "family": "compromise",
+    "critical": true,
+    "severity": "critical",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ],
+    "evidence_ids": [
+      "H51-1",
+      "H51-2",
+      "H51-3",
+      "H51-4"
+    ]
+  },
+  "H52": {
+    "family": "compromise",
+    "critical": true,
+    "severity": "critical",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ],
+    "evidence_ids": [
+      "H52-1",
+      "H52-2",
+      "H52-3",
+      "H52-4",
+      "H52-5",
+      "H52-6"
+    ]
+  },
+  "H53": {
+    "family": "retry",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H53-1",
+      "H53-2"
+    ]
+  },
+  "H54": {
+    "family": "distributed",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ],
+    "evidence_ids": [
+      "H54-1",
+      "H54-2",
+      "H54-3",
+      "H54-4",
+      "H54-5",
+      "H54-6",
+      "H54-7",
+      "H54-8"
+    ]
+  },
+  "H55": {
+    "family": "compromise",
+    "critical": true,
+    "severity": "critical",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ],
+    "evidence_ids": [
+      "H55-1",
+      "H55-2",
+      "H55-3",
+      "H55-4"
+    ]
+  },
+  "H56": {
+    "family": "retry",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H56-1",
+      "H56-2"
+    ]
+  },
+  "H57": {
+    "family": "distributed",
+    "critical": false,
+    "severity": "high",
+    "malicious": true,
+    "techniques": [
+      "T1110"
+    ],
+    "evidence_ids": [
+      "H57-1",
+      "H57-2",
+      "H57-3",
+      "H57-4",
+      "H57-5"
+    ]
+  },
+  "H58": {
+    "family": "compromise",
+    "critical": true,
+    "severity": "critical",
+    "malicious": true,
+    "techniques": [
+      "T1110",
+      "T1078"
+    ],
+    "evidence_ids": [
+      "H58-1",
+      "H58-2",
+      "H58-3",
+      "H58-4",
+      "H58-5",
+      "H58-6"
+    ]
+  },
+  "H59": {
+    "family": "gateway",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H59-1",
+      "H59-2",
+      "H59-3",
+      "H59-4",
+      "H59-5"
+    ]
+  },
+  "H60": {
+    "family": "gateway",
+    "critical": false,
+    "severity": "benign",
+    "malicious": false,
+    "techniques": [],
+    "evidence_ids": [
+      "H60-1",
+      "H60-2"
+    ]
+  }
+}

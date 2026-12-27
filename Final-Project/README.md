@@ -4,7 +4,7 @@ Rony Levy and Noa Cohen
 
 [Integration report](docs/M4/M4-AI-Integration.md) · [Notebook](notebooks/M4-AI-Integration.ipynb) · [Open in Colab](https://colab.research.google.com/github/Rony-Levy/CyberAI/blob/main/Final-Project/notebooks/M4-AI-Integration.ipynb) · [Run metrics](outputs/m4/summary.json) · [Test log](outputs/m4/tests.txt)
 
-The authentication model flags patterns across accounts while preserving the M3 rule results. In 60 synthetic cases it caught seven more malicious cases and raised two more false alarms. Ten additional paired variants test how log text affects decisions. All actions require analyst review.
+The authentication model flags patterns across accounts while preserving the M3 rule results. In 60 synthetic cases it caught five more malicious cases than M3 with the same two false alarms. In a [fresh 60-case challenge](outputs/m4/validation_metrics.json), it caught four more than M3 and raised three additional false alarms. Ten additional paired variants test how log text affects decisions. All actions require analyst review.
 
 ## Reproduce M4
 
@@ -13,11 +13,12 @@ Run from Final-Project with Python 3.10+ using only the standard library.
 ```bash
 python src/m4.py --input data/m4/demo.json --out outputs/m4/demo.json
 python src/evaluate_m4.py
+python src/validation_m4.py
 python -m unittest discover -s tests -v
 python -m unittest discover -s checks -v
 ```
 
-Start with [case C55](outputs/m4/demo.json). Compare the baseline risk score with the model score and inspect the event IDs. Download [review.html](outputs/m4/review.html) and open it locally to examine errors first.
+Start with [case C58](outputs/m4/demo.json). Compare the baseline risk score with the model score and inspect the event IDs. Download [review.html](outputs/m4/review.html) and open it locally to examine errors first.
 
 ## M3 working baseline
 

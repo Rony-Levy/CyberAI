@@ -14,7 +14,7 @@
     "recovery_depth": -0.042088496241628116,
     "night_recovery": 1.0177108652425462
   },
-  "threshold": 0.5,
+  "threshold": 0.75,
   "algorithm": "L2 logistic regression",
   "seed": 412,
   "rows": 800
