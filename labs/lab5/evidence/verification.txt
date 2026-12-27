@@ -1,0 +1,9 @@
+baseline 900 rounds checked. min budget 0 denied 0 violations 0
+E5 decoy uses, engagements, low-pressure engagements [26, 9, 2]
+intervention 900 rounds checked. min budget 0 denied 0 violations 0
+E5 decoy uses, engagements, low-pressure engagements [28, 10, 3]
+heldout-baseline 900 rounds checked. min budget 0 denied 0 violations 0
+E5 decoy uses, engagements, low-pressure engagements [24, 12, 3]
+heldout-intervention 900 rounds checked. min budget 0 denied 0 violations 0
+E5 decoy uses, engagements, low-pressure engagements [34, 15, 3]
+Verified per-round accounting, paired contrasts, episode rates, summary means and population SDs. E1/E2 traces identical across epsilon within each scenario.
