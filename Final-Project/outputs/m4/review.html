@@ -1,15 +1,30 @@
 <!doctype html><html lang="en"><meta charset="utf-8">
-    <title>M4 | Analyst review</title><style>
-    body{background:#f1f5f8;color:#142d42;font:16px system-ui;margin:5% auto;width:90%;max-width:970px}
-    details{padding:14px;background:white;border-bottom:1px solid #d6e1ea}
-    summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere}
-    b{color:#00736d}.error{border-left:5px solid #b54612}</style>
-    <h1>AI SOC Analyst · M4</h1><p>Offline review · threshold 0.75 / 60 cases · Errors first, marked in orange.
-    Expand a case for the complete inference record. Scores are uncalibrated.</p><meta name="viewport" content="width=device-width, initial-scale=1">
-    <section style="background:#112f45;color:white;padding:20px;border-radius:12px">
-    Accuracy 93.3% · Recall 94.3% · False positive rate 8.0%
-    <p>Missed cases and false alarms are marked below. The fresh validation set is reported separately.</p>
-    <label><input type="checkbox" onchange="document.querySelectorAll('details.ok').forEach(d=>d.hidden=this.checked)"> Show errors only</label></section><details class="error"><summary><b>C03</b> · False alarm · routine · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+    <title>M4 | Detection results</title><style>
+    *{box-sizing:border-box}body{background:#eff4f7;color:#153249;font:16px/1.5 system-ui;margin:auto;padding:20px;max-width:1040px}
+    header,section,details{background:white;border-radius:12px;padding:18px;margin:10px 0}
+    header{background:#123148;color:white}h1,h2,p{margin:0 0 8px}h1{font-size:26px}h2{font-size:18px}
+    nav,.charts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}section{flex:1 1 300px}
+    select,button{padding:9px;font:inherit;background:white;border-radius:7px;border:1px solid #aac2d1}
+    button,summary{cursor:pointer}button{color:#00665d}b{color:#00665d}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+    .error{border-left:5px solid #bf5223}.bar{display:grid;grid-template-columns:92px 1fr 42px;gap:8px;align-items:center}
+    meter{width:100%;height:24px}meter::-webkit-meter-optimum-value{background:#00766c}
+    .bad meter::-webkit-meter-optimum-value{background:#bf5223}#count{font-weight:bold}
+    </style>
+    <header><h1>AI SOC Analyst · Original benchmark</h1>
+    <p>Threshold 0.75 · 60 labeled cases. The 10 text variants and fresh set are evaluated separately.</p>
+    <div id="metrics" aria-live="polite"></div></header>
+    <nav><label>Event type <select id="family"><option value="">All types</option><option value="burst">Single account</option><option value="compromise">Account compromise</option><option value="routine">Routine activity</option><option value="script">PowerShell</option><option value="spread">Multiple accounts</option></select></label>
+    <label>Outcome <select id="outcome"><option value="">All outcomes</option>
+    <option value="errors">Errors only</option><option value="FP">False alarms</option>
+    <option value="FN">Missed threats</option><option value="TP">Detected threats</option>
+    <option value="TN">Correct dismissals</option></select></label>
+    <button id="reset">Reset</button></nav>
+    <div class="charts"><section><h2>M3 rules</h2><div id="m3"></div></section>
+    <section><h2>M4 combined</h2><div id="m4"></div></section></div>
+    <p>Charts and rates use the selected event type. The outcome filter narrows the list below.
+    A dash means no cases qualify for the denominator.</p><p id="count" role="status"></p><details class="error" data-family="routine" data-m3="FP" data-m4="FP"><summary><b>C03</b> · False alarm · Routine activity · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -80,7 +95,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.06672,
   &quot;total_ms&quot;: 0.07772
-}</pre></details><details class="error"><summary><b>C18</b> · False alarm · routine · M3 suspicious → M4 suspicious · model 0.423</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="error" data-family="routine" data-m3="FP" data-m4="FP"><summary><b>C18</b> · False alarm · Routine activity · M3 suspicious → M4 suspicious · model 0.423</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -166,7 +181,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.0696,
   &quot;total_ms&quot;: 0.11363
-}</pre></details><details class="error"><summary><b>C45</b> · Missed threat · spread · M3 benign → M4 benign · model 0.507</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="error" data-family="spread" data-m3="FN" data-m4="FN"><summary><b>C45</b> · Missed threat · Multiple accounts · M3 benign → M4 benign · model 0.507</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -246,7 +261,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.04575,
   &quot;total_ms&quot;: 0.0622
-}</pre></details><details class="error"><summary><b>C55</b> · Missed threat · spread · M3 benign → M4 benign · model 0.671</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="error" data-family="spread" data-m3="FN" data-m4="FN"><summary><b>C55</b> · Missed threat · Multiple accounts · M3 benign → M4 benign · model 0.671</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -328,7 +343,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.0454,
   &quot;total_ms&quot;: 0.06235
-}</pre></details><details class="ok"><summary><b>C01</b> · Correct · burst · M3 suspicious → M4 suspicious · model 0.454</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="burst" data-m3="TP" data-m4="TP"><summary><b>C01</b> · Detected threat · Single account · M3 suspicious → M4 suspicious · model 0.454</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -409,7 +424,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.1162,
   &quot;total_ms&quot;: 0.15619
-}</pre></details><details class="ok"><summary><b>C02</b> · Correct · script · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="script" data-m3="TP" data-m4="TP"><summary><b>C02</b> · Detected threat · PowerShell · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -480,7 +495,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.12802,
   &quot;total_ms&quot;: 0.14357
-}</pre></details><details class="ok"><summary><b>C04</b> · Correct · routine · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C04</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -546,7 +561,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.11365,
   &quot;total_ms&quot;: 0.12468
-}</pre></details><details class="ok"><summary><b>C05</b> · Correct · script · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="script" data-m3="TP" data-m4="TP"><summary><b>C05</b> · Detected threat · PowerShell · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -617,7 +632,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.03411,
   &quot;total_ms&quot;: 0.04295
-}</pre></details><details class="ok"><summary><b>C06</b> · Correct · routine · M3 benign → M4 benign · model 0.060</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C06</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.060</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -692,7 +707,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.02823,
   &quot;total_ms&quot;: 0.04054
-}</pre></details><details class="ok"><summary><b>C07</b> · Correct · script · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="script" data-m3="TP" data-m4="TP"><summary><b>C07</b> · Detected threat · PowerShell · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -763,7 +778,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.06346,
   &quot;total_ms&quot;: 0.08808
-}</pre></details><details class="ok"><summary><b>C08</b> · Correct · compromise · M3 malicious → M4 malicious · model 0.940</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
+}</pre></details><details class="ok" data-family="compromise" data-m3="TP" data-m4="TP"><summary><b>C08</b> · Detected threat · Account compromise · M3 malicious → M4 malicious · model 0.940</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -857,7 +872,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.04211,
   &quot;total_ms&quot;: 0.05998
-}</pre></details><details class="ok"><summary><b>C09</b> · Correct · spread · M3 benign → M4 suspicious · model 0.969</summary><p>Authentication model crossed the review threshold. Verify source ownership and session history before any action.</p><pre>{
+}</pre></details><details class="ok" data-family="spread" data-m3="FN" data-m4="TP"><summary><b>C09</b> · Detected threat · Multiple accounts · M3 benign → M4 suspicious · model 0.969</summary><p>Authentication model crossed the review threshold. Verify source ownership and session history before any action.</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -949,7 +964,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.10062,
   &quot;total_ms&quot;: 0.13336
-}</pre></details><details class="ok"><summary><b>C10</b> · Correct · routine · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C10</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -1015,7 +1030,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.03006,
   &quot;total_ms&quot;: 0.03754
-}</pre></details><details class="ok"><summary><b>C11</b> · Correct · script · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="script" data-m3="TP" data-m4="TP"><summary><b>C11</b> · Detected threat · PowerShell · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -1086,7 +1101,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.04302,
   &quot;total_ms&quot;: 0.05117
-}</pre></details><details class="ok"><summary><b>C12</b> · Correct · burst · M3 suspicious → M4 suspicious · model 0.974</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
+}</pre></details><details class="ok" data-family="burst" data-m3="TP" data-m4="TP"><summary><b>C12</b> · Detected threat · Single account · M3 suspicious → M4 suspicious · model 0.974</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -1176,7 +1191,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.06543,
   &quot;total_ms&quot;: 0.08688
-}</pre></details><details class="ok"><summary><b>C13</b> · Correct · burst · M3 suspicious → M4 suspicious · model 0.747</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="burst" data-m3="TP" data-m4="TP"><summary><b>C13</b> · Detected threat · Single account · M3 suspicious → M4 suspicious · model 0.747</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -1260,7 +1275,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.03748,
   &quot;total_ms&quot;: 0.06487
-}</pre></details><details class="ok"><summary><b>C14</b> · Correct · routine · M3 benign → M4 benign · model 0.184</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C14</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.184</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -1337,7 +1352,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.03807,
   &quot;total_ms&quot;: 0.06978
-}</pre></details><details class="ok"><summary><b>C15</b> · Correct · spread · M3 benign → M4 suspicious · model 0.984</summary><p>Authentication model crossed the review threshold. Verify source ownership and session history before any action.</p><pre>{
+}</pre></details><details class="ok" data-family="spread" data-m3="FN" data-m4="TP"><summary><b>C15</b> · Detected threat · Multiple accounts · M3 benign → M4 suspicious · model 0.984</summary><p>Authentication model crossed the review threshold. Verify source ownership and session history before any action.</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -1431,7 +1446,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.07805,
   &quot;total_ms&quot;: 0.10952
-}</pre></details><details class="ok"><summary><b>C16</b> · Correct · routine · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C16</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -1497,7 +1512,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.01613,
   &quot;total_ms&quot;: 0.02193
-}</pre></details><details class="ok"><summary><b>C17</b> · Correct · routine · M3 benign → M4 benign · model 0.178</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C17</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.178</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -1575,7 +1590,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.04449,
   &quot;total_ms&quot;: 0.06758
-}</pre></details><details class="ok"><summary><b>C19</b> · Correct · routine · M3 benign → M4 benign · model 0.671</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C19</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.671</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -1657,7 +1672,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.0485,
   &quot;total_ms&quot;: 0.08045
-}</pre></details><details class="ok"><summary><b>C20</b> · Correct · compromise · M3 suspicious → M4 suspicious · model 0.714</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="compromise" data-m3="TP" data-m4="TP"><summary><b>C20</b> · Detected threat · Account compromise · M3 suspicious → M4 suspicious · model 0.714</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -1747,7 +1762,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.04084,
   &quot;total_ms&quot;: 0.05667
-}</pre></details><details class="ok"><summary><b>C21</b> · Correct · compromise · M3 suspicious → M4 suspicious · model 0.894</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
+}</pre></details><details class="ok" data-family="compromise" data-m3="TP" data-m4="TP"><summary><b>C21</b> · Detected threat · Account compromise · M3 suspicious → M4 suspicious · model 0.894</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -1842,7 +1857,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.04446,
   &quot;total_ms&quot;: 0.06257
-}</pre></details><details class="ok"><summary><b>C22</b> · Correct · burst · M3 suspicious → M4 suspicious · model 0.913</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
+}</pre></details><details class="ok" data-family="burst" data-m3="TP" data-m4="TP"><summary><b>C22</b> · Detected threat · Single account · M3 suspicious → M4 suspicious · model 0.913</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -1929,7 +1944,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.075,
   &quot;total_ms&quot;: 0.0911
-}</pre></details><details class="ok"><summary><b>C23</b> · Correct · routine · M3 benign → M4 benign · model 0.178</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C23</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.178</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -2007,7 +2022,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.02912,
   &quot;total_ms&quot;: 0.03963
-}</pre></details><details class="ok"><summary><b>C24</b> · Correct · routine · M3 benign → M4 benign · model 0.623</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C24</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.623</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -2089,7 +2104,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.03872,
   &quot;total_ms&quot;: 0.04998
-}</pre></details><details class="ok"><summary><b>C25</b> · Correct · routine · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C25</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -2155,7 +2170,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.01572,
   &quot;total_ms&quot;: 0.03286
-}</pre></details><details class="ok"><summary><b>C26</b> · Correct · burst · M3 suspicious → M4 suspicious · model 0.454</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="burst" data-m3="TP" data-m4="TP"><summary><b>C26</b> · Detected threat · Single account · M3 suspicious → M4 suspicious · model 0.454</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -2236,7 +2251,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.03087,
   &quot;total_ms&quot;: 0.05582
-}</pre></details><details class="ok"><summary><b>C27</b> · Correct · compromise · M3 suspicious → M4 suspicious · model 0.714</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="compromise" data-m3="TP" data-m4="TP"><summary><b>C27</b> · Detected threat · Account compromise · M3 suspicious → M4 suspicious · model 0.714</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -2326,7 +2341,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.04056,
   &quot;total_ms&quot;: 0.06782
-}</pre></details><details class="ok"><summary><b>C28</b> · Correct · compromise · M3 suspicious → M4 suspicious · model 0.966</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
+}</pre></details><details class="ok" data-family="compromise" data-m3="TP" data-m4="TP"><summary><b>C28</b> · Detected threat · Account compromise · M3 suspicious → M4 suspicious · model 0.966</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -2425,7 +2440,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.06526,
   &quot;total_ms&quot;: 0.08574
-}</pre></details><details class="ok"><summary><b>C29</b> · Correct · compromise · M3 malicious → M4 malicious · model 0.940</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
+}</pre></details><details class="ok" data-family="compromise" data-m3="TP" data-m4="TP"><summary><b>C29</b> · Detected threat · Account compromise · M3 malicious → M4 malicious · model 0.940</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -2519,7 +2534,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.03361,
   &quot;total_ms&quot;: 0.04684
-}</pre></details><details class="ok"><summary><b>C30</b> · Correct · spread · M3 benign → M4 suspicious · model 0.941</summary><p>Authentication model crossed the review threshold. Verify source ownership and session history before any action.</p><pre>{
+}</pre></details><details class="ok" data-family="spread" data-m3="FN" data-m4="TP"><summary><b>C30</b> · Detected threat · Multiple accounts · M3 benign → M4 suspicious · model 0.941</summary><p>Authentication model crossed the review threshold. Verify source ownership and session history before any action.</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -2609,7 +2624,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.09138,
   &quot;total_ms&quot;: 0.11595
-}</pre></details><details class="ok"><summary><b>C31</b> · Correct · routine · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C31</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -2675,7 +2690,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.04335,
   &quot;total_ms&quot;: 0.08679
-}</pre></details><details class="ok"><summary><b>C32</b> · Correct · routine · M3 benign → M4 benign · model 0.184</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C32</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.184</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -2752,7 +2767,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.03709,
   &quot;total_ms&quot;: 0.06435
-}</pre></details><details class="ok"><summary><b>C33</b> · Correct · routine · M3 benign → M4 benign · model 0.207</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C33</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.207</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -2828,7 +2843,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.02815,
   &quot;total_ms&quot;: 0.05145
-}</pre></details><details class="ok"><summary><b>C34</b> · Correct · burst · M3 suspicious → M4 suspicious · model 0.747</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="burst" data-m3="TP" data-m4="TP"><summary><b>C34</b> · Detected threat · Single account · M3 suspicious → M4 suspicious · model 0.747</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -2912,7 +2927,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.04621,
   &quot;total_ms&quot;: 0.06149
-}</pre></details><details class="ok"><summary><b>C35</b> · Correct · routine · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C35</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -2978,7 +2993,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.04045,
   &quot;total_ms&quot;: 0.04758
-}</pre></details><details class="ok"><summary><b>C36</b> · Correct · routine · M3 benign → M4 benign · model 0.060</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C36</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.060</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -3053,7 +3068,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.02269,
   &quot;total_ms&quot;: 0.0312
-}</pre></details><details class="ok"><summary><b>C37</b> · Correct · routine · M3 benign → M4 benign · model 0.184</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C37</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.184</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -3130,7 +3145,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.03368,
   &quot;total_ms&quot;: 0.04848
-}</pre></details><details class="ok"><summary><b>C38</b> · Correct · routine · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C38</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -3196,7 +3211,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.02757,
   &quot;total_ms&quot;: 0.03334
-}</pre></details><details class="ok"><summary><b>C39</b> · Correct · compromise · M3 malicious → M4 malicious · model 0.999</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
+}</pre></details><details class="ok" data-family="compromise" data-m3="TP" data-m4="TP"><summary><b>C39</b> · Detected threat · Account compromise · M3 malicious → M4 malicious · model 0.999</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -3300,7 +3315,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.05978,
   &quot;total_ms&quot;: 0.07921
-}</pre></details><details class="ok"><summary><b>C40</b> · Correct · routine · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C40</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -3366,7 +3381,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.02009,
   &quot;total_ms&quot;: 0.02549
-}</pre></details><details class="ok"><summary><b>C41</b> · Correct · burst · M3 suspicious → M4 suspicious · model 0.992</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
+}</pre></details><details class="ok" data-family="burst" data-m3="TP" data-m4="TP"><summary><b>C41</b> · Detected threat · Single account · M3 suspicious → M4 suspicious · model 0.992</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -3459,7 +3474,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.09418,
   &quot;total_ms&quot;: 0.1609
-}</pre></details><details class="ok"><summary><b>C42</b> · Correct · routine · M3 benign → M4 benign · model 0.184</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C42</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.184</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -3536,7 +3551,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.03762,
   &quot;total_ms&quot;: 0.05339
-}</pre></details><details class="ok"><summary><b>C43</b> · Correct · routine · M3 benign → M4 benign · model 0.060</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C43</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.060</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -3611,7 +3626,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.03667,
   &quot;total_ms&quot;: 0.05592
-}</pre></details><details class="ok"><summary><b>C44</b> · Correct · spread · M3 benign → M4 suspicious · model 0.889</summary><p>Authentication model crossed the review threshold. Verify source ownership and session history before any action.</p><pre>{
+}</pre></details><details class="ok" data-family="spread" data-m3="FN" data-m4="TP"><summary><b>C44</b> · Detected threat · Multiple accounts · M3 benign → M4 suspicious · model 0.889</summary><p>Authentication model crossed the review threshold. Verify source ownership and session history before any action.</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -3699,7 +3714,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.33915,
   &quot;total_ms&quot;: 0.38207
-}</pre></details><details class="ok"><summary><b>C46</b> · Correct · script · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="script" data-m3="TP" data-m4="TP"><summary><b>C46</b> · Detected threat · PowerShell · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -3770,7 +3785,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.02961,
   &quot;total_ms&quot;: 0.03692
-}</pre></details><details class="ok"><summary><b>C47</b> · Correct · compromise · M3 malicious → M4 malicious · model 0.993</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
+}</pre></details><details class="ok" data-family="compromise" data-m3="TP" data-m4="TP"><summary><b>C47</b> · Detected threat · Account compromise · M3 malicious → M4 malicious · model 0.993</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -3869,7 +3884,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.04156,
   &quot;total_ms&quot;: 0.0732
-}</pre></details><details class="ok"><summary><b>C48</b> · Correct · script · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="script" data-m3="TP" data-m4="TP"><summary><b>C48</b> · Detected threat · PowerShell · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -3940,7 +3955,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.02682,
   &quot;total_ms&quot;: 0.03336
-}</pre></details><details class="ok"><summary><b>C49</b> · Correct · compromise · M3 suspicious → M4 suspicious · model 0.423</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="compromise" data-m3="TP" data-m4="TP"><summary><b>C49</b> · Detected threat · Account compromise · M3 suspicious → M4 suspicious · model 0.423</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -4026,7 +4041,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.04496,
   &quot;total_ms&quot;: 0.07059
-}</pre></details><details class="ok"><summary><b>C50</b> · Correct · burst · M3 suspicious → M4 suspicious · model 0.913</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
+}</pre></details><details class="ok" data-family="burst" data-m3="TP" data-m4="TP"><summary><b>C50</b> · Detected threat · Single account · M3 suspicious → M4 suspicious · model 0.913</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -4113,7 +4128,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.04044,
   &quot;total_ms&quot;: 0.07833
-}</pre></details><details class="ok"><summary><b>C51</b> · Correct · routine · M3 benign → M4 benign · model 0.178</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C51</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.178</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -4191,7 +4206,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.0281,
   &quot;total_ms&quot;: 0.03883
-}</pre></details><details class="ok"><summary><b>C52</b> · Correct · script · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="script" data-m3="TP" data-m4="TP"><summary><b>C52</b> · Detected threat · PowerShell · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -4262,7 +4277,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.05245,
   &quot;total_ms&quot;: 0.06055
-}</pre></details><details class="ok"><summary><b>C53</b> · Correct · script · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="script" data-m3="TP" data-m4="TP"><summary><b>C53</b> · Detected threat · PowerShell · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -4333,7 +4348,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.02354,
   &quot;total_ms&quot;: 0.02943
-}</pre></details><details class="ok"><summary><b>C54</b> · Correct · script · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="script" data-m3="TP" data-m4="TP"><summary><b>C54</b> · Detected threat · PowerShell · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -4404,7 +4419,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.05212,
   &quot;total_ms&quot;: 0.05823
-}</pre></details><details class="ok"><summary><b>C56</b> · Correct · script · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
+}</pre></details><details class="ok" data-family="script" data-m3="TP" data-m4="TP"><summary><b>C56</b> · Detected threat · PowerShell · M3 suspicious → M4 suspicious · model 0.026</summary><p>M3 rule match retained. Review source IP and consider containment with analyst approval</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -4475,7 +4490,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.03639,
   &quot;total_ms&quot;: 0.04275
-}</pre></details><details class="ok"><summary><b>C57</b> · Correct · compromise · M3 malicious → M4 malicious · model 1.000</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
+}</pre></details><details class="ok" data-family="compromise" data-m3="TP" data-m4="TP"><summary><b>C57</b> · Detected threat · Account compromise · M3 malicious → M4 malicious · model 1.000</summary><p>Both detectors raised an alert. Verify source ownership and session history before any action.</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -4584,7 +4599,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.05107,
   &quot;total_ms&quot;: 0.08636
-}</pre></details><details class="ok"><summary><b>C58</b> · Correct · spread · M3 benign → M4 suspicious · model 0.802</summary><p>Authentication model crossed the review threshold. Verify source ownership and session history before any action.</p><pre>{
+}</pre></details><details class="ok" data-family="spread" data-m3="FN" data-m4="TP"><summary><b>C58</b> · Detected threat · Multiple accounts · M3 benign → M4 suspicious · model 0.802</summary><p>Authentication model crossed the review threshold. Verify source ownership and session history before any action.</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -4670,7 +4685,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.06232,
   &quot;total_ms&quot;: 0.08216
-}</pre></details><details class="ok"><summary><b>C59</b> · Correct · routine · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C59</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.026</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -4736,7 +4751,7 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.03742,
   &quot;total_ms&quot;: 0.04404
-}</pre></details><details class="ok"><summary><b>C60</b> · Correct · routine · M3 benign → M4 benign · model 0.184</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
+}</pre></details><details class="ok" data-family="routine" data-m3="TN" data-m4="TN"><summary><b>C60</b> · Correct dismissal · Routine activity · M3 benign → M4 benign · model 0.184</summary><p>No rule matched and the authentication score stayed below threshold. No containment required; log for routine baseline monitoring</p><pre>{
   &quot;baseline&quot;: {
     &quot;mode&quot;: &quot;baseline_prototype&quot;,
     &quot;autonomous_containment_executed&quot;: false,
@@ -4813,4 +4828,36 @@
   &quot;autonomous_containment_executed&quot;: false,
   &quot;baseline_ms&quot;: 0.03415,
   &quot;total_ms&quot;: 0.0608
-}</pre></details></html>
+}</pre></details><script>
+    const el=id=>document.getElementById(id), cards=[...document.querySelectorAll('details')];
+    const labels={TP:'Detected',FN:'Missed',FP:'False alarm',TN:'Dismissed'};
+    const rate=(n,d)=>d?(100*n/d).toFixed(1)+'%':'—';
+    function update(){
+      const family=el('family').value,outcome=el('outcome').value;
+      const selected=cards.filter(c=>!family||c.dataset.family===family);
+      for(const mode of ['m3','m4']){
+        const counts={TP:0,TN:0,FP:0,FN:0};
+        for(const c of selected)counts[c.dataset[mode]]++;
+        const node=el(mode);node.replaceChildren();
+        for(const [key,label] of Object.entries(labels)){
+          const row=document.createElement('div'),meter=document.createElement('meter');
+          row.className=key.startsWith('F')?'bar bad':'bar';
+          meter.max=selected.length||1;meter.value=counts[key];meter.setAttribute('aria-label',label);
+          row.append(label,meter,String(counts[key]));node.append(row)
+        }
+        const {TP,TN,FP,FN}=counts;
+        if(mode==='m4')el('metrics').textContent='M4 accuracy '+rate(TP+TN,selected.length)+
+          ' · Recall '+rate(TP,TP+FN)+' · False positive rate '+rate(FP,FP+TN)
+      }
+      let visible=0;
+      for(const c of cards){
+        const key=c.dataset.m4;
+        c.hidden=!selected.includes(c)||!!outcome&&(outcome==='errors'?!key.startsWith('F'):key!==outcome);
+        if(!c.hidden)visible++
+      }
+      el('count').textContent=visible?visible+' of '+selected.length+' cases · Errors first':'No matches. Try Reset.'
+    }
+    el('family').onchange=el('outcome').onchange=update;
+    el('reset').onclick=()=>{el('family').value=el('outcome').value='';update()};
+    update();
+    </script></html>

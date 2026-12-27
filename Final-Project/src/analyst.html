@@ -22,11 +22,13 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;padding:12px;back
 <article><section><small>02 / HUMAN REVIEW</small><h2>Proposed recommendation</h2><p id="proposal"></p>
 <p>Mark each criterion that passes. Record failures in the notes.</p><div id="checks"></div>
 <label>Disposition <select id="action"><option value="">Pending</option><option>Approve</option><option>Reject</option><option>Modify</option></select></label>
-<label>Notes or revised recommendation<textarea id="notes" rows="3"></textarea></label>
+<label>Notes or revised recommendation<textarea id="notes" rows="3" maxlength="8000"></textarea></label>
 <label>Reviewer initials <input id="reviewer" maxlength="20" size="8"></label>
 <button id="save">Record review</button><p id="notice" role="status"></p></section>
-<section><small>03 / REVIEW LOG</small><h2>Export before closing</h2><p>Only recorded reviews are exported. Closing this page clears local entries. No data is sent.</p>
-<button id="export">Download JSON</button></section></article></main>
+<section><small>03 / REVIEW LOG</small><h2>Export before closing</h2><p>Drafts stay in this tab while switching cases. Record each draft before exporting. Reopen a JSON export to continue. Closing the tab clears local entries.</p>
+<button id="export">Download JSON</button>
+<label>Resume a review <input type="file" id="import" accept=".json,application/json"></label>
+<p id="message" role="status"></p></section></article></main>
 <script>
 const cards=/*CASES*/, ids=Object.keys(cards), log={}, el=id=>document.getElementById(id);
 const criteria=['Valid evidence','Factual consistency','Risk score justified','Relevant recommendation','Traceable decision'];
@@ -34,21 +36,35 @@ for(const key of ids) el('case').add(new Option(key,key));
 const checks=criteria.map(name=>{let label=document.createElement('label'), box=document.createElement('input');
 box.type='checkbox';label.append(box,' '+name);el('checks').append(label);return box});
 const put=(id,x)=>el(id).textContent=x, pretty=x=>JSON.stringify(x,null,2);
-function progress(){put('status',Object.keys(log).length+' / '+ids.length+' recorded');el('export').disabled=!Object.keys(log).length}
+const drafts = new Map();
+let current, unexported=false;
+function changed(){return unexported || drafts.size>0}
+window.addEventListener('beforeunload',event=>{
+ if(changed()){event.preventDefault();event.returnValue=true}
+});
+function edit(){
+ drafts.set(current,{action:el('action').value,notes:el('notes').value,reviewer:el('reviewer').value,
+ criteria:Object.fromEntries(criteria.map((name,i)=>[name,checks[i].checked]))});
+ put('notice','Draft saved in this tab. Record it before export.');
+ progress()
+}
+for(const field of [el('action'),el('notes'),el('reviewer'),...checks])field.oninput=edit;
+function progress(){put('status',Object.keys(log).length+' / '+ids.length+' recorded · '+drafts.size+' drafts');el('export').disabled=!Object.keys(log).length}
 function show(){
- const key=el('case').value,c=cards[key],r=c.result,b=r.baseline,old=log[key];
+ const key=el('case').value,c=cards[key],r=c.result,b=r.baseline,old=drafts.get(key)||log[key];
+ current=key;
  put('decision',key+' · M3 '+b.classification+' → M4 '+r.classification);
  put('why',r.reason);put('score','Model score '+r.model_score.toFixed(3)+' / threshold '+r.threshold+' (uncalibrated)');
  put('risk','M3 risk '+b.risk_score+'/100 · '+Object.entries(c.points).map(([k,v])=>k+' +'+v).join(' · '));
  put('mitre','Candidate techniques · '+(r.candidate_techniques.join(', ')||'none'));
  put('gateway',r.features.accounts>=3?'Several accounts share a source. Check gateway ownership and normal traffic before escalation.':'');
  put('refs',pretty({rules:b.evidence,features:r.features,event_ids:r.evidence_ids}));put('events',pretty(c.events));put('raw',pretty(r));
- put('proposal',r.analyst_step);put('notice','');el('action').value=old?.action||'';el('notes').value=old?.notes||'';
- if(old)el('reviewer').value=old.reviewer;
+ put('proposal',r.analyst_step);put('notice',drafts.has(key)?'Unrecorded draft in this tab.':'');el('action').value=old?.action||'';el('notes').value=old?.notes||'';
+ el('reviewer').value=old?.reviewer||'';
  checks.forEach((box,i)=>box.checked=old?.criteria[criteria[i]]||false);progress()
 }
 el('case').onchange=show;
-el('next').onclick=()=>{let i=el('case').selectedIndex+1,key=ids.slice(i).concat(ids.slice(0,i)).find(k=>!log[k]);
+el('next').onclick=()=>{let i=el('case').selectedIndex+1,key=ids.slice(i).concat(ids.slice(0,i)).find(k=>drafts.has(k)||!log[k]);
  if(key){el('case').value=key;show()}else put('notice','Every case has a recorded review.')};
 el('save').onclick=()=>{
  const key=el('case').value,action=el('action').value,notes=el('notes').value.trim(),reviewer=el('reviewer').value.trim();
@@ -56,9 +72,40 @@ el('save').onclick=()=>{
  if(action==='Approve'&&!checks.every(x=>x.checked))return put('notice','Approval requires all five checks.');
  if(action!=='Approve'&&!notes)return put('notice','Provide a reason or a revised recommendation.');
  log[key]={action,notes,reviewer,criteria:Object.fromEntries(criteria.map((n,i)=>[n,checks[i].checked])),recorded:new Date().toISOString()};
- progress();put('notice','Recorded '+key+'. Export to keep this review.')
+ drafts.delete(key);unexported=true;progress();put('notice','Recorded '+key+'. Export to keep this review.')
 };
-el('export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([pretty(log)],{type:'application/json'}));
- a.download='M4-reviews.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+function validateImport(obj){
+ if(!obj||typeof obj!=='object'||Array.isArray(obj)||!Object.keys(obj).length)throw Error('Empty review log.');
+ for(const [id,r] of Object.entries(obj)){
+  if(!ids.includes(id)||!r||!['Approve','Modify','Reject'].includes(r.action)||
+     typeof r.reviewer!=='string'||!r.reviewer.trim()||r.reviewer.length>20||
+     typeof r.recorded!=='string'||!Number.isFinite(Date.parse(r.recorded))||
+     typeof r.notes!=='string'||r.notes.length>8000||
+     !criteria.every(k=>typeof r.criteria?.[k]==='boolean')||
+     (r.action==='Approve'?!criteria.every(k=>r.criteria[k]):!r.notes.trim()))
+    throw Error('Invalid review for '+id);
+ }
+ return obj
+}
+el('import').onchange=async event=>{
+ const file=event.target.files[0]; if(!file)return;
+ try{
+  if(file.size>5000000)throw Error('File exceeds 5 MB.');
+  const entries=validateImport(JSON.parse(await file.text()));
+  const keys=Object.keys(entries);
+  if(keys.some(k=>drafts.has(k)))throw Error('Record overlapping drafts before importing.');
+  if(keys.some(k=>log[k])&&!confirm('Replace overlapping recorded reviews?'))return;
+  const replacing=keys.some(k=>log[k]);
+  unexported=unexported||replacing||Object.keys(log).length>0;
+  Object.assign(log,entries);
+  el('case').value=keys[0];show();
+  put('message','Imported '+keys.length+' recorded reviews.');
+ }catch(err){put('message','Import cancelled. '+err.message)}
+ finally{event.target.value=''}
+};
+el('export').onclick=()=>{
+ if(drafts.size){put('message','Record drafts before export: '+[...drafts.keys()].join(', '));return}
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([pretty(log)],{type:'application/json'}));
+ a.download='M4-reviews.json';a.click();unexported=false;put('message','Download requested. Verify your file before closing.');setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
 el('case').value='C58';show()
 </script></html>

@@ -1,0 +1,7 @@
+# Local Jupyter environment for Final-Project/notebooks/M4-AI-Integration.ipynb
+-r requirements.txt
+jupyterlab>=4,<5
+ipykernel>=6
+ipython>=8
+pandas>=2
+matplotlib>=3.7

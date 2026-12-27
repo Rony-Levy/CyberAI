@@ -65,31 +65,93 @@ def changes(a,b):
 
 
 def dashboard(rows, truth):
+    """Render the primary benchmark. Event type filters both charts and the case list."""
     page = """<!doctype html><html lang="en"><meta charset="utf-8">
-    <title>M4 | Analyst review</title><style>
-    body{background:#f1f5f8;color:#142d42;font:16px system-ui;margin:5% auto;width:90%;max-width:970px}
-    details{padding:14px;background:white;border-bottom:1px solid #d6e1ea}
-    summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere}
-    b{color:#00736d}.error{border-left:5px solid #b54612}</style>
-    <h1>AI SOC Analyst · M4</h1><p>Offline review · threshold 0.75 / 60 cases · Errors first, marked in orange.
-    Expand a case for the complete inference record. Scores are uncalibrated.</p>"""
-    m = metrics(rows, truth, True)
-    page += f"""<meta name="viewport" content="width=device-width, initial-scale=1">
-    <section style="background:#112f45;color:white;padding:20px;border-radius:12px">
-    Accuracy {m['accuracy']:.1%} · Recall {m['recall']:.1%} · False positive rate {m['fpr']:.1%}
-    <p>Missed cases and false alarms are marked below. The fresh validation set is reported separately.</p>
-    <label><input type="checkbox" onchange="document.querySelectorAll('details.ok').forEach(d=>d.hidden=this.checked)"> Show errors only</label></section>"""
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+    <title>M4 | Detection results</title><style>
+    *{box-sizing:border-box}body{background:#eff4f7;color:#153249;font:16px/1.5 system-ui;margin:auto;padding:20px;max-width:1040px}
+    header,section,details{background:white;border-radius:12px;padding:18px;margin:10px 0}
+    header{background:#123148;color:white}h1,h2,p{margin:0 0 8px}h1{font-size:26px}h2{font-size:18px}
+    nav,.charts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}section{flex:1 1 300px}
+    select,button{padding:9px;font:inherit;background:white;border-radius:7px;border:1px solid #aac2d1}
+    button,summary{cursor:pointer}button{color:#00665d}b{color:#00665d}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+    .error{border-left:5px solid #bf5223}.bar{display:grid;grid-template-columns:92px 1fr 42px;gap:8px;align-items:center}
+    meter{width:100%;height:24px}meter::-webkit-meter-optimum-value{background:#00766c}
+    .bad meter::-webkit-meter-optimum-value{background:#bf5223}#count{font-weight:bold}
+    </style>
+    <header><h1>AI SOC Analyst · Original benchmark</h1>
+    <p>Threshold THRESHOLD · 60 labeled cases. The 10 text variants and fresh set are evaluated separately.</p>
+    <div id="metrics" aria-live="polite"></div></header>
+    <nav><label>Event type <select id="family"><option value="">All types</option>"""
+    names = {"burst":"Single account", "spread":"Multiple accounts", "compromise":"Account compromise",
+             "script":"PowerShell", "routine":"Routine activity"}
+    for family in sorted({t["family"] for t in truth.values()}):
+        page += f'<option value="{html.escape(family)}">{html.escape(names[family])}</option>'
+    page = page.replace("THRESHOLD", str(rows[next(iter(truth))]["threshold"]))
+    page += """</select></label>
+    <label>Outcome <select id="outcome"><option value="">All outcomes</option>
+    <option value="errors">Errors only</option><option value="FP">False alarms</option>
+    <option value="FN">Missed threats</option><option value="TP">Detected threats</option>
+    <option value="TN">Correct dismissals</option></select></label>
+    <button id="reset">Reset</button></nav>
+    <div class="charts"><section><h2>M3 rules</h2><div id="m3"></div></section>
+    <section><h2>M4 combined</h2><div id="m4"></div></section></div>
+    <p>Charts and rates use the selected event type. The outcome filter narrows the list below.
+    A dash means no cases qualify for the denominator.</p><p id="count" role="status"></p>"""
+
     def correct(k):
         return rows[k]["alert"] == truth[k]["malicious"]
-    for k in sorted(truth, key=lambda x:(correct(x),x)):
+
+    for k in sorted(truth, key=lambda x: (correct(x), x)):
         r = rows[k]
-        status = "Correct" if correct(k) else "False alarm" if r["alert"] else "Missed threat"
-        page += (f'<details class="{"ok" if correct(k) else "error"}"><summary>'
-                 f'<b>{k}</b> · {status} · {truth[k]["family"]} · M3 {r["baseline"]["classification"]}'
-                 f' → M4 {r["classification"]} · model {r["model_score"]:.3f}</summary>'
+        actual = truth[k]["malicious"]
+        def outcome(alert):
+            return ("T" if alert == actual else "F") + ("P" if alert else "N")
+        prior = outcome(r["baseline"]["classification"] != "benign")
+        combined = outcome(r["alert"])
+        status = {"TP":"Detected threat", "TN":"Correct dismissal", "FP":"False alarm", "FN":"Missed threat"}[combined]
+        family = truth[k]["family"]
+        page += (f'<details class="{"ok" if correct(k) else "error"}" data-family="{html.escape(family)}" '
+                 f'data-m3="{prior}" data-m4="{combined}"><summary><b>{html.escape(k)}</b> · {status} · '
+                 f'{html.escape(names[family])} · M3 {html.escape(r["baseline"]["classification"])}'
+                 f' → M4 {html.escape(r["classification"])} · model {r["model_score"]:.3f}</summary>'
                  f'<p>{html.escape(r["reason"])} {html.escape(r["analyst_step"])}</p>'
                  f'<pre>{html.escape(json.dumps(r,indent=2))}</pre></details>')
-    (OUT / "review.html").write_text(page+"</html>", encoding="utf-8")
+    page += """<script>
+    const el=id=>document.getElementById(id), cards=[...document.querySelectorAll('details')];
+    const labels={TP:'Detected',FN:'Missed',FP:'False alarm',TN:'Dismissed'};
+    const rate=(n,d)=>d?(100*n/d).toFixed(1)+'%':'—';
+    function update(){
+      const family=el('family').value,outcome=el('outcome').value;
+      const selected=cards.filter(c=>!family||c.dataset.family===family);
+      for(const mode of ['m3','m4']){
+        const counts={TP:0,TN:0,FP:0,FN:0};
+        for(const c of selected)counts[c.dataset[mode]]++;
+        const node=el(mode);node.replaceChildren();
+        for(const [key,label] of Object.entries(labels)){
+          const row=document.createElement('div'),meter=document.createElement('meter');
+          row.className=key.startsWith('F')?'bar bad':'bar';
+          meter.max=selected.length||1;meter.value=counts[key];meter.setAttribute('aria-label',label);
+          row.append(label,meter,String(counts[key]));node.append(row)
+        }
+        const {TP,TN,FP,FN}=counts;
+        if(mode==='m4')el('metrics').textContent='M4 accuracy '+rate(TP+TN,selected.length)+
+          ' · Recall '+rate(TP,TP+FN)+' · False positive rate '+rate(FP,FP+TN)
+      }
+      let visible=0;
+      for(const c of cards){
+        const key=c.dataset.m4;
+        c.hidden=!selected.includes(c)||!!outcome&&(outcome==='errors'?!key.startsWith('F'):key!==outcome);
+        if(!c.hidden)visible++
+      }
+      el('count').textContent=visible?visible+' of '+selected.length+' cases · Errors first':'No matches. Try Reset.'
+    }
+    el('family').onchange=el('outcome').onchange=update;
+    el('reset').onclick=()=>{el('family').value=el('outcome').value='';update()};
+    update();
+    </script></html>"""
+    (OUT/"review.html").write_text(page, encoding="utf-8")
 
 
 def main():

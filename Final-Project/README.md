@@ -8,9 +8,29 @@ The authentication model flags patterns across accounts while preserving the M3 
 
 **Review the evidence.** Download [analyst.html](outputs/m4/analyst.html) and open it locally. Compare C58 and H37 to see why an identical score can have two different ground-truth labels. [Audit results](outputs/m4/audit.json) cover all 130 records. Export any recorded decisions before closing the worksheet.
 
-## Reproduce M4
+### Results at the 0.75 threshold
 
-Run from Final-Project with Python 3.10+ using only the standard library.
+| Synthetic set | Accuracy | Threats detected | False alarms | Critical cases detected |
+|---|---:|---:|---:|---:|
+| Original | 93.3% | 33/35 | 2/25 | 10/10 |
+| Fresh validation | 88.3% | 32/35 | 4/25 | 10/10 |
+
+The original set informed the threshold choice. Fresh validation missed the 90% accuracy and 10% false alarm targets. The [error analysis](docs/M4/M4-AI-Integration.md#why-threshold-changes-alone-cannot-resolve-shared-gateways) explains why identical features can support conflicting labels.
+
+![Original benchmark at two thresholds and the M3 baseline](docs/M4/comparison.png)
+
+## Run the M4 notebook
+
+For saved figures, open the [25-cell notebook](notebooks/M4-AI-Integration.ipynb). In Colab, sign in and choose **Runtime → Run all**. The notebook checks the downloaded inputs against a pinned revision. To run locally in an activated Python 3.10+ environment, use the following commands from the project directory.
+
+```bash
+python -m pip install -r requirements-notebook.txt
+python -m jupyterlab notebooks/M4-AI-Integration.ipynb
+```
+
+## Reproduce M4 from the command line
+
+Run from Final-Project with Python 3.10+ using only the standard library. These commands regenerate files under `outputs/m4`. Use a working copy to preserve recorded timings.
 
 ```bash
 python src/m4.py --input data/m4/demo.json --out outputs/m4/demo.json
@@ -21,7 +41,7 @@ python -m unittest discover -s tests -v
 python -m unittest discover -s checks -v
 ```
 
-Start with [case C58](outputs/m4/demo.json). Compare the baseline risk score with the model score and inspect the event IDs. Download [review.html](outputs/m4/review.html) and open it locally to examine errors first.
+Start with [case C58](outputs/m4/demo.json). Compare the baseline risk score with the model score and inspect the event IDs. Download [review.html](outputs/m4/review.html) and open it locally to compare charts by event type and filter cases by outcome. Open the [worksheet](outputs/m4/analyst.html) separately to record human decisions. Drafts survive case changes in the current tab. Export recorded reviews as JSON and import that file to resume later.
 
 ## M3 working baseline
 
@@ -29,13 +49,13 @@ Run a rule-based investigation on a batch of synthetic logs. The CLI writes one 
 
 [M1 · Scope](docs/M1/M1-Scope-and-Kickoff.md) · [M2 · Architecture and data](docs/M2/M2-Architecture-and-Data.md) · [M3 · Baseline and test results](docs/M3/M3-Working-Baseline.md)
 
-## Interactive walkthrough
+### M3 interactive walkthrough
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Rony-Levy/CyberAI/blob/main/Final-Project/notebooks/M3-Working-Baseline.ipynb) · [View saved results on GitHub](notebooks/M3-Working-Baseline.ipynb)
 
 Choose **Runtime → Run all** in Colab. The notebook uses the standard CPU runtime with pandas and Matplotlib, downloads six files from [M3 revision c73648b](https://github.com/Rony-Levy/CyberAI/commit/c73648bad4cd361d78f3e02d74c7f468099597b0), and verifies them before execution. It compares both reports, isolates the simulated IP bonus and runs all 12 tests. The CLI below uses only the standard library.
 
-## Setup
+### M3 setup
 
 Use Python 3.10 or newer. The baseline uses only the standard library. No API key or package installation is required. If you already have the repository, open a terminal in `Final-Project` and skip the clone step.
 
@@ -58,7 +78,7 @@ py -3 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-## Run both examples
+### Run both M3 examples
 
 Run these commands from `Final-Project` with the environment active.
 
@@ -74,16 +94,16 @@ python src/run_triage.py --input data/samples/sample_benign.json --out outputs/r
 
 The runner creates `outputs/run/` automatically. The examples preserve the reference reports. Only `elapsed_seconds` should vary in offline mode.
 
-## Verify
+## Verify M3 and M4
 
 ```bash
 python -m unittest discover -s tests -v
 python -m unittest discover -s checks -v
 ```
 
-The first command runs the same 12 baseline tests as the notebook. The second runs six additional local checks, including 36 scoring combinations and mocked network permission checks. See the [risk formula](docs/M3/M3-Working-Baseline.md#4-risk-scoring), [benchmark protocol](docs/M3/M3-Working-Baseline.md#benchmark-protocol) and [tool permissions](docs/M3/M3-Working-Baseline.md#tool-permissions). The 60 held-out cases and 10 adversarial variants are planned for M4.
+The first command runs 44 tests, including 12 M3 and 32 M4 tests. The second runs six additional local checks, including 36 scoring combinations and mocked network permission checks. See the [risk formula](docs/M3/M3-Working-Baseline.md#4-risk-scoring), [benchmark protocol](docs/M3/M3-Working-Baseline.md#benchmark-protocol) and [tool permissions](docs/M3/M3-Working-Baseline.md#tool-permissions). All 50 tests passed in the [recorded run](outputs/m4/tests.txt).
 
-## Optional live enrichment
+## Optional live enrichment for M3 only
 
 Offline mode is the default. To query AbuseIPDB, copy `.env.example` to `.env` if the latter does not exist, set `ABUSEIPDB_API_KEY` locally and append `--live` to a run command. This sends public IP addresses to AbuseIPDB and may change scores. Use authorized data only. Keep secrets out of version control. Without a key, the runner uses offline scores.
 

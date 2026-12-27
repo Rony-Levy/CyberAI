@@ -1,6 +1,7 @@
-"""Build an offline analyst worksheet from recorded results, without re-scoring."""
+"""Build an offline analyst worksheet from recorded results, with offline replay."""
 import json
 import math
+from m4 import review
 from collections import defaultdict
 from pathlib import Path
 
@@ -14,6 +15,25 @@ def read(path):
 
 
 def verify(events, report, model):
+    """Fail closed on incomplete records and compare against a fresh offline run."""
+    try:
+        parts = verify_arithmetic(events, report, model)
+        expected = review(events, model)
+        for key, value in expected.items():
+            if key in ("total_ms", "baseline_ms"):
+                continue
+            if key == "baseline":
+                for field, item in value.items():
+                    if report[key][field] != item:
+                        raise ValueError(f"Baseline mismatch in {field}")
+            elif report[key] != value:
+                raise ValueError(f"Replay mismatch in {key}")
+        return parts
+    except (KeyError, TypeError, AttributeError, OverflowError) as exc:
+        raise ValueError("Malformed report or missing field") from exc
+
+
+def verify_arithmetic(events, report, model):
     base = report["baseline"]
     points = {"T1110": 30, "T1078": 25, "T1059.001": 30}
     parts = {tech: points[tech] for tech in base["mitre_techniques"]}

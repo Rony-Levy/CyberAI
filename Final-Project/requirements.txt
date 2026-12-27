@@ -1,1 +1,3 @@
-# Python 3.10+ standard library only. No third-party dependencies.
+# Python 3.10+ for the M3 and M4 command-line tools and tests.
+# They use only the standard library. No packages are required here.
+# For the local M4 notebook, use requirements-notebook.txt instead.

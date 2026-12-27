@@ -38,3 +38,43 @@ class AuditTests(unittest.TestCase):
         self.report["alert"] = False
         with self.assertRaisesRegex(ValueError, "Decision"):
             self.check()
+
+    def test_severity(self):
+        self.report["baseline"]["severity"] = "Critical"
+        with self.assertRaisesRegex(ValueError, "severity"):
+            self.check()
+
+    def test_removed_mapping(self):
+        self.report["candidate_techniques"] = []
+        with self.assertRaisesRegex(ValueError, "candidate_techniques"):
+            self.check()
+
+    def test_added_mapping(self):
+        self.report["candidate_techniques"].append("T1078")
+        with self.assertRaisesRegex(ValueError, "candidate_techniques"):
+            self.check()
+
+    def test_recommendations(self):
+        self.report["baseline"]["recommended_actions"] = []
+        with self.assertRaisesRegex(ValueError, "recommended_actions"):
+            self.check()
+
+    def test_blank_or_altered_step(self):
+        for step in ("", "Dismiss without review"):
+            self.report["analyst_step"] = step
+            with self.assertRaisesRegex(ValueError, "analyst_step"):
+                self.check()
+
+    def test_missing_field(self):
+        del self.report["reason"]
+        with self.assertRaisesRegex(ValueError, "missing field"):
+            self.check()
+
+    def test_valid_id_wrong_evidence(self):
+        self.report["evidence_ids"]["accounts"].pop()
+        with self.assertRaisesRegex(ValueError, "evidence_ids"):
+            self.check()
+
+    def test_recorded_time_can_vary(self):
+        self.report["total_ms"] += 1
+        self.assertEqual(sum(self.check().values()), 0)

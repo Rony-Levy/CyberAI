@@ -20,7 +20,7 @@ M3 counts failures for each source and account. One source can generate a notice
 
 ## Reproduce the recorded run
 
-From the repository root, use Python 3.10 or later. No dependencies, keys or network access are needed for the detector. The supplied model and fixtures are sufficient for evaluation.
+From the repository root, use Python 3.10 or later. No dependencies, keys or network access are needed for the detector. The supplied model and fixtures are sufficient for evaluation. For notebook charts and interactive tables, see the [separate local setup](../../README.md#run-the-m4-notebook).
 
 ```bash
 cd Final-Project
@@ -36,7 +36,7 @@ To rebuild the model and fixtures, run `python src/train_m4.py` and `python src/
 
 ## Regression checks
 
-The [reference tests](../../tests/test_m4_samples.py) replay both original M3 samples. Every baseline field matches the saved M3 reports after excluding elapsed time. The integrated decisions remain benign and malicious respectively. The [test log](../../outputs/m4/tests.txt) includes 12 original unit tests, six independent checks and 24 M4 tests.
+The [reference tests](../../tests/test_m4_samples.py) replay both original M3 samples. Every baseline field matches the saved M3 reports after excluding elapsed time. The integrated decisions remain benign and malicious respectively. The [test log](../../outputs/m4/tests.txt) includes 12 original unit tests, six independent checks and 32 M4 tests, for 50 in total. Eight audit tests cover changed severity, missing or added techniques, removed recommendations, altered analyst actions, missing fields, incomplete evidence and normal timing variation.
 
 ## Evidence walkthrough
 
@@ -48,13 +48,22 @@ Cases C19 (shared gateway) and C55 (cross-account burst) both score 0.67148. The
 
 ```mermaid
 flowchart TD
-  A[JSON batch] --> B[Validate and sort in UTC]
-  B --> C[Offline IP enrichment and M3 rules]
-  B --> D[Rolling authentication features]
-  D --> E[Logistic regression]
-  C --> F[Retain rule alerts or flag model hits]
+  A[Event batch] --> B[Validate fields, normalize UTC and sort]
+  B --> C[Simulated IP reputation]
+  C --> D[M3 rules and risk score]
+  B --> E[Five features over ten minutes]
+  T[800 synthetic training rows] --> W[Saved logistic weights]
+  W --> F[Model score]
   E --> F
-  F --> G[Evidence record and human review]
+  D --> G{Rule alert or score at least 0.75?}
+  F --> G
+  G -->|Yes| H[Retain rule label or flag suspicious]
+  G -->|No| I[Benign]
+  H --> J[Record decision and event IDs]
+  I --> J
+  J --> K[Replay audit and analyst review]
+  J --> L[Evaluation metrics]
+  M[Separate labels] --> L
 ```
 
 The [trainer](../../src/train_m4.py) generates 800 independent synthetic training rows from five behavioral profiles using seed 412. It fits logistic regression by full-batch gradient descent for 1,200 steps at learning rate 0.12 with L2 penalty 0.005 on weights. The [model](../../data/m4/model.json) stores coefficients and intercept as plain JSON. No evaluation files enter training. Training and test profiles share design assumptions and can overlap in feature space.
@@ -79,6 +88,16 @@ Each batch is independent. The 35 malicious cases comprise 8 single-account burs
 | Critical recall | 10/10 | 10/10 | 10/10 | ≥95% |
 | False positive rate | 8% | 16% | **8%** | ≤10% |
 | Technique precision | 33/35 | 44/48 | 40/42 | ≥85% |
+
+### Detection and error counts
+
+![M3 caught 28 threats. M4 caught 35 at 0.50 and 33 at 0.75.](comparison.png)
+
+**Original set of 60.** At 0.75 the model adds five detections over M3. Both M4 thresholds produce four errors, with a different split between missed threats and false alarms.
+
+![Confusion matrices for the M3 rules and M4 at 0.75](confusion.png)
+
+Rows show the expected class. Columns show the decision. The two missed threats are C45 and C55. Select **Multiple accounts** and **Missed threats** in the downloaded [dashboard](../../outputs/m4/review.html) to inspect them. Both charts follow the event type filter. The outcome selector filters only the list.
 
 Exact technique sets matched on 46/60 (M3), 55/60 (original) and 53/60 (revised). Top-3 accuracy is undefined because technique IDs are unranked.
 
@@ -117,9 +136,9 @@ Any deterministic decision using only these features and the M3 alert flag assig
 
 ## Human review
 
-Download [analyst.html](../../outputs/m4/analyst.html) and open it locally. Begin with C58 and H37. Both have a score of 0.80221. Inspect the log IDs, rule points, model contributions and recommendation before comparing the labels. The worksheet omits ground truth. Complete the five M2 criteria, select a disposition and record the review. Export the JSON before closing. Keep reviewer notes private.
+Download [analyst.html](../../outputs/m4/analyst.html) and open it locally. Begin with C58 and H37. Both have a score of 0.80221. Inspect the log IDs, rule points, model contributions and recommendation before comparing the labels. The worksheet omits ground truth. Complete the five M2 criteria, select a disposition and record the review. Switching cases keeps drafts in the current tab. Record all drafts before exporting. Use **Download JSON** and verify the file before closing, especially on mobile where exit warnings may be suppressed. Use **Resume a review** to load it in a later session. The worksheet rejects invalid records or conflicts with drafts and asks before replacing recorded decisions. Keep reviewer notes private.
 
-[Audit code](../../src/review_cases.py) recalculates risk points and model contributions, checks cited IDs and verifies the combined decision for 130 records. These checks do not establish the quality of a recommendation. No human reviews are prefilled. The worksheet cannot execute a response.
+[Audit code](../../src/review_cases.py) recalculates risk points and model contributions, checks cited IDs and replays all 130 cases offline. It compares the recorded fields with the replay, including baseline severity, recommendations, model evidence, candidate techniques and the analyst action. Timing values can vary. Replay detects inconsistent reports but shares the original detector logic. These checks do not establish the quality of a recommendation. No human reviews are prefilled. The worksheet cannot execute a response.
 
 ## Tool outputs and trust boundaries
 
