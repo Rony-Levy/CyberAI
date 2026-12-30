@@ -8,9 +8,17 @@ Rony Levy and Noa Cohen · Group 09
 
 Run `python m5/run.py` from `Final-Project` with Python 3.10+ to verify all offline evidence. Use `python m5/run.py --input data/m4/demo.json` for one investigation and `python -m unittest discover -s m5 -v` for 15 workflow checks.
 
-On prior validation, M5 reduces urgent false alerts from 4/25 to 2/25 while retaining 32/35 threat detections. Three additional reports enter watch. The report accounts for all three and separates simulated findings from the unmeasured live path.
+On the same 60 validation cases, urgent false alerts fell from four to two. Both versions caught 32 of 35 threats. M5 caught H14 and moved H15 to watch. Reviewing all three watch cases brings the workload to 37 cases, one more than M4.
 
-Run `python m5/diagnostics.py --demo-now` for a local stream of seven synthetic events. [Miss analysis](docs/M5/M5-End-to-End.md#why-four-threats-were-missed) compares timing changes and their false-alert costs. External reputation service results remain unmeasured.
+To see the decision change as events arrive, run `python m5/diagnostics.py --demo-now`. The demo generates seven synthetic events locally. [Miss analysis](docs/M5/M5-End-to-End.md#why-four-threats-were-missed) shows what happens when the timing limits change. The external provider was tested with mocks only.
+
+The three test commands cover **79 checks** across the project. Run them from `Final-Project`.
+
+```bash
+python -m unittest discover -s tests
+python -m unittest discover -s checks
+python -m unittest discover -s m5
+```
 
 ### M4 references
 
