@@ -7,6 +7,7 @@ from pathlib import Path
 from hashlib import sha256
 from pipeline import ROOT, Stop, model, read, triage, m4
 from cohort import cohort
+from diagnostics import analyze
 from evaluate_m4 import load, metrics
 from review_cases import check_labels, check_pairs
 from validation_m4 import generate
@@ -51,6 +52,7 @@ def build():
         raise Stop("VALIDATION_DRIFT")
     sets = dict(original=(original,truth), validation=(fresh,labels), stress=cohort())
     report = {name:assess(*pair, fitted) for name,pair in sets.items()}
+    report["diagnostics"] = analyze(sets, report)
     variants, pairs = load("variants"), load("pairs")
     check_pairs(original, variants, pairs)
     same = {}

@@ -1,4 +1,225 @@
 {
+  "diagnostics": {
+    "original": {
+      "misses": {},
+      "sensitivity": [
+        {
+          "changed": [],
+          "fp": 2,
+          "mean_s": 25,
+          "rapid_s": 75,
+          "tp": 35
+        },
+        {
+          "changed": [],
+          "fp": 2,
+          "mean_s": 25,
+          "rapid_s": 80,
+          "tp": 35
+        },
+        {
+          "changed": [],
+          "fp": 2,
+          "mean_s": 25,
+          "rapid_s": 85,
+          "tp": 35
+        },
+        {
+          "changed": [],
+          "fp": 2,
+          "mean_s": 35,
+          "rapid_s": 75,
+          "tp": 35
+        },
+        {
+          "changed": [],
+          "fp": 2,
+          "mean_s": 35,
+          "rapid_s": 85,
+          "tp": 35
+        }
+      ]
+    },
+    "stress": {
+      "misses": {
+        "S22": {
+          "accounts": 5,
+          "best_seven_mean_s": null,
+          "failed_ids": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "queue": "routine",
+          "rule": false,
+          "score": 0.50740405,
+          "shortest_five_s": 85.0,
+          "threat": true
+        }
+      },
+      "sensitivity": [
+        {
+          "changed": [],
+          "fp": 1,
+          "mean_s": 25,
+          "rapid_s": 75,
+          "tp": 34
+        },
+        {
+          "changed": [],
+          "fp": 1,
+          "mean_s": 25,
+          "rapid_s": 80,
+          "tp": 34
+        },
+        {
+          "changed": [
+            "S22"
+          ],
+          "fp": 1,
+          "mean_s": 25,
+          "rapid_s": 85,
+          "tp": 35
+        },
+        {
+          "changed": [
+            "S10",
+            "S30",
+            "S35",
+            "S60"
+          ],
+          "fp": 5,
+          "mean_s": 35,
+          "rapid_s": 75,
+          "tp": 34
+        },
+        {
+          "changed": [
+            "S10",
+            "S22",
+            "S30",
+            "S35",
+            "S60"
+          ],
+          "fp": 5,
+          "mean_s": 35,
+          "rapid_s": 85,
+          "tp": 35
+        }
+      ]
+    },
+    "validation": {
+      "misses": {
+        "H07": {
+          "accounts": 6,
+          "best_seven_mean_s": null,
+          "failed_ids": [
+            "H07-1",
+            "H07-2",
+            "H07-3",
+            "H07-4",
+            "H07-5",
+            "H07-6"
+          ],
+          "queue": "routine",
+          "rule": false,
+          "score": 0.67148214,
+          "shortest_five_s": 81.0,
+          "threat": true
+        },
+        "H15": {
+          "accounts": 7,
+          "best_seven_mean_s": 33.166666666666664,
+          "failed_ids": [
+            "H15-1",
+            "H15-2",
+            "H15-3",
+            "H15-4",
+            "H15-5",
+            "H15-6",
+            "H15-7"
+          ],
+          "queue": "watch",
+          "rule": false,
+          "score": 0.80221151,
+          "shortest_five_s": 126.0,
+          "threat": true
+        },
+        "H57": {
+          "accounts": 5,
+          "best_seven_mean_s": null,
+          "failed_ids": [
+            "H57-1",
+            "H57-2",
+            "H57-3",
+            "H57-4",
+            "H57-5"
+          ],
+          "queue": "routine",
+          "rule": false,
+          "score": 0.50740405,
+          "shortest_five_s": 80.0,
+          "threat": true
+        }
+      },
+      "sensitivity": [
+        {
+          "changed": [],
+          "fp": 2,
+          "mean_s": 25,
+          "rapid_s": 75,
+          "tp": 32
+        },
+        {
+          "changed": [
+            "H37",
+            "H57"
+          ],
+          "fp": 3,
+          "mean_s": 25,
+          "rapid_s": 80,
+          "tp": 33
+        },
+        {
+          "changed": [
+            "H07",
+            "H37",
+            "H57"
+          ],
+          "fp": 3,
+          "mean_s": 25,
+          "rapid_s": 85,
+          "tp": 34
+        },
+        {
+          "changed": [
+            "H15",
+            "H37",
+            "H39"
+          ],
+          "fp": 4,
+          "mean_s": 35,
+          "rapid_s": 75,
+          "tp": 33
+        },
+        {
+          "changed": [
+            "H07",
+            "H15",
+            "H37",
+            "H39",
+            "H57"
+          ],
+          "fp": 4,
+          "mean_s": 35,
+          "rapid_s": 85,
+          "tp": 35
+        }
+      ]
+    }
+  },
   "live": {
     "metrics": null,
     "requests": 0,

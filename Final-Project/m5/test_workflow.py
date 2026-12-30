@@ -133,3 +133,37 @@ class Workflow(unittest.TestCase):
                 call.side_effect=fault
                 with self.assertRaisesRegex(p.Stop,"LIVE_UNAVAILABLE"):
                     p.triage(self.events,self.model,live=True,allowed=ip)
+
+    def test_stream_reads_one_at_a_time(self):
+        from diagnostics import stream
+        seen = []
+        def source():
+            for row in p.validate(self.events):
+                seen.append(row)
+                yield row
+        updates = stream(source(),self.model)
+        self.assertEqual(next(updates)["step"],1)
+        self.assertEqual(len(seen),1)
+        self.assertEqual(list(updates)[-1]["queue"],"urgent")
+
+    def test_stream_rejects_late_event(self):
+        from diagnostics import stream
+        with self.assertRaisesRegex(p.Stop,"OUT_OF_ORDER"):
+            list(stream(p.validate(self.events)[::-1],self.model))
+
+    def test_diagnostic_coverage(self):
+        report = json.loads(build()["evaluation.json"])
+        for group,diag in report["diagnostics"].items():
+            rows = report[group]["cases"]
+            expected = {k for k,r in rows.items() if r["malicious"] and not r["M5"]}
+            self.assertEqual(set(diag["misses"]),expected)
+            self.assertEqual(diag["sensitivity"][0]["changed"],[])
+
+    def test_diagnostic_boundaries(self):
+        report = json.loads(build()["evaluation.json"])["diagnostics"]
+        h = report["validation"]["misses"]
+        self.assertEqual(h["H57"]["shortest_five_s"],80)
+        self.assertEqual(h["H07"]["shortest_five_s"],81)
+        self.assertAlmostEqual(h["H15"]["best_seven_mean_s"],199/6)
+        self.assertEqual(report["stress"]["misses"]["S22"]["shortest_five_s"],85)
+        self.assertEqual(report["validation"]["sensitivity"][2]["fp"],3)
