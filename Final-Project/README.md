@@ -1,6 +1,16 @@
-# AI SOC Analyst | M1–M4
+# AI SOC Analyst | M1–M5
 
-Rony Levy and Noa Cohen
+Rony Levy and Noa Cohen · Group 09
+
+## M5 · End-to-end integration
+
+[Submission report](docs/M5/M5-End-to-End.md) · [Executed notebook](notebooks/M5-End-to-End.ipynb) · [Open in Colab](https://colab.research.google.com/github/Rony-Levy/CyberAI/blob/main/Final-Project/notebooks/M5-End-to-End.ipynb) · [Offline results](outputs/m5/evaluation.json) · [Example reports](outputs/m5/walkthrough.json)
+
+Run `python m5/run.py` from `Final-Project` with Python 3.10+ to verify all offline evidence. Use `python m5/run.py --input data/m4/demo.json` for one investigation and `python -m unittest discover -s m5 -v` for 11 workflow checks.
+
+On prior validation, M5 reduces urgent false alerts from 4/25 to 2/25 while retaining 32/35 threat detections. Three additional reports enter watch. The report accounts for all three and separates simulated findings from the unmeasured live path.
+
+### M4 references
 
 [Integration report](docs/M4/M4-AI-Integration.md) · [Notebook](notebooks/M4-AI-Integration.ipynb) · [Open in Colab](https://colab.research.google.com/github/Rony-Levy/CyberAI/blob/main/Final-Project/notebooks/M4-AI-Integration.ipynb) · [Run metrics](outputs/m4/summary.json) · [Test log](outputs/m4/tests.txt)
 
@@ -12,6 +22,7 @@ Rony Levy and Noa Cohen
 | [M2 · Architecture and data](docs/M2/M2-Architecture-and-Data.md) | Specify eight event fields, threat categories and an evaluation protocol | Synthetic events and separate labels support repeatable comparisons. |
 | [M3 · Working baseline](docs/M3/M3-Working-Baseline.md) | Apply rules, IP enrichment and a 0–100 risk score | [Two reference investigations](notebooks/M3-Working-Baseline.ipynb) establish expected behavior. |
 | [M4 · AI integration](docs/M4/M4-AI-Integration.md) | Add an offline authentication classifier and an analyst worksheet | [The notebook](notebooks/M4-AI-Integration.ipynb) compares rules and model decisions on the same events. |
+| [M5 · End-to-end integration](docs/M5/M5-End-to-End.md) | Route cases, handle errors and verify outputs | [Offline replay](m5/run.py) and a separate opt-in provider path |
 
 **Follow one investigation.** M1 describes repeated failures, an off-hours success and a PowerShell event. M3 turns those [five events](data/samples/sample_malicious.json) into a [critical report](outputs/samples/malicious_report.json) with a risk score of 100. [M4 regression tests](tests/test_m4_samples.py) preserve that result and the benign reference. [Case C58](outputs/m4/demo.json) shows what the model adds when failures span accounts.
 
