@@ -13,6 +13,9 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;padding:12px;back
 #notice{font-weight:600;color:#8a4415}#status{margin-left:auto}input[type=checkbox]{accent-color:#007469}
 </style>
 <header><h1>AI SOC Analyst · Decision review</h1><p>Review each recommendation against the logs. No security action is executed.</p>
+<details><summary>Human review progress and follow-up</summary>
+<pre id="auditSummary"></pre>
+<p>Check the IDs against the log, confirm the classification rationale and MITRE mapping, recalculate risk, assess the recommended response and trace the decision to its source. Record corrections in Notes. A completed review can still flag a problem. Keep the exported review file private.</p></details>
 <nav><label>Case <select id="case"></select></label><button id="next">Next pending</button><span id="status"></span></nav></header>
 <main><article><section><small>01 / INVESTIGATION</small><h2 id="decision"></h2><p id="why"></p>
 <p id="score"></p><p id="risk"></p><p id="mitre"></p><p id="gateway"></p>
@@ -49,7 +52,18 @@ function edit(){
  progress()
 }
 for(const field of [el('action'),el('notes'),el('reviewer'),...checks])field.oninput=edit;
-function progress(){put('status',Object.keys(log).length+' / '+ids.length+' recorded · '+drafts.size+' drafts');el('export').disabled=!Object.keys(log).length}
+function progress(){
+ const records=Object.values(log);
+ const missing=ids.filter(k=>!log[k]);
+ const count=action=>records.filter(r=>r.action===action).length;
+ const coverage=criteria.map(k=>k+' '+records.filter(r=>r.criteria[k]).length+'/'+ids.length);
+ put('auditSummary',[
+   'Review coverage '+records.length+'/'+ids.length,
+   'Approved '+count('Approve')+' · Modify '+count('Modify')+' · Reject '+count('Reject'),
+   ...coverage, 'Pending '+missing.length+(missing.length?' · '+missing.slice(0,5).join(', '):''),
+   'Follow up '+ids.filter(k=>log[k]&&log[k].action!=='Approve').join(', ')
+ ].join('\n'));
+ put('status',Object.keys(log).length+' / '+ids.length+' recorded · '+drafts.size+' drafts');el('export').disabled=!Object.keys(log).length}
 function show(){
  const key=el('case').value,c=cards[key],r=c.result,b=r.baseline,old=drafts.get(key)||log[key];
  current=key;

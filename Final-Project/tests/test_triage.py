@@ -74,21 +74,23 @@ class BaselineTests(unittest.TestCase):
 
     @patch.object(app, "urlopen")
     def test_non_public(self, client):
-        for ip in ("172.16.2.4", "10.0.1.1", "192.168.0.1", "::1", "fd00::1", "127.0.0.1"):
+        for ip in ("203.0.113.44", "172.16.2.4", "10.0.1.1", "192.168.0.1", "::1", "fd00::1", "127.0.0.1"):
             self.assertEqual(app.enrich_ip_abuseipdb(ip, "test")["source"], "skipped_non_public")
         client.assert_not_called()
 
     def test_unknown_address(self):
-        self.assertEqual(app.enrich_ip_abuseipdb("8.8.8.8", None)["abuse_confidence_score"], 0)
+        self.assertEqual(app.enrich_ip_abuseipdb("192.0.2.88", None)["abuse_confidence_score"], 0)
 
     @patch.object(app, "urlopen", side_effect=TimeoutError)
     def test_timeout(self, client):
-        result = app.enrich_ip_abuseipdb("8.8.8.8", "test")
+        with patch.object(app, "eligible_for_lookup", return_value=True):
+            result = app.enrich_ip_abuseipdb("192.0.2.88", "test")
         self.assertEqual(result["source"], "unavailable")
         self.assertEqual(result["abuse_confidence_score"], 0)
 
     @patch.object(app, "urlopen")
     def test_mock_live(self, client):
         client.return_value.__enter__.return_value.read.return_value = b'{"data":{"abuseConfidenceScore":74}}'
-        result = app.enrich_ip_abuseipdb("8.8.8.8", "test")
+        with patch.object(app, "eligible_for_lookup", return_value=True):
+            result = app.enrich_ip_abuseipdb("192.0.2.88", "test")
         self.assertEqual(result["abuse_confidence_score"], 74)

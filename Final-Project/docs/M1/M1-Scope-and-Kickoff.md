@@ -74,3 +74,7 @@ The original plan grouped the code by responsibility. The prototype keeps those 
 The project lives under `Final-Project/` in [Rony-Levy/CyberAI](https://github.com/Rony-Levy/CyberAI). The original collaboration plan called for feature branches, pull requests and issues.
 
 The project will use simulated or appropriately anonymized security data. API keys and credentials will be managed through environment variables and will not be committed to the repository.
+
+### Additional M4 evaluation
+
+The [timing study](../M4/M4-AI-Integration.md#timing-study) adds 126 synthetic cases with feature combinations absent from training. The [mean-gap experiment](../M4/M4-AI-Integration.md#mean-gap-experiment) treats those cases as development data and repeats the test with 126 new sequences from the same generator. Neither set changes the original 60-case protocol, ten paired variants or second 60-case validation. The experiments do not replace human review.

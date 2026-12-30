@@ -14,14 +14,14 @@
   "suspicious_powershell_count": 1,
   "threat_intelligence": [
     {
-      "ip": "185.220.101.4",
+      "ip": "203.0.113.44",
       "source": "simulated",
       "abuse_confidence_score": 78,
       "note": "Offline fixture score only. Unknown addresses contribute no points."
     }
   ],
   "evidence": [
-    "evt-003: repeated failed_login from 185.220.101.4 for svc_deploy",
+    "evt-003: repeated failed_login from 203.0.113.44 for svc_deploy",
     "evt-004: off-hours successful_login after brute-force (2026-12-20T02:12:45Z)",
     "evt-005: suspicious PowerShell command -> powershell.exe -EncodedCommand SQBuAHYAbwBrAGUALQBXAGUAYgBSAGUAcQB1AGUAcwB0AA=="
   ],

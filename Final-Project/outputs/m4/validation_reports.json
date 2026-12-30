@@ -122,8 +122,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.12984,
-    "total_ms": 0.18688
+    "baseline_ms": 0.15588,
+    "total_ms": 0.21507
   },
   "H02": {
     "baseline": {
@@ -293,8 +293,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.10064,
-    "total_ms": 0.13819
+    "baseline_ms": 0.06892,
+    "total_ms": 0.10331
   },
   "H03": {
     "baseline": {
@@ -455,8 +455,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05618,
-    "total_ms": 0.08269
+    "baseline_ms": 0.08381,
+    "total_ms": 0.17041
   },
   "H04": {
     "baseline": {
@@ -575,8 +575,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03386,
-    "total_ms": 0.05078
+    "baseline_ms": 0.03806,
+    "total_ms": 0.13132
   },
   "H05": {
     "baseline": {
@@ -677,8 +677,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.1576,
-    "total_ms": 0.17299
+    "baseline_ms": 0.16661,
+    "total_ms": 0.18294
   },
   "H06": {
     "baseline": {
@@ -779,8 +779,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03645,
-    "total_ms": 0.08905
+    "baseline_ms": 0.03614,
+    "total_ms": 0.08438
   },
   "H07": {
     "baseline": {
@@ -913,8 +913,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05619,
-    "total_ms": 0.08089
+    "baseline_ms": 0.0544,
+    "total_ms": 0.07899
   },
   "H08": {
     "baseline": {
@@ -1020,8 +1020,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03327,
-    "total_ms": 0.04484
+    "baseline_ms": 0.03322,
+    "total_ms": 0.04602
   },
   "H09": {
     "baseline": {
@@ -1164,8 +1164,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05713,
-    "total_ms": 0.08347
+    "baseline_ms": 0.11326,
+    "total_ms": 0.14261
   },
   "H10": {
     "baseline": {
@@ -1310,8 +1310,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.06276,
-    "total_ms": 0.08979
+    "baseline_ms": 0.064,
+    "total_ms": 0.09117
   },
   "H11": {
     "baseline": {
@@ -1436,8 +1436,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03522,
-    "total_ms": 0.05237
+    "baseline_ms": 0.03657,
+    "total_ms": 0.05388
   },
   "H12": {
     "baseline": {
@@ -1575,8 +1575,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04468,
-    "total_ms": 0.06606
+    "baseline_ms": 0.08749,
+    "total_ms": 0.1084
   },
   "H13": {
     "baseline": {
@@ -1717,8 +1717,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05171,
-    "total_ms": 0.07455
+    "baseline_ms": 0.05178,
+    "total_ms": 0.074
   },
   "H14": {
     "baseline": {
@@ -1847,8 +1847,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.06937,
-    "total_ms": 0.08903
+    "baseline_ms": 0.04344,
+    "total_ms": 0.06269
   },
   "H15": {
     "baseline": {
@@ -1989,8 +1989,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05362,
-    "total_ms": 0.07531
+    "baseline_ms": 0.05246,
+    "total_ms": 0.07315
   },
   "H16": {
     "baseline": {
@@ -2109,8 +2109,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02786,
-    "total_ms": 0.04325
+    "baseline_ms": 0.02805,
+    "total_ms": 0.04304
   },
   "H17": {
     "baseline": {
@@ -2216,8 +2216,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02786,
-    "total_ms": 0.03846
+    "baseline_ms": 0.02944,
+    "total_ms": 0.04008
   },
   "H18": {
     "baseline": {
@@ -2336,8 +2336,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02922,
-    "total_ms": 0.0418
+    "baseline_ms": 0.02806,
+    "total_ms": 0.04144
   },
   "H19": {
     "baseline": {
@@ -2456,8 +2456,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02732,
-    "total_ms": 0.03926
+    "baseline_ms": 0.02647,
+    "total_ms": 0.03888
   },
   "H20": {
     "baseline": {
@@ -2558,8 +2558,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02501,
-    "total_ms": 0.03507
+    "baseline_ms": 0.02461,
+    "total_ms": 0.03406
   },
   "H21": {
     "baseline": {
@@ -2685,8 +2685,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03271,
-    "total_ms": 0.0477
+    "baseline_ms": 0.03173,
+    "total_ms": 0.04655
   },
   "H22": {
     "baseline": {
@@ -2792,8 +2792,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02686,
-    "total_ms": 0.03704
+    "baseline_ms": 0.02646,
+    "total_ms": 0.03651
   },
   "H23": {
     "baseline": {
@@ -2918,8 +2918,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02781,
-    "total_ms": 0.06538
+    "baseline_ms": 0.02763,
+    "total_ms": 0.06329
   },
   "H24": {
     "baseline": {
@@ -3025,8 +3025,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02608,
-    "total_ms": 0.03592
+    "baseline_ms": 0.02571,
+    "total_ms": 0.03533
   },
   "H25": {
     "baseline": {
@@ -3171,8 +3171,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05652,
-    "total_ms": 0.08096
+    "baseline_ms": 0.32591,
+    "total_ms": 0.3612
   },
   "H26": {
     "baseline": {
@@ -3278,8 +3278,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02415,
-    "total_ms": 0.03407
+    "baseline_ms": 0.0406,
+    "total_ms": 0.05168
   },
   "H27": {
     "baseline": {
@@ -3385,8 +3385,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.0243,
-    "total_ms": 0.0342
+    "baseline_ms": 0.02735,
+    "total_ms": 0.03809
   },
   "H28": {
     "baseline": {
@@ -3512,8 +3512,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03177,
-    "total_ms": 0.04708
+    "baseline_ms": 0.03434,
+    "total_ms": 0.0502
   },
   "H29": {
     "baseline": {
@@ -3614,8 +3614,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02413,
-    "total_ms": 0.03654
+    "baseline_ms": 0.02546,
+    "total_ms": 0.04946
   },
   "H30": {
     "baseline": {
@@ -3744,8 +3744,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04377,
-    "total_ms": 0.06167
+    "baseline_ms": 0.04378,
+    "total_ms": 0.06189
   },
   "H31": {
     "baseline": {
@@ -3846,8 +3846,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02909,
-    "total_ms": 0.09655
+    "baseline_ms": 0.02436,
+    "total_ms": 0.03558
   },
   "H32": {
     "baseline": {
@@ -3953,8 +3953,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03215,
-    "total_ms": 0.0442
+    "baseline_ms": 0.02554,
+    "total_ms": 0.10752
   },
   "H33": {
     "baseline": {
@@ -4079,8 +4079,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05491,
-    "total_ms": 0.22589
+    "baseline_ms": 0.08426,
+    "total_ms": 0.101
   },
   "H34": {
     "baseline": {
@@ -4216,8 +4216,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05642,
-    "total_ms": 0.08619
+    "baseline_ms": 0.04022,
+    "total_ms": 0.06197
   },
   "H35": {
     "baseline": {
@@ -4323,8 +4323,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02858,
-    "total_ms": 0.03911
+    "baseline_ms": 0.02658,
+    "total_ms": 0.03657
   },
   "H36": {
     "baseline": {
@@ -4460,8 +4460,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03906,
-    "total_ms": 0.05731
+    "baseline_ms": 0.03875,
+    "total_ms": 0.05673
   },
   "H37": {
     "baseline": {
@@ -4602,8 +4602,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05322,
-    "total_ms": 0.07644
+    "baseline_ms": 0.05414,
+    "total_ms": 0.07647
   },
   "H38": {
     "baseline": {
@@ -4709,8 +4709,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02528,
-    "total_ms": 0.03492
+    "baseline_ms": 0.02543,
+    "total_ms": 0.03579
   },
   "H39": {
     "baseline": {
@@ -4851,8 +4851,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.15935,
-    "total_ms": 0.2588
+    "baseline_ms": 0.19857,
+    "total_ms": 0.26092
   },
   "H40": {
     "baseline": {
@@ -5005,8 +5005,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.09248,
-    "total_ms": 0.12013
+    "baseline_ms": 0.30616,
+    "total_ms": 0.33843
   },
   "H41": {
     "baseline": {
@@ -5112,8 +5112,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.0288,
-    "total_ms": 0.05107
+    "baseline_ms": 0.03202,
+    "total_ms": 0.06522
   },
   "H42": {
     "baseline": {
@@ -5256,8 +5256,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.09291,
-    "total_ms": 0.12728
+    "baseline_ms": 0.16933,
+    "total_ms": 0.20523
   },
   "H43": {
     "baseline": {
@@ -5410,8 +5410,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05946,
-    "total_ms": 0.1085
+    "baseline_ms": 0.12854,
+    "total_ms": 0.18289
   },
   "H44": {
     "baseline": {
@@ -5530,8 +5530,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04433,
-    "total_ms": 0.06851
+    "baseline_ms": 0.04646,
+    "total_ms": 0.07107
   },
   "H45": {
     "baseline": {
@@ -5710,8 +5710,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05302,
-    "total_ms": 0.08774
+    "baseline_ms": 0.08092,
+    "total_ms": 0.11765
   },
   "H46": {
     "baseline": {
@@ -5812,8 +5812,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02665,
-    "total_ms": 0.04674
+    "baseline_ms": 0.028,
+    "total_ms": 0.05252
   },
   "H47": {
     "baseline": {
@@ -5974,8 +5974,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05455,
-    "total_ms": 0.07473
+    "baseline_ms": 0.13993,
+    "total_ms": 0.16496
   },
   "H48": {
     "baseline": {
@@ -6136,8 +6136,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05438,
-    "total_ms": 0.07398
+    "baseline_ms": 0.18353,
+    "total_ms": 0.20528
   },
   "H49": {
     "baseline": {
@@ -6290,8 +6290,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05672,
-    "total_ms": 0.10312
+    "baseline_ms": 0.05618,
+    "total_ms": 0.11578
   },
   "H50": {
     "baseline": {
@@ -6410,8 +6410,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.0282,
-    "total_ms": 0.06216
+    "baseline_ms": 0.028,
+    "total_ms": 0.05176
   },
   "H51": {
     "baseline": {
@@ -6547,8 +6547,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04765,
-    "total_ms": 0.0644
+    "baseline_ms": 0.04803,
+    "total_ms": 0.0649
   },
   "H52": {
     "baseline": {
@@ -6702,8 +6702,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05698,
-    "total_ms": 0.07754
+    "baseline_ms": 0.04586,
+    "total_ms": 0.07984
   },
   "H53": {
     "baseline": {
@@ -6822,8 +6822,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02771,
-    "total_ms": 0.06092
+    "baseline_ms": 0.02758,
+    "total_ms": 0.05059
   },
   "H54": {
     "baseline": {
@@ -6968,8 +6968,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05692,
-    "total_ms": 0.12703
+    "baseline_ms": 0.06669,
+    "total_ms": 0.13256
   },
   "H55": {
     "baseline": {
@@ -7121,8 +7121,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04169,
-    "total_ms": 0.05893
+    "baseline_ms": 0.03958,
+    "total_ms": 0.05709
   },
   "H56": {
     "baseline": {
@@ -7241,8 +7241,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02746,
-    "total_ms": 0.06165
+    "baseline_ms": 0.02758,
+    "total_ms": 0.06314
   },
   "H57": {
     "baseline": {
@@ -7371,8 +7371,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.0656,
-    "total_ms": 0.17293
+    "baseline_ms": 0.06863,
+    "total_ms": 0.25377
   },
   "H58": {
     "baseline": {
@@ -7526,8 +7526,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.0556,
-    "total_ms": 0.07847
+    "baseline_ms": 0.12778,
+    "total_ms": 0.16553
   },
   "H59": {
     "baseline": {
@@ -7656,8 +7656,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05516,
-    "total_ms": 0.09467
+    "baseline_ms": 0.04295,
+    "total_ms": 0.20095
   },
   "H60": {
     "baseline": {
@@ -7774,7 +7774,7 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02721,
-    "total_ms": 0.06113
+    "baseline_ms": 0.03412,
+    "total_ms": 0.0596
   }
 }

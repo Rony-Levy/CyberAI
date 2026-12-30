@@ -57,7 +57,7 @@ Each input file represents one investigation. It must contain a nonempty JSON ar
 ### Implementation
 
 - **Normalization.** `validate_and_normalize()` validates IP addresses and timestamps, lowercases process names and event types, and sorts events chronologically. Events with equal timestamps retain their input order.
-- **Enrichment.** `enrich_ip_abuseipdb()` runs once per unique IP. Offline mode assigns the supplied malicious scenario’s IP a synthetic confidence score of 78. Other addresses receive zero. These are demonstration values, not verified reputation data.
+- **Enrichment.** `enrich_ip_abuseipdb()` runs once per unique IP. Offline mode assigns the supplied malicious scenario’s IP a synthetic confidence score of 78. The sample addresses are reserved for documentation. A live run with a key skips them, so the malicious sample scores 85 in that mode. Other offline addresses receive zero. These are demonstration values, not verified reputation data.
 - **Correlation.** `analyze_events()` tracks failures separately for each IP and username pair. It discards failures older than ten minutes. A successful login clears that pair’s history after the off-hours check. The `WINDOW` constant controls the interval.
 - **Reporting.** `main()` writes the classification, severity, score, evidence, candidate MITRE ATT&CK techniques, enrichment results, rationale and recommended actions to JSON.
 
@@ -168,3 +168,7 @@ M3 demonstrates a working pipeline on two examples. It cannot establish detectio
 ### Handoff to M4
 
 M4 reuses this runner, checks both reference cases and compares the rules with a trained authentication detector. It evaluates 60 original cases, ten paired variants and a separate set of 60 fresh cases. The [M4 report](../M4/M4-AI-Integration.md) includes the offline results, analyst worksheet and replay audit. The planned LLM and live enrichment comparison remain future work. The commands above isolate the 12 baseline tests and six independent checks. The [full suite](../../README.md#verify-m3-and-m4) also runs the M4 tests.
+
+### Additional M4 evaluation
+
+The [timing study](../M4/M4-AI-Integration.md#timing-study) adds 126 synthetic cases with feature combinations absent from training. The [mean-gap experiment](../M4/M4-AI-Integration.md#mean-gap-experiment) treats those cases as development data and repeats the test with 126 new sequences from the same generator. Neither set changes the original 60-case protocol, ten paired variants or second 60-case validation. The experiments do not replace human review.

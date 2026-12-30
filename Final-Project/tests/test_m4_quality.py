@@ -85,3 +85,35 @@ class Quality(unittest.TestCase):
         for rows in load("cases").values():
             if review(rows, self.model)["baseline"]["classification"] != "benign":
                 self.assertTrue(timed_review(rows, self.model)["alert"])
+
+    def test_pace_boundary(self):
+        from datetime import datetime, timedelta, timezone
+        start = datetime(2026, 1, 1, tzinfo=timezone.utc)
+        for gap, expected in [(21, True), (22, False)]:
+            rows = [dict(e, timestamp=(start+timedelta(seconds=gap*i)).isoformat())
+                    for i, e in enumerate(self.a)]
+            result = timed_review(rows, self.model, pace=True)
+            self.assertEqual(bool(result["evidence"]), expected)
+
+    def test_pace_separates_sources(self):
+        rows = self.a[:3] + [dict(e, source_ip="198.51.100.8") for e in self.a[3:]]
+        self.assertFalse(timed_review(rows, self.model, pace=True)["evidence"])
+
+    def test_repeat_uses_new_events(self):
+        original, _ = challenge()
+        repeat, truth = challenge(seed=30122027)
+        self.assertEqual(set(repeat), set(truth))
+        self.assertEqual(len(repeat), 126)
+        self.assertTrue(all(original[k] != v for k,v in repeat.items()))
+
+    def test_documentation_addresses(self):
+        from ipaddress import ip_address, ip_network
+        from evaluate_m4 import DATA
+        import json
+        blocks = [ip_network(s) for s in ("192.0.2.0/24", "198.51.100.0/24", "203.0.113.0/24")]
+        batches = list(load("cases").values()) + list(load("variants").values()) + [load("demo")]
+        batches += list(generate()[0].values()) + list(challenge()[0].values())
+        batches += [json.loads(p.read_text()) for p in (DATA.parent/"samples").glob("*.json")]
+        for events in batches:
+            for event in events:
+                self.assertTrue(any(ip_address(event["source_ip"]) in block for block in blocks))

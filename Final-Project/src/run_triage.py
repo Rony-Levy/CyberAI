@@ -12,7 +12,7 @@ from urllib.request import Request, urlopen
 
 WINDOW = timedelta(minutes=10)
 # Synthetic fixture scores only. Unknown addresses have no simulated evidence.
-SIMULATED_SCORES = {"185.220.101.4": 78}
+SIMULATED_SCORES = {"203.0.113.44": 78}
 
 REQUIRED_FIELDS = {
     "event_id",
@@ -94,15 +94,19 @@ def is_off_hours(ts: str) -> bool:
     return hour < 6 or hour >= 22
 
 
-def enrich_ip_abuseipdb(ip: str, api_key: str | None, timeout: float = 3.0) -> dict:
+def eligible_for_lookup(ip: str) -> bool:
     addr = ip_address(ip)
     target = getattr(addr, "ipv4_mapped", None) or addr
-    public = target.is_global and not target.is_multicast
+    return target.is_global and not target.is_multicast
+
+
+def enrich_ip_abuseipdb(ip: str, api_key: str | None, timeout: float = 3.0) -> dict:
+    public = eligible_for_lookup(ip)
     if not api_key or not public:
         return {
             "ip": ip,
             "source": "simulated" if not api_key else "skipped_non_public",
-            "abuse_confidence_score": SIMULATED_SCORES.get(ip, 0) if public else 0,
+            "abuse_confidence_score": SIMULATED_SCORES.get(ip, 0) if not api_key else 0,
             "note": ("Offline fixture score only. Unknown addresses contribute no points."
                      if not api_key else "Non-public address. No request sent."),
         }

@@ -55,7 +55,7 @@ class TestIntegration(unittest.TestCase):
 
     def test_no_network(self):
         with patch.object(m4.m3, "urlopen", side_effect=AssertionError) as mock:
-            self.run_case([dict(e,source_ip="8.8.8.8") for e in self.rows])
+            self.run_case([dict(e,source_ip="192.0.2.88") for e in self.rows])
             mock.assert_not_called()
 
     def test_variants(self):

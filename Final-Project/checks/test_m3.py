@@ -86,7 +86,8 @@ class MilestoneChecks(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             directory = Path(tmp)
             (directory / "events.json").write_text(json.dumps(events), encoding="utf-8")
-            report = self.run_cli(directory, ["--live"], "dummy")
+            with patch.object(runner, "eligible_for_lookup", return_value=True):
+                report = self.run_cli(directory, ["--live"], "dummy")
         client.assert_called_once()
         request = client.call_args.args[0]
         url = urlsplit(request.full_url)

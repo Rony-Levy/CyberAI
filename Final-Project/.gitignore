@@ -6,3 +6,12 @@ __pycache__/
 *.py[cod]
 .DS_Store
 outputs/run/
+
+# Private reviewer exports and local credentials
+M4-reviews*.json
+review-private/
+*.pem
+*.key
+*.p12
+*.pfx
+.ipynb_checkpoints/

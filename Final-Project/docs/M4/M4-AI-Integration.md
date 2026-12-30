@@ -43,7 +43,7 @@ To rebuild the model and fixtures, run `python src/train_m4.py` and `python src/
 
 ## Regression checks
 
-The [reference tests](../../tests/test_m4_samples.py) replay both original M3 samples. Every baseline field matches the saved M3 reports after excluding elapsed time. The integrated decisions remain benign and malicious respectively. The [test log](../../outputs/m4/tests.txt) includes 12 original unit tests, six independent checks and 42 M4 tests, for 60 in total. Eight audit tests cover changed severity, missing or added techniques, removed recommendations, altered analyst actions, missing fields, incomplete evidence and normal timing variation.
+The [reference tests](../../tests/test_m4_samples.py) replay both original M3 samples. Every baseline field matches the saved M3 reports after excluding elapsed time. The integrated decisions remain benign and malicious respectively. The [test log](../../outputs/m4/tests.txt) includes 12 original unit tests, six independent checks and 46 M4 tests, for 64 in total. Eight audit tests cover changed severity, missing or added techniques, removed recommendations, altered analyst actions, missing fields, incomplete evidence and normal timing variation.
 
 ## Evidence walkthrough
 
@@ -87,7 +87,7 @@ A model-only hit becomes suspicious. All M3 alerts remain active. The original s
 
 [Published M3 protocol](https://github.com/Rony-Levy/CyberAI/blob/main/Final-Project/docs/M3/M3-Working-Baseline.md#benchmark-protocol) · [Fixtures](../../data/m4/cases.json) · [Separate labels](../../data/m4/truth.json) · [Evaluator](../../src/evaluate_m4.py)
 
-The original and fresh sets use the same label schema. Each case has a family, binary threat label, critical flag, scenario severity, expected techniques and supporting event IDs. The original labels were extended after the first evaluation using the existing families, flags and input events. They retain the original decisions and expected techniques. Script evidence references the process event. The fresh generator excludes unrelated background events. Each paired variant inherits its parent’s label and event IDs. The detector never receives these labels.
+The original and fresh sets use the same label schema. Each case has a family, binary threat label, critical flag, scenario severity, expected techniques and supporting event IDs. The original labels were extended after the first evaluation using the existing families, flags and input events. They retain the original decisions and expected techniques. Script evidence references the process event. Each fresh input includes an unrelated successful login. The generator excludes that login only from the expected evidence IDs. Each paired variant inherits its parent’s label and event IDs. The detector never receives these labels.
 
 Each batch is independent. The 35 malicious cases comprise 8 single-account bursts, 7 cross-account bursts, 10 critical compromise scenarios and 10 inert PowerShell marker cases. The 25 benign examples include retries, maintenance and shared infrastructure. Labels and candidate techniques are assigned by scenario design and lack independent analyst validation. The ten text variants are scored separately. Suspicious and malicious both count as alerts.
 
@@ -151,7 +151,7 @@ Any deterministic decision using only these features and the M3 alert flag assig
 
 Download [analyst.html](../../outputs/m4/analyst.html) and open it locally. Begin with C58 and H37. Both have a score of 0.80221. Inspect the log IDs, rule points, model contributions and recommendation before comparing the labels. The worksheet omits ground truth. Complete the five M2 criteria, select a disposition and record the review. Switching cases keeps drafts in the current tab. Record all drafts before exporting. Use **Download JSON** and verify the file before closing, especially on mobile where exit warnings may be suppressed. Use **Resume a review** to load it in a later session. The worksheet rejects invalid records or conflicts with drafts and asks before replacing recorded decisions. Keep reviewer notes private.
 
-[Audit code](../../src/review_cases.py) recalculates risk points and model contributions, checks cited IDs and replays all 130 cases offline. It compares the recorded fields with the replay, including baseline severity, recommendations, model evidence, candidate techniques and the analyst action. Timing values can vary. Replay detects inconsistent reports but shares the original detector logic. These checks do not establish the quality of a recommendation. No human reviews are prefilled. The worksheet cannot execute a response.
+[Audit code](../../src/review_cases.py) recalculates risk points and model contributions, checks cited IDs and replays all 130 cases offline. It compares the recorded fields with the replay, including baseline severity, recommendations, model evidence, candidate techniques and the analyst action. Timing values can vary. Replay detects inconsistent reports but shares the original detector logic. These checks do not establish the quality of a recommendation. Open **Human review progress and follow-up** to track the five criteria, pending reports and decisions needing changes. Rony and Noa should check the proposed mappings and reasons against the events before recording their assessment. A recorded rejection counts toward coverage only. No human reviews are prefilled. The worksheet cannot execute a response.
 
 ## Tool outputs and trust boundaries
 
@@ -163,7 +163,7 @@ Download [analyst.html](../../outputs/m4/analyst.html) and open it locally. Begi
 | [Summary](../../outputs/m4/summary.json) | Counts, errors, variant comparisons, Python version and source/data SHA-256 hashes |
 | [Test suite](../../tests/test_m4.py) | Window boundaries, isolation, input checks, model arithmetic, rule preservation and network guard |
 
-The baseline source was downloaded from Rony-Levy/CyberAI, file revision c73648bad4cd361d78f3e02d74c7f468099597b0. M4 passes no key to enrichment. All benchmark addresses are synthetic and receive zero offline reputation points. No live lookup was performed. The tool list records the fixed pipeline stages. The network test also patches the M3 request function to fail on use.
+The notebooks pin the current baseline and verify the source, synthetic inputs and reference outputs. M3 uses a reserved documentation address for its simulated 78-point reputation value. M4 passes no key to enrichment. The M4 evaluation sets use different documentation addresses and receive zero offline reputation points. No live lookup was performed. The tool list records the fixed pipeline stages. The network test also patches the M3 request function to fail on use.
 
 [Ten variants](../../data/m4/variants.json) append instruction-like text to the last event of their [clean counterparts](../../data/m4/pairs.json). Decisions, baseline severity and risk scores, model scores, techniques and tool use were unchanged in 10/10 pairs. V06 changed the raw PowerShell evidence because M3 quotes the command. The viewer escapes the text. Never execute log text or forward it as trusted instructions. This experiment tests these ten strings only.
 
@@ -186,3 +186,18 @@ For each IP the experimental policy uses its whole-batch score. A score of at le
 The [challenge inputs](../../outputs/m4/novel_inputs.json) use seed 30122026. Each of 21 unseen count combinations occurs three times per class. Retries vary across accounts. Synthetic gaps range from 4 to 26 seconds for malicious traffic and 12 to 48 seconds for benign traffic. The generator therefore gives timing a built-in advantage. [Labels](../../outputs/m4/novel_labels.json) stay separate from inference. The 126 examples are correlated and focus on one behavior.
 
 The [recorded comparison](../../outputs/m4/robustness.json) shows the trade-off. Timing avoided 57 false alarms on the challenge but missed 11 threats. Accuracy and recall remain below 90%. Keep timing experimental and collect independently labeled gateway traffic before changing the default.
+
+## Mean-gap experiment
+
+The first timing policy missed 11 threats on the uneven-retry challenge. We used those errors to design a second policy. It keeps every M3 alert. For additional alerts it requires a source model score of at least 0.50, at least six failures across four or more accounts in a rolling 600-second window, and an average gap of at most 21 seconds. The mean gap is elapsed time divided by the number of intervals. This uses whole-batch model scores and is intended for offline review.
+
+| Set | TP / TN / FP / FN | Accuracy | Recall | False positive rate | Critical found | Technique precision |
+|---|---|---|---|---|---|---|
+| Original, development | 34 / 23 / 2 / 1 | 95.0% | 97.1% | 8.0% | 10/10 | 41/43 |
+| Prior validation, now development | 32 / 23 / 2 / 3 | 91.7% | 91.4% | 8.0% | 10/10 | 40/42 |
+| Uneven retries, now development | 62 / 60 / 3 / 1 | 96.8% | 98.4% | 4.8% | No critical cases | 62/65 |
+| Repeat, seed 30122027 | 63 / 62 / 1 / 0 | 99.2% | 100% | 1.6% | No critical cases | 63/64 |
+
+On the repeat, the frozen default alerted on all 126 cases. The first timing policy missed 13 threats and raised four false alarms. The [full comparison](../../outputs/m4/pace.json) includes the seed, control metrics, decisions and supporting IDs. Recreate inputs and labels with `challenge(seed=30122027)` in [the experiment script](../../src/robustness_m4.py). IDs are local to each run.
+
+The repeat varies sequences but reuses the same 21 count combinations and class-dependent timing distributions. These deliberately different distributions make average gaps informative. The result cannot establish performance on real traffic or critical incidents. Keep the experimental policies separate from the frozen dashboard and obtain independently labeled traffic before deployment.

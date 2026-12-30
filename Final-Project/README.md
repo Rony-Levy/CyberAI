@@ -38,6 +38,10 @@ The original set informed the threshold choice. Fresh validation missed the 90% 
 
 The [timing study](docs/M4/M4-AI-Integration.md#timing-study) measures training overlap and tests an experimental policy. On 126 synthetic cases with unseen feature combinations, it achieved 86.5% accuracy, 82.5% recall and 9.5% false alarms. Keep human review in place. The dashboard above uses the frozen default.
 
+The [follow-up experiment](docs/M4/M4-AI-Integration.md#mean-gap-experiment) measures the mean time between failures. It missed one threat on the 126 development examples and raised one false alarm on a new draw of 126 cases from the same generator. These tests cover one synthetic behavior. The main dashboard retains the original 0.75 policy.
+
+The [worksheet](outputs/m4/analyst.html) now summarizes review coverage, outstanding cases and requested corrections. Human review is pending. Keep reviewer exports outside Git.
+
 For saved figures, open the [27-cell notebook](notebooks/M4-AI-Integration.ipynb). In Colab, sign in and choose **Runtime → Run all**. The notebook checks the downloaded inputs against a pinned revision. To run locally in an activated Python 3.10+ environment, use the following commands from the project directory.
 
 ```bash
@@ -71,7 +75,7 @@ Run a rule-based investigation on a batch of synthetic logs. The CLI writes one 
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Rony-Levy/CyberAI/blob/main/Final-Project/notebooks/M3-Working-Baseline.ipynb) · [View saved results on GitHub](notebooks/M3-Working-Baseline.ipynb)
 
-Choose **Runtime → Run all** in Colab. The notebook uses the standard CPU runtime with pandas and Matplotlib, downloads six files from [M3 revision c73648b](https://github.com/Rony-Levy/CyberAI/commit/c73648bad4cd361d78f3e02d74c7f468099597b0), and verifies them before execution. It compares both reports, isolates the simulated IP bonus and runs all 12 tests. The CLI below uses only the standard library.
+Choose **Runtime → Run all** in Colab. The notebook uses the standard CPU runtime with pandas and Matplotlib, downloads six files from the revision pinned in the notebook, and verifies them before execution. It compares both reports, isolates the simulated IP bonus and runs all 12 tests. The CLI below uses only the standard library.
 
 ### M3 setup
 
@@ -119,10 +123,10 @@ python -m unittest discover -s tests -v
 python -m unittest discover -s checks -v
 ```
 
-The first command runs 54 tests, including 12 M3 and 42 M4 tests. The second runs six additional local checks, including 36 scoring combinations and mocked network permission checks. See the [risk formula](docs/M3/M3-Working-Baseline.md#4-risk-scoring), [benchmark protocol](docs/M3/M3-Working-Baseline.md#benchmark-protocol) and [tool permissions](docs/M3/M3-Working-Baseline.md#tool-permissions). All 60 tests passed in the [recorded run](outputs/m4/tests.txt).
+The first command runs 58 tests, including 12 M3 and 46 M4 tests. The second runs six additional local checks, including 36 scoring combinations and mocked network permission checks. See the [risk formula](docs/M3/M3-Working-Baseline.md#4-risk-scoring), [benchmark protocol](docs/M3/M3-Working-Baseline.md#benchmark-protocol) and [tool permissions](docs/M3/M3-Working-Baseline.md#tool-permissions). All 64 tests passed in the [recorded run](outputs/m4/tests.txt).
 
 ## Optional live enrichment for M3 only
 
-Offline mode is the default. To query AbuseIPDB, copy `.env.example` to `.env` if the latter does not exist, set `ABUSEIPDB_API_KEY` locally and append `--live` to a run command. This sends public IP addresses to AbuseIPDB and may change scores. Use authorized data only. Keep secrets out of version control. Without a key, the runner uses offline scores.
+The sample logs use documentation addresses. Live mode with a key skips these addresses and gives no reputation bonus. The saved 100-point example uses the offline fixture. Offline mode is the default. To query AbuseIPDB, copy `.env.example` to `.env` if the latter does not exist, set `ABUSEIPDB_API_KEY` locally and append `--live` to a run command. This sends public IP addresses to AbuseIPDB and may change scores. Use authorized data only. Keep secrets out of version control. Without a key, the runner uses offline scores.
 
 See the [M3 design, scoring and limitations](docs/M3/M3-Working-Baseline.md).

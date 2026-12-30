@@ -10,7 +10,7 @@ from train_m4 import training_rows
 from validation_m4 import generate
 
 
-def timed_review(events, model):
+def timed_review(events, model, *, pace=False):
     """Experimental alert policy using only observed events. Preserve M3 alerts."""
     result = review(events, model)
     scores = {d["source_ip"]: d["model_score"] for d in result["source_decisions"]}
@@ -29,7 +29,12 @@ def timed_review(events, model):
             continue
         short = [r for r in queue if (timestamp - r[0]).total_seconds() <= 75]
         span = (timestamp - queue[0][0]).total_seconds()
-        if len({r[1] for r in short}) >= 5:
+        if pace:
+            # Use the entire rolling window to reduce sensitivity to short bursts.
+            if (len(queue) >= 6 and len({r[1] for r in queue}) >= 4
+                    and span <= 21 * (len(queue) - 1)):
+                reasons[ip] = dict(trigger="pace", ids=[r[2] for r in queue])
+        elif len({r[1] for r in short}) >= 5:
             reasons[ip] = dict(trigger="rapid", ids=[r[2] for r in short])
         elif (scores[ip] >= 0.75 and len({r[1] for r in queue}) >= 7
               and span <= 25 * (len(queue) - 1)):
@@ -44,9 +49,9 @@ def timed_review(events, model):
     return dict(alert=alert, evidence=reasons, candidate_techniques=sorted(mapped))
 
 
-def challenge():
+def challenge(seed=30122026):
     """Paired independent campaigns and gateway traffic with uneven retry counts."""
-    rng = random.Random(30122026)
+    rng = random.Random(seed)
     cases, labels = {}, {}
     for users in range(4, 11):
         for extra in range(max(1, 6-users), min(users, 12-users)):
@@ -87,6 +92,29 @@ def compare(cases, labels, model, training):
                 default=score(False), timing=score(True), timing_decisions=trial)
 
 
+def pace_study(model, training):
+    """Repeat with new event draws from the same simulator. Keep both controls."""
+    results = {}
+    for name, (cases, truth) in dict(original=(load("cases"), load("truth")),
+                                    validation=generate(), novel=challenge(),
+                                    repeat=challenge(seed=30122027)).items():
+        rows = {}
+        for key, events in cases.items():
+            row = review(events, model)
+            row.update(timed_review(events, model, pace=True))
+            rows[key] = row
+        measured = metrics(rows, truth, True)
+        results[name] = {k:v for k,v in measured.items() if not k.endswith("_ms")}
+        if name == "repeat":
+            reference = compare(cases, truth, model, training)
+            assert reference["seen_in_training"] == 0
+            results["controls"] = {k:v for k,v in reference.items() if k != "timing_decisions"}
+            results["seed"] = 30122027
+            results["repeat_decisions"] = {k:{f:r[f] for f in ("alert", "evidence", "candidate_techniques")}
+                                           for k,r in rows.items()}
+    return results
+
+
 def main():
     model = load("model")
     training = {tuple(x[1:]) for x, _ in training_rows()}
@@ -95,7 +123,7 @@ def main():
     if results["novel"]["seen_in_training"]:
         raise ValueError("Challenge overlaps training")
     OUT.mkdir(exist_ok=True, parents=True)
-    for name, obj in (("robustness", results), ("novel_inputs", runs["novel"][0]),
+    for name, obj in (("pace", pace_study(model, training)), ("robustness", results), ("novel_inputs", runs["novel"][0]),
                       ("novel_labels", runs["novel"][1])):
         (OUT/(name+".json")).write_text(json.dumps(obj,indent=2)+"\n", encoding="utf8")
     print(json.dumps({k:{f:v for f,v in r.items() if f!="timing_decisions"}

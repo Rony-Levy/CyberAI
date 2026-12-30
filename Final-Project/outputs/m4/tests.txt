@@ -24,9 +24,13 @@ test_severity (test_m4_audit.AuditTests.test_severity) ... ok
 test_unknown_event (test_m4_audit.AuditTests.test_unknown_event) ... ok
 test_valid_id_wrong_evidence (test_m4_audit.AuditTests.test_valid_id_wrong_evidence) ... ok
 test_disjoint_challenge (test_m4_quality.Quality.test_disjoint_challenge) ... ok
+test_documentation_addresses (test_m4_quality.Quality.test_documentation_addresses) ... ok
 test_missing_label (test_m4_quality.Quality.test_missing_label) ... ok
 test_no_cross_source_score (test_m4_quality.Quality.test_no_cross_source_score) ... ok
 test_orphan_label (test_m4_quality.Quality.test_orphan_label) ... ok
+test_pace_boundary (test_m4_quality.Quality.test_pace_boundary) ... ok
+test_pace_separates_sources (test_m4_quality.Quality.test_pace_separates_sources) ... ok
+test_repeat_uses_new_events (test_m4_quality.Quality.test_repeat_uses_new_events) ... ok
 test_source_evidence (test_m4_quality.Quality.test_source_evidence) ... ok
 test_tie_is_stable (test_m4_quality.Quality.test_tie_is_stable) ... ok
 test_timing_is_scoped (test_m4_quality.Quality.test_timing_is_scoped) ... ok
@@ -54,7 +58,7 @@ test_unknown_address (test_triage.BaselineTests.test_unknown_address) ... ok
 test_utc (test_triage.BaselineTests.test_utc) ... ok
 
 ----------------------------------------------------------------------
-Ran 54 tests in 0.194s
+Ran 58 tests in 0.232s
 
 OK
 test_binary_alert_policy (test_m3.MilestoneChecks.test_binary_alert_policy) ... ok

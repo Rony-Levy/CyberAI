@@ -202,3 +202,7 @@ The [M3 verification protocol](../M3/M3-Working-Baseline.md#benchmark-protocol) 
 All evaluation results will be documented using quantitative performance metrics, confusion matrices, latency measurements, and qualitative analysis of failed or incorrect scenarios.
 
 The defined performance targets are aligned with the success criteria established in M1 and represent proposed objectives to be validated during subsequent project milestones.
+
+### Additional M4 evaluation
+
+The [timing study](../M4/M4-AI-Integration.md#timing-study) adds 126 synthetic cases with feature combinations absent from training. The [mean-gap experiment](../M4/M4-AI-Integration.md#mean-gap-experiment) treats those cases as development data and repeats the test with 126 new sequences from the same generator. Neither set changes the original 60-case protocol, ten paired variants or second 60-case validation. The experiments do not replace human review.
