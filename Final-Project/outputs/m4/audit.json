@@ -1,5 +1,7 @@
 {
   "verified": 130,
+  "validated_labels": 120,
+  "validated_pairs": 10,
   "features": [
     "peak_pair",
     "peak_source",

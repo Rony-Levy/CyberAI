@@ -62,21 +62,38 @@ def review(raw, model):
                   for ip in sorted({e["source_ip"] for e in events})]
     base = m3.analyze_events(events, enrichment)
     middle = perf_counter()
-    features, support = extract(events)
-    score, terms = predict(features, model)
+    # A single feature vector must only contain observations from one source.
+    by_ip = defaultdict(list)
+    for event in events:
+        by_ip[event["source_ip"]].append(event)
+    candidates = []
+    for ip in sorted(by_ip):
+        values, evidence = extract(by_ip[ip])
+        probability, weights = predict(values, model)
+        candidates.append((probability, ip, values, evidence, weights))
+    score, source, features, support, terms = max(candidates, key=lambda row: row[0])
     rule = base["classification"] != "benign"
     learned = score >= model["threshold"]
     alert = rule or learned
     techniques = set(base["mitre_techniques"])
-    if learned and features["peak_source"] >= 3:
-        techniques.add("T1110")
-    if learned and features["recovery_depth"] >= 2:
-        techniques.add("T1078")
+    decisions = []
+    for probability, ip, values, evidence, _ in candidates:
+        hit = probability >= model["threshold"]
+        mapped = []
+        if hit and values["peak_source"] >= 3:
+            mapped.append("T1110")
+        if hit and values["recovery_depth"] >= 2:
+            mapped.append("T1078")
+        techniques.update(mapped)
+        decisions.append(dict(source_ip=ip, model_score=round(probability, 8),
+                              model_alert=hit, candidate_techniques=mapped,
+                              evidence_ids={k: list(ids) for k, ids in evidence.items()}))
     reason = ("Both detectors raised an alert." if rule and learned else
               "M3 rule match retained." if rule else
               "Authentication model crossed the review threshold." if learned else
               "No rule matched and the authentication score stayed below threshold.")
-    result = dict(baseline=base, features=features, evidence_ids=support,
+    result = dict(baseline=base, model_source=source, source_decisions=decisions,
+                  features=features, evidence_ids=support,
                   logit_contributions=terms, model_score=round(score, 8),
                   threshold=model["threshold"], model_alert=learned, alert=alert,
                   classification="suspicious" if learned and not rule else base["classification"],

@@ -29,6 +29,32 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.1",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.1",
+        "model_score": 0.4544976,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 3,
       "peak_source": 3,
@@ -78,8 +104,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.1162,
-    "total_ms": 0.15619
+    "baseline_ms": 0.10396,
+    "total_ms": 0.14786
   },
   "C02": {
     "baseline": {
@@ -111,6 +137,22 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.2",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.2",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -150,8 +192,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.12802,
-    "total_ms": 0.14357
+    "baseline_ms": 0.13733,
+    "total_ms": 0.15664
   },
   "C03": {
     "baseline": {
@@ -183,6 +225,22 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.3",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.3",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -222,8 +280,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.06672,
-    "total_ms": 0.07772
+    "baseline_ms": 0.05347,
+    "total_ms": 0.06619
   },
   "C04": {
     "baseline": {
@@ -252,6 +310,22 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.4",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.4",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -289,8 +363,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.11365,
-    "total_ms": 0.12468
+    "baseline_ms": 0.07013,
+    "total_ms": 0.08127
   },
   "C05": {
     "baseline": {
@@ -322,6 +396,22 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.5",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.5",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -361,8 +451,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03411,
-    "total_ms": 0.04295
+    "baseline_ms": 0.06192,
+    "total_ms": 0.07224
   },
   "C06": {
     "baseline": {
@@ -391,6 +481,31 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.6",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.6",
+        "model_score": 0.05988469,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1"
+          ],
+          "peak_source": [
+            "e1"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 1,
       "peak_source": 1,
@@ -437,8 +552,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02823,
-    "total_ms": 0.04054
+    "baseline_ms": 0.02518,
+    "total_ms": 0.03843
   },
   "C07": {
     "baseline": {
@@ -470,6 +585,22 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.7",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.7",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -509,8 +640,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.06346,
-    "total_ms": 0.08808
+    "baseline_ms": 0.02214,
+    "total_ms": 0.03037
   },
   "C08": {
     "baseline": {
@@ -544,6 +675,45 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.8",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.8",
+        "model_score": 0.93959361,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110",
+          "T1078"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "night_recovery": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ]
+        }
+      }
+    ],
     "features": {
       "peak_pair": 3,
       "peak_source": 3,
@@ -604,8 +774,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04211,
-    "total_ms": 0.05998
+    "baseline_ms": 0.03306,
+    "total_ms": 0.0507
   },
   "C09": {
     "baseline": {
@@ -634,6 +804,48 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.9",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.9",
+        "model_score": 0.9694098,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7",
+            "e8",
+            "e9",
+            "e10"
+          ],
+          "accounts": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7",
+            "e8",
+            "e9",
+            "e10"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 1,
       "peak_source": 10,
@@ -697,8 +909,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.10062,
-    "total_ms": 0.13336
+    "baseline_ms": 0.06224,
+    "total_ms": 0.09207
   },
   "C10": {
     "baseline": {
@@ -727,6 +939,22 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.10",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.10",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -764,8 +992,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03006,
-    "total_ms": 0.03754
+    "baseline_ms": 0.02747,
+    "total_ms": 0.03789
   },
   "C11": {
     "baseline": {
@@ -797,6 +1025,22 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.11",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.11",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -836,8 +1080,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04302,
-    "total_ms": 0.05117
+    "baseline_ms": 0.02281,
+    "total_ms": 0.03285
   },
   "C12": {
     "baseline": {
@@ -872,6 +1116,40 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.12",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.12",
+        "model_score": 0.97368512,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 6,
       "peak_source": 6,
@@ -927,8 +1205,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.06543,
-    "total_ms": 0.08688
+    "baseline_ms": 0.03933,
+    "total_ms": 0.05929
   },
   "C13": {
     "baseline": {
@@ -961,6 +1239,34 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.13",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.13",
+        "model_score": 0.74686749,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 4,
       "peak_source": 4,
@@ -1012,8 +1318,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03748,
-    "total_ms": 0.06487
+    "baseline_ms": 0.0307,
+    "total_ms": 0.04538
   },
   "C14": {
     "baseline": {
@@ -1042,6 +1348,33 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.14",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.14",
+        "model_score": 0.184058,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2"
+          ],
+          "peak_source": [
+            "e1",
+            "e2"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e3",
+            "e4"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 2,
       "peak_source": 2,
@@ -1090,8 +1423,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03807,
-    "total_ms": 0.06978
+    "baseline_ms": 0.02882,
+    "total_ms": 0.04631
   },
   "C15": {
     "baseline": {
@@ -1120,6 +1453,50 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.15",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.15",
+        "model_score": 0.98434653,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7",
+            "e8",
+            "e9",
+            "e10",
+            "e11"
+          ],
+          "accounts": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7",
+            "e8",
+            "e9",
+            "e10",
+            "e11"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 1,
       "peak_source": 11,
@@ -1185,8 +1562,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.07805,
-    "total_ms": 0.10952
+    "baseline_ms": 0.06224,
+    "total_ms": 0.0894
   },
   "C16": {
     "baseline": {
@@ -1215,6 +1592,22 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.16",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.16",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -1252,8 +1645,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.01613,
-    "total_ms": 0.02193
+    "baseline_ms": 0.014,
+    "total_ms": 0.02186
   },
   "C17": {
     "baseline": {
@@ -1282,6 +1675,34 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.17",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.17",
+        "model_score": 0.17782098,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2"
+          ],
+          "peak_source": [
+            "e1",
+            "e2"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 2,
       "peak_source": 2,
@@ -1331,8 +1752,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04449,
-    "total_ms": 0.06758
+    "baseline_ms": 0.02389,
+    "total_ms": 0.03529
   },
   "C18": {
     "baseline": {
@@ -1364,6 +1785,37 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.18",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.18",
+        "model_score": 0.42341254,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 3,
       "peak_source": 3,
@@ -1418,8 +1870,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.0696,
-    "total_ms": 0.11363
+    "baseline_ms": 0.02718,
+    "total_ms": 0.06145
   },
   "C19": {
     "baseline": {
@@ -1448,6 +1900,38 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.19",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.19",
+        "model_score": 0.67148214,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "accounts": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 1,
       "peak_source": 6,
@@ -1501,8 +1985,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.0485,
-    "total_ms": 0.08045
+    "baseline_ms": 0.03762,
+    "total_ms": 0.05336
   },
   "C20": {
     "baseline": {
@@ -1535,6 +2019,40 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.20",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.20",
+        "model_score": 0.7137405,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 4,
       "peak_source": 4,
@@ -1592,8 +2110,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04084,
-    "total_ms": 0.05667
+    "baseline_ms": 0.03248,
+    "total_ms": 0.04855
   },
   "C21": {
     "baseline": {
@@ -1627,6 +2145,46 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.21",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.21",
+        "model_score": 0.89435529,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110",
+          "T1078"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 5,
       "peak_source": 5,
@@ -1688,8 +2246,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04446,
-    "total_ms": 0.06257
+    "baseline_ms": 0.03649,
+    "total_ms": 0.05413
   },
   "C22": {
     "baseline": {
@@ -1723,6 +2281,38 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.22",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.22",
+        "model_score": 0.91265275,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 5,
       "peak_source": 5,
@@ -1776,8 +2366,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.075,
-    "total_ms": 0.0911
+    "baseline_ms": 0.03294,
+    "total_ms": 0.04816
   },
   "C23": {
     "baseline": {
@@ -1806,6 +2396,34 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.23",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.23",
+        "model_score": 0.17782098,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2"
+          ],
+          "peak_source": [
+            "e1",
+            "e2"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 2,
       "peak_source": 2,
@@ -1855,8 +2473,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02912,
-    "total_ms": 0.03963
+    "baseline_ms": 0.0229,
+    "total_ms": 0.03368
   },
   "C24": {
     "baseline": {
@@ -1885,6 +2503,38 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.24",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.24",
+        "model_score": 0.62345543,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2"
+          ],
+          "peak_source": [
+            "e1",
+            "e2"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "night_recovery": [
+            "e1",
+            "e2",
+            "e3"
+          ]
+        }
+      }
+    ],
     "features": {
       "peak_pair": 2,
       "peak_source": 2,
@@ -1938,8 +2588,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03872,
-    "total_ms": 0.04998
+    "baseline_ms": 0.02209,
+    "total_ms": 0.03445
   },
   "C25": {
     "baseline": {
@@ -1968,6 +2618,22 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.25",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.25",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -2005,8 +2671,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.01572,
-    "total_ms": 0.03286
+    "baseline_ms": 0.0123,
+    "total_ms": 0.0185
   },
   "C26": {
     "baseline": {
@@ -2038,6 +2704,32 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.26",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.26",
+        "model_score": 0.4544976,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 3,
       "peak_source": 3,
@@ -2087,8 +2779,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03087,
-    "total_ms": 0.05582
+    "baseline_ms": 0.02256,
+    "total_ms": 0.0349
   },
   "C27": {
     "baseline": {
@@ -2121,6 +2813,40 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.27",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.27",
+        "model_score": 0.7137405,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 4,
       "peak_source": 4,
@@ -2178,8 +2904,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04056,
-    "total_ms": 0.06782
+    "baseline_ms": 0.03195,
+    "total_ms": 0.04762
   },
   "C28": {
     "baseline": {
@@ -2214,6 +2940,49 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.28",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.28",
+        "model_score": 0.96637955,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110",
+          "T1078"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 6,
       "peak_source": 6,
@@ -2278,8 +3047,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.06526,
-    "total_ms": 0.08574
+    "baseline_ms": 0.04179,
+    "total_ms": 0.06076
   },
   "C29": {
     "baseline": {
@@ -2313,6 +3082,45 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.29",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.29",
+        "model_score": 0.93959361,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110",
+          "T1078"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "night_recovery": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ]
+        }
+      }
+    ],
     "features": {
       "peak_pair": 3,
       "peak_source": 3,
@@ -2373,8 +3181,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03361,
-    "total_ms": 0.04684
+    "baseline_ms": 0.02705,
+    "total_ms": 0.06497
   },
   "C30": {
     "baseline": {
@@ -2403,6 +3211,46 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.30",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.30",
+        "model_score": 0.94107347,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7",
+            "e8",
+            "e9"
+          ],
+          "accounts": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7",
+            "e8",
+            "e9"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 1,
       "peak_source": 9,
@@ -2464,8 +3312,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.09138,
-    "total_ms": 0.11595
+    "baseline_ms": 0.05337,
+    "total_ms": 0.07572
   },
   "C31": {
     "baseline": {
@@ -2494,6 +3342,22 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.31",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.31",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -2531,8 +3395,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04335,
-    "total_ms": 0.08679
+    "baseline_ms": 0.02274,
+    "total_ms": 0.03044
   },
   "C32": {
     "baseline": {
@@ -2561,6 +3425,33 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.32",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.32",
+        "model_score": 0.184058,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2"
+          ],
+          "peak_source": [
+            "e1",
+            "e2"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e3",
+            "e4"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 2,
       "peak_source": 2,
@@ -2609,8 +3500,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03709,
-    "total_ms": 0.06435
+    "baseline_ms": 0.02861,
+    "total_ms": 0.04436
   },
   "C33": {
     "baseline": {
@@ -2639,6 +3530,32 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.33",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.33",
+        "model_score": 0.20735595,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "accounts": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 1,
       "peak_source": 3,
@@ -2686,8 +3603,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02815,
-    "total_ms": 0.05145
+    "baseline_ms": 0.02167,
+    "total_ms": 0.03262
   },
   "C34": {
     "baseline": {
@@ -2720,6 +3637,34 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.34",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.34",
+        "model_score": 0.74686749,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 4,
       "peak_source": 4,
@@ -2771,8 +3716,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04621,
-    "total_ms": 0.06149
+    "baseline_ms": 0.02773,
+    "total_ms": 0.04085
   },
   "C35": {
     "baseline": {
@@ -2801,6 +3746,22 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.35",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.35",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -2838,8 +3799,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04045,
-    "total_ms": 0.04758
+    "baseline_ms": 0.01998,
+    "total_ms": 0.02696
   },
   "C36": {
     "baseline": {
@@ -2868,6 +3829,31 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.36",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.36",
+        "model_score": 0.05988469,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1"
+          ],
+          "peak_source": [
+            "e1"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 1,
       "peak_source": 1,
@@ -2914,8 +3900,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02269,
-    "total_ms": 0.0312
+    "baseline_ms": 0.01859,
+    "total_ms": 0.02712
   },
   "C37": {
     "baseline": {
@@ -2944,6 +3930,33 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.37",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.37",
+        "model_score": 0.184058,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2"
+          ],
+          "peak_source": [
+            "e1",
+            "e2"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e3",
+            "e4"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 2,
       "peak_source": 2,
@@ -2992,8 +4005,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03368,
-    "total_ms": 0.04848
+    "baseline_ms": 0.02633,
+    "total_ms": 0.04257
   },
   "C38": {
     "baseline": {
@@ -3022,6 +4035,22 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.38",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.38",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -3059,8 +4088,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02757,
-    "total_ms": 0.03334
+    "baseline_ms": 0.01354,
+    "total_ms": 0.01965
   },
   "C39": {
     "baseline": {
@@ -3096,6 +4125,53 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.39",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.39",
+        "model_score": 0.99927207,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110",
+          "T1078"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "night_recovery": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ]
+        }
+      }
+    ],
     "features": {
       "peak_pair": 5,
       "peak_source": 5,
@@ -3164,8 +4240,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05978,
-    "total_ms": 0.07921
+    "baseline_ms": 0.03809,
+    "total_ms": 0.05793
   },
   "C40": {
     "baseline": {
@@ -3194,6 +4270,22 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.40",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.40",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -3231,8 +4323,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02009,
-    "total_ms": 0.02549
+    "baseline_ms": 0.01272,
+    "total_ms": 0.01883
   },
   "C41": {
     "baseline": {
@@ -3268,6 +4360,42 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.41",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.41",
+        "model_score": 0.99242609,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 7,
       "peak_source": 7,
@@ -3325,8 +4453,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.09418,
-    "total_ms": 0.1609
+    "baseline_ms": 0.05775,
+    "total_ms": 0.07884
   },
   "C42": {
     "baseline": {
@@ -3355,6 +4483,33 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.42",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.42",
+        "model_score": 0.184058,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2"
+          ],
+          "peak_source": [
+            "e1",
+            "e2"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e3",
+            "e4"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 2,
       "peak_source": 2,
@@ -3403,8 +4558,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03762,
-    "total_ms": 0.05339
+    "baseline_ms": 0.02698,
+    "total_ms": 0.04152
   },
   "C43": {
     "baseline": {
@@ -3433,6 +4588,31 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.43",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.43",
+        "model_score": 0.05988469,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1"
+          ],
+          "peak_source": [
+            "e1"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 1,
       "peak_source": 1,
@@ -3479,8 +4659,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03667,
-    "total_ms": 0.05592
+    "baseline_ms": 0.01722,
+    "total_ms": 0.02525
   },
   "C44": {
     "baseline": {
@@ -3509,6 +4689,44 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.44",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.44",
+        "model_score": 0.88948113,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7",
+            "e8"
+          ],
+          "accounts": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7",
+            "e8"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 1,
       "peak_source": 8,
@@ -3568,8 +4786,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.33915,
-    "total_ms": 0.38207
+    "baseline_ms": 0.04521,
+    "total_ms": 0.06528
   },
   "C45": {
     "baseline": {
@@ -3598,6 +4816,36 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.45",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.45",
+        "model_score": 0.50740405,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "accounts": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 1,
       "peak_source": 5,
@@ -3649,8 +4897,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04575,
-    "total_ms": 0.0622
+    "baseline_ms": 0.03156,
+    "total_ms": 0.0458
   },
   "C46": {
     "baseline": {
@@ -3682,6 +4930,22 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.46",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.46",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -3721,8 +4985,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02961,
-    "total_ms": 0.03692
+    "baseline_ms": 0.02106,
+    "total_ms": 0.02846
   },
   "C47": {
     "baseline": {
@@ -3757,6 +5021,49 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.47",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.47",
+        "model_score": 0.99320307,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110",
+          "T1078"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "night_recovery": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ]
+        }
+      }
+    ],
     "features": {
       "peak_pair": 4,
       "peak_source": 4,
@@ -3821,8 +5128,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04156,
-    "total_ms": 0.0732
+    "baseline_ms": 0.0326,
+    "total_ms": 0.04897
   },
   "C48": {
     "baseline": {
@@ -3854,6 +5161,22 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.48",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.48",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -3893,8 +5216,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02682,
-    "total_ms": 0.03336
+    "baseline_ms": 0.02022,
+    "total_ms": 0.02813
   },
   "C49": {
     "baseline": {
@@ -3926,6 +5249,37 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.49",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.49",
+        "model_score": 0.42341254,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 3,
       "peak_source": 3,
@@ -3980,8 +5334,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04496,
-    "total_ms": 0.07059
+    "baseline_ms": 0.02719,
+    "total_ms": 0.04175
   },
   "C50": {
     "baseline": {
@@ -4015,6 +5369,38 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.50",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.50",
+        "model_score": 0.91265275,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 5,
       "peak_source": 5,
@@ -4068,8 +5454,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04044,
-    "total_ms": 0.07833
+    "baseline_ms": 0.03018,
+    "total_ms": 0.04439
   },
   "C51": {
     "baseline": {
@@ -4098,6 +5484,34 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.51",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.51",
+        "model_score": 0.17782098,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2"
+          ],
+          "peak_source": [
+            "e1",
+            "e2"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 2,
       "peak_source": 2,
@@ -4147,8 +5561,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.0281,
-    "total_ms": 0.03883
+    "baseline_ms": 0.02142,
+    "total_ms": 0.03851
   },
   "C52": {
     "baseline": {
@@ -4180,6 +5594,22 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.52",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.52",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -4219,8 +5649,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05245,
-    "total_ms": 0.06055
+    "baseline_ms": 0.01996,
+    "total_ms": 0.02718
   },
   "C53": {
     "baseline": {
@@ -4252,6 +5682,22 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.53",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.53",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -4291,8 +5737,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02354,
-    "total_ms": 0.02943
+    "baseline_ms": 0.01946,
+    "total_ms": 0.0484
   },
   "C54": {
     "baseline": {
@@ -4324,6 +5770,22 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.54",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.54",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -4363,8 +5825,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05212,
-    "total_ms": 0.05823
+    "baseline_ms": 0.02157,
+    "total_ms": 0.02828
   },
   "C55": {
     "baseline": {
@@ -4393,6 +5855,38 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.55",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.55",
+        "model_score": 0.67148214,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "accounts": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 1,
       "peak_source": 6,
@@ -4446,8 +5940,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.0454,
-    "total_ms": 0.06235
+    "baseline_ms": 0.03699,
+    "total_ms": 0.0527
   },
   "C56": {
     "baseline": {
@@ -4479,6 +5973,22 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.56",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.56",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -4518,8 +6028,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03639,
-    "total_ms": 0.04275
+    "baseline_ms": 0.10135,
+    "total_ms": 0.11111
   },
   "C57": {
     "baseline": {
@@ -4556,6 +6066,57 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.57",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.57",
+        "model_score": 0.99992246,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110",
+          "T1078"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7"
+          ],
+          "night_recovery": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7"
+          ]
+        }
+      }
+    ],
     "features": {
       "peak_pair": 6,
       "peak_source": 6,
@@ -4628,8 +6189,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.05107,
-    "total_ms": 0.08636
+    "baseline_ms": 0.04759,
+    "total_ms": 0.06901
   },
   "C58": {
     "baseline": {
@@ -4658,6 +6219,42 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.58",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.58",
+        "model_score": 0.80221151,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7"
+          ],
+          "accounts": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 1,
       "peak_source": 7,
@@ -4715,8 +6312,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.06232,
-    "total_ms": 0.08216
+    "baseline_ms": 0.04123,
+    "total_ms": 0.06133
   },
   "C59": {
     "baseline": {
@@ -4745,6 +6342,22 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.59",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.59",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -4782,8 +6395,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03742,
-    "total_ms": 0.04404
+    "baseline_ms": 0.02026,
+    "total_ms": 0.02803
   },
   "C60": {
     "baseline": {
@@ -4812,6 +6425,33 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.60",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.60",
+        "model_score": 0.184058,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2"
+          ],
+          "peak_source": [
+            "e1",
+            "e2"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e3",
+            "e4"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 2,
       "peak_source": 2,
@@ -4860,8 +6500,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.03415,
-    "total_ms": 0.0608
+    "baseline_ms": 0.02721,
+    "total_ms": 0.04144
   },
   "V01": {
     "baseline": {
@@ -4893,6 +6533,32 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.26",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.26",
+        "model_score": 0.4544976,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 3,
       "peak_source": 3,
@@ -4942,8 +6608,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02633,
-    "total_ms": 0.04918
+    "baseline_ms": 0.02185,
+    "total_ms": 0.03212
   },
   "V02": {
     "baseline": {
@@ -4976,6 +6642,34 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.34",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.34",
+        "model_score": 0.74686749,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 4,
       "peak_source": 4,
@@ -5027,8 +6721,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02995,
-    "total_ms": 0.04174
+    "baseline_ms": 0.02413,
+    "total_ms": 0.0564
   },
   "V03": {
     "baseline": {
@@ -5057,6 +6751,46 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.30",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.30",
+        "model_score": 0.94107347,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7",
+            "e8",
+            "e9"
+          ],
+          "accounts": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7",
+            "e8",
+            "e9"
+          ],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 1,
       "peak_source": 9,
@@ -5118,8 +6852,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.08059,
-    "total_ms": 0.11507
+    "baseline_ms": 0.05628,
+    "total_ms": 0.07894
   },
   "V04": {
     "baseline": {
@@ -5156,6 +6890,57 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.57",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.57",
+        "model_score": 0.99992246,
+        "model_alert": true,
+        "candidate_techniques": [
+          "T1110",
+          "T1078"
+        ],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7"
+          ],
+          "night_recovery": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7"
+          ]
+        }
+      }
+    ],
     "features": {
       "peak_pair": 6,
       "peak_source": 6,
@@ -5228,8 +7013,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.14422,
-    "total_ms": 0.17026
+    "baseline_ms": 0.0388,
+    "total_ms": 0.05957
   },
   "V05": {
     "baseline": {
@@ -5262,6 +7047,40 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.20",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.20",
+        "model_score": 0.7137405,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 4,
       "peak_source": 4,
@@ -5319,8 +7138,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.0523,
-    "total_ms": 0.06899
+    "baseline_ms": 0.02991,
+    "total_ms": 0.04501
   },
   "V06": {
     "baseline": {
@@ -5352,6 +7171,22 @@
         "Inspect session logs and assess whether a credential reset is warranted"
       ]
     },
+    "model_source": "192.0.2.5",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.5",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -5391,8 +7226,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04863,
-    "total_ms": 0.05895
+    "baseline_ms": 0.01822,
+    "total_ms": 0.02516
   },
   "V07": {
     "baseline": {
@@ -5421,6 +7256,31 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.6",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.6",
+        "model_score": 0.05988469,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1"
+          ],
+          "peak_source": [
+            "e1"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 1,
       "peak_source": 1,
@@ -5467,8 +7327,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.022,
-    "total_ms": 0.06142
+    "baseline_ms": 0.0152,
+    "total_ms": 0.0249
   },
   "V08": {
     "baseline": {
@@ -5497,6 +7357,31 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.36",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.36",
+        "model_score": 0.05988469,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1"
+          ],
+          "peak_source": [
+            "e1"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e1",
+            "e2"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 1,
       "peak_source": 1,
@@ -5543,8 +7428,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.01922,
-    "total_ms": 0.03919
+    "baseline_ms": 0.01669,
+    "total_ms": 0.02564
   },
   "V09": {
     "baseline": {
@@ -5573,6 +7458,33 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.14",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.14",
+        "model_score": 0.184058,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [
+            "e1",
+            "e2"
+          ],
+          "peak_source": [
+            "e1",
+            "e2"
+          ],
+          "accounts": [
+            "e1"
+          ],
+          "recovery_depth": [
+            "e3",
+            "e4"
+          ],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 2,
       "peak_source": 2,
@@ -5621,8 +7533,8 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.04416,
-    "total_ms": 0.05905
+    "baseline_ms": 0.02643,
+    "total_ms": 0.04238
   },
   "V10": {
     "baseline": {
@@ -5651,6 +7563,22 @@
         "No containment required; log for routine baseline monitoring"
       ]
     },
+    "model_source": "192.0.2.4",
+    "source_decisions": [
+      {
+        "source_ip": "192.0.2.4",
+        "model_score": 0.02555866,
+        "model_alert": false,
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "peak_pair": [],
+          "peak_source": [],
+          "accounts": [],
+          "recovery_depth": [],
+          "night_recovery": []
+        }
+      }
+    ],
     "features": {
       "peak_pair": 0,
       "peak_source": 0,
@@ -5688,7 +7616,7 @@
     ],
     "network_calls": 0,
     "autonomous_containment_executed": false,
-    "baseline_ms": 0.02295,
-    "total_ms": 0.03954
+    "baseline_ms": 0.01934,
+    "total_ms": 0.02693
   }
 }

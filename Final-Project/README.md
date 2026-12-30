@@ -36,7 +36,9 @@ The original set informed the threshold choice. Fresh validation missed the 90% 
 
 ## Run the M4 notebook
 
-For saved figures, open the [25-cell notebook](notebooks/M4-AI-Integration.ipynb). In Colab, sign in and choose **Runtime → Run all**. The notebook checks the downloaded inputs against a pinned revision. To run locally in an activated Python 3.10+ environment, use the following commands from the project directory.
+The [timing study](docs/M4/M4-AI-Integration.md#timing-study) measures training overlap and tests an experimental policy. On 126 synthetic cases with unseen feature combinations, it achieved 86.5% accuracy, 82.5% recall and 9.5% false alarms. Keep human review in place. The dashboard above uses the frozen default.
+
+For saved figures, open the [27-cell notebook](notebooks/M4-AI-Integration.ipynb). In Colab, sign in and choose **Runtime → Run all**. The notebook checks the downloaded inputs against a pinned revision. To run locally in an activated Python 3.10+ environment, use the following commands from the project directory.
 
 ```bash
 python -m pip install -r requirements-notebook.txt
@@ -52,6 +54,7 @@ python src/m4.py --input data/m4/demo.json --out outputs/m4/demo.json
 python src/evaluate_m4.py
 python src/validation_m4.py
 python src/review_cases.py
+python src/robustness_m4.py
 python -m unittest discover -s tests -v
 python -m unittest discover -s checks -v
 ```
@@ -116,7 +119,7 @@ python -m unittest discover -s tests -v
 python -m unittest discover -s checks -v
 ```
 
-The first command runs 44 tests, including 12 M3 and 32 M4 tests. The second runs six additional local checks, including 36 scoring combinations and mocked network permission checks. See the [risk formula](docs/M3/M3-Working-Baseline.md#4-risk-scoring), [benchmark protocol](docs/M3/M3-Working-Baseline.md#benchmark-protocol) and [tool permissions](docs/M3/M3-Working-Baseline.md#tool-permissions). All 50 tests passed in the [recorded run](outputs/m4/tests.txt).
+The first command runs 54 tests, including 12 M3 and 42 M4 tests. The second runs six additional local checks, including 36 scoring combinations and mocked network permission checks. See the [risk formula](docs/M3/M3-Working-Baseline.md#4-risk-scoring), [benchmark protocol](docs/M3/M3-Working-Baseline.md#benchmark-protocol) and [tool permissions](docs/M3/M3-Working-Baseline.md#tool-permissions). All 60 tests passed in the [recorded run](outputs/m4/tests.txt).
 
 ## Optional live enrichment for M3 only
 

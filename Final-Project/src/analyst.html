@@ -54,7 +54,7 @@ function show(){
  const key=el('case').value,c=cards[key],r=c.result,b=r.baseline,old=drafts.get(key)||log[key];
  current=key;
  put('decision',key+' · M3 '+b.classification+' → M4 '+r.classification);
- put('why',r.reason);put('score','Model score '+r.model_score.toFixed(3)+' / threshold '+r.threshold+' (uncalibrated)');
+ put('why',r.reason);put('score','Source '+r.model_source+' · model score '+r.model_score.toFixed(3)+' / threshold '+r.threshold+' (uncalibrated)');
  put('risk','M3 risk '+b.risk_score+'/100 · '+Object.entries(c.points).map(([k,v])=>k+' +'+v).join(' · '));
  put('mitre','Candidate techniques · '+(r.candidate_techniques.join(', ')||'none'));
  put('gateway',r.features.accounts>=3?'Several accounts share a source. Check gateway ownership and normal traffic before escalation.':'');

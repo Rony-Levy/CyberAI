@@ -23,6 +23,16 @@ test_removed_mapping (test_m4_audit.AuditTests.test_removed_mapping) ... ok
 test_severity (test_m4_audit.AuditTests.test_severity) ... ok
 test_unknown_event (test_m4_audit.AuditTests.test_unknown_event) ... ok
 test_valid_id_wrong_evidence (test_m4_audit.AuditTests.test_valid_id_wrong_evidence) ... ok
+test_disjoint_challenge (test_m4_quality.Quality.test_disjoint_challenge) ... ok
+test_missing_label (test_m4_quality.Quality.test_missing_label) ... ok
+test_no_cross_source_score (test_m4_quality.Quality.test_no_cross_source_score) ... ok
+test_orphan_label (test_m4_quality.Quality.test_orphan_label) ... ok
+test_source_evidence (test_m4_quality.Quality.test_source_evidence) ... ok
+test_tie_is_stable (test_m4_quality.Quality.test_tie_is_stable) ... ok
+test_timing_is_scoped (test_m4_quality.Quality.test_timing_is_scoped) ... ok
+test_timing_retains_rules (test_m4_quality.Quality.test_timing_retains_rules) ... ok
+test_unknown_evidence (test_m4_quality.Quality.test_unknown_evidence) ... ok
+test_variant_mutation (test_m4_quality.Quality.test_variant_mutation) ... ok
 test_benign_reference (test_m4_samples.ReferenceReports.test_benign_reference) ... ok
 test_malicious_reference (test_m4_samples.ReferenceReports.test_malicious_reference) ... ok
 test_ambiguous_pair (test_m4_validation.Validation.test_ambiguous_pair) ... ok
@@ -44,7 +54,7 @@ test_unknown_address (test_triage.BaselineTests.test_unknown_address) ... ok
 test_utc (test_triage.BaselineTests.test_utc) ... ok
 
 ----------------------------------------------------------------------
-Ran 44 tests in 0.230s
+Ran 54 tests in 0.194s
 
 OK
 test_binary_alert_policy (test_m3.MilestoneChecks.test_binary_alert_policy) ... ok
@@ -55,6 +65,6 @@ test_score_matrix (test_m3.MilestoneChecks.test_score_matrix) ... ok
 test_untrusted_text_is_inert (test_m3.MilestoneChecks.test_untrusted_text_is_inert) ... ok
 
 ----------------------------------------------------------------------
-Ran 6 tests in 0.011s
+Ran 6 tests in 0.009s
 
 OK

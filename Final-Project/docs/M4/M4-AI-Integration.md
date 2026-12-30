@@ -34,6 +34,7 @@ python src/m4.py --input data/m4/demo.json --out outputs/m4/demo.json
 python src/evaluate_m4.py
 python src/validation_m4.py
 python src/review_cases.py
+python src/robustness_m4.py
 python -m unittest discover -s tests -v
 python -m unittest discover -s checks -v
 ```
@@ -42,7 +43,7 @@ To rebuild the model and fixtures, run `python src/train_m4.py` and `python src/
 
 ## Regression checks
 
-The [reference tests](../../tests/test_m4_samples.py) replay both original M3 samples. Every baseline field matches the saved M3 reports after excluding elapsed time. The integrated decisions remain benign and malicious respectively. The [test log](../../outputs/m4/tests.txt) includes 12 original unit tests, six independent checks and 32 M4 tests, for 50 in total. Eight audit tests cover changed severity, missing or added techniques, removed recommendations, altered analyst actions, missing fields, incomplete evidence and normal timing variation.
+The [reference tests](../../tests/test_m4_samples.py) replay both original M3 samples. Every baseline field matches the saved M3 reports after excluding elapsed time. The integrated decisions remain benign and malicious respectively. The [test log](../../outputs/m4/tests.txt) includes 12 original unit tests, six independent checks and 42 M4 tests, for 60 in total. Eight audit tests cover changed severity, missing or added techniques, removed recommendations, altered analyst actions, missing fields, incomplete evidence and normal timing variation.
 
 ## Evidence walkthrough
 
@@ -75,6 +76,10 @@ flowchart TD
 The [trainer](../../src/train_m4.py) generates 800 independent synthetic training rows from five behavioral profiles using seed 412. It fits logistic regression by full-batch gradient descent for 1,200 steps at learning rate 0.12 with L2 penalty 0.005 on weights. The [model](../../data/m4/model.json) stores coefficients and intercept as plain JSON. No evaluation files enter training. Training and test profiles share design assumptions and can overlap in feature space.
 
 The [detector](../../src/m4.py) uses a rolling 600-second inclusive window. It measures peak failures per source/account, peak failures per source, distinct accounts in a source window, failures preceding success and the corresponding off-hours maximum. Success clears that pair's history. Each feature is capped at 12 for scoring. The sigmoid of the intercept plus the five recorded contributions gives an uncalibrated model score. Negative weights reflect correlations between inputs and do not imply protection.
+
+M4 computes all five features independently for each source IP. The highest score determines the batch score, with lexicographic IP order breaking ties. Each source has its own evidence IDs and technique candidates in `source_decisions`. The summary shows the winning source and the union of techniques from positive sources and batch-level M3 rules. Peaks within one source can still occur in different windows.
+
+The audit requires all 120 labels, verifies their schema, counts and evidence references, and checks that each of ten variants changes only its parent’s final command. [Regression tests](../../tests/test_m4_quality.py) cover missing and extra labels, altered evidence, source isolation and disjoint feature vectors.
 
 A model-only hit becomes suspicious. All M3 alerts remain active. The original severity and risk score remain inside the baseline record. For model hits, at least three source failures add candidate T1110 and at least two failures before success add candidate T1078. These are hypotheses for review. Free text, identifiers and truth labels never enter the model as features.
 
@@ -154,7 +159,7 @@ Download [analyst.html](../../outputs/m4/analyst.html) and open it locally. Begi
 |---|---|
 | [Primary records](../../outputs/m4/reports.json) | All 70 M3 outputs, simulated IP scores, raw evidence, model terms, timings and proposed actions |
 | [Threshold comparison](../../outputs/m4/original_050.json) | Original configuration replayed at 0.50 |
-| [Archived comparison](../../outputs/m4/exploratory.json) | Earlier 0.75 run retained for provenance. Timing differs across runs. |
+| [Archived comparison](../../outputs/m4/exploratory.json) | Earlier 0.75 run retained for provenance. This historical schema predates per-source traces. |
 | [Summary](../../outputs/m4/summary.json) | Counts, errors, variant comparisons, Python version and source/data SHA-256 hashes |
 | [Test suite](../../tests/test_m4.py) | Window boundaries, isolation, input checks, model arithmetic, rule preservation and network guard |
 
@@ -165,3 +170,19 @@ The baseline source was downloaded from Rony-Levy/CyberAI, file revision c73648b
 ## Scope and limitations
 
 M4 implements the assignment's AI detection option with an offline classifier and an offline dashboard and a local analyst worksheet. The classifier cannot assess novel command semantics. The small generated benchmark, repeated templates and common design assumptions limit generalization. A future evaluation should use separately annotated logs, additional shared-network cases and a threshold frozen before scoring. Only synthetic logs belong in the published outputs.
+
+## Timing study
+
+The [experiment](../../src/robustness_m4.py) keeps M3 alerts and the fitted model fixed. We designed the timing criteria after examining both existing sets. Both are development data for this comparison. The original validation remains informative for the frozen default. A training match means an identical capped five-feature vector, even if raw logs differ.
+
+| Set | Training matches | Default accuracy / recall / FPR | Timing accuracy / recall / FPR | Timing TP / TN / FP / FN | Critical found | Technique precision |
+|---|---:|---|---|---|---|---|
+| Original | 54/60 | 93.3% / 94.3% / 8% | 96.7% / 100% / 8% | 35 / 23 / 2 / 0 | 10/10 | 42/44 |
+| Prior validation | 60/60 | 88.3% / 91.4% / 16% | 91.7% / 91.4% / 8% | 32 / 23 / 2 / 3 | 10/10 | 40/42 |
+| Unseen combinations | 0/126 | 50% / 100% / 100% | 86.5% / 82.5% / 9.5% | 52 / 57 / 6 / 11 | No critical cases | 52/58 |
+
+For each IP the experimental policy uses its whole-batch score. A score of at least 0.50 requires failures across five or more accounts in 75 seconds. A second path accepts scores of at least 0.75 with at least seven accounts in a rolling 600-second window and a mean gap of at most 25 seconds between failures. Both windows include their boundaries. This offline policy records which events triggered review.
+
+The [challenge inputs](../../outputs/m4/novel_inputs.json) use seed 30122026. Each of 21 unseen count combinations occurs three times per class. Retries vary across accounts. Synthetic gaps range from 4 to 26 seconds for malicious traffic and 12 to 48 seconds for benign traffic. The generator therefore gives timing a built-in advantage. [Labels](../../outputs/m4/novel_labels.json) stay separate from inference. The 126 examples are correlated and focus on one behavior.
+
+The [recorded comparison](../../outputs/m4/robustness.json) shows the trade-off. Timing avoided 57 false alarms on the challenge but missed 11 threats. Accuracy and recall remain below 90%. Keep timing experimental and collect independently labeled gateway traffic before changing the default.

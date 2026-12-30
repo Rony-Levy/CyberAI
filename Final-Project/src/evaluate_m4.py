@@ -8,6 +8,7 @@ from pathlib import Path
 from statistics import median, mean
 from math import ceil
 
+from review_cases import check_labels, check_pairs
 from m4 import MODEL, ROOT, review
 
 DATA = MODEL.parent
@@ -157,10 +158,12 @@ def dashboard(rows, truth):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     model = load("model")
-    raw = load("cases") | load("variants")
+    clean, variants = load("cases"), load("variants")
+    raw = clean | variants
     rows = {k: review(v, model) for k,v in raw.items()}
     truth, pairs = load("truth"), load("pairs")
-    assert len(truth)==60 and len(pairs)==10 and set(rows)==set(truth)|set(pairs)
+    check_labels(clean, truth, "C")
+    check_pairs(clean, variants, pairs)
     delta = {k:dict(parent=p, **changes(rows[p],rows[k])) for k,p in pairs.items()}
     files = [*sorted((ROOT/"src").glob("*m4.py")), ROOT/"src/run_triage.py", *sorted(DATA.glob("*.json"))]
     summary = dict(python=platform.python_version(), mode="offline", threshold=model["threshold"], baseline=metrics(rows,truth,False),

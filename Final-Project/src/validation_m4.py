@@ -3,6 +3,7 @@ from datetime import datetime, timedelta, timezone
 from random import Random
 import json
 
+from review_cases import check_labels
 from evaluate_m4 import OUT, load, metrics, review
 
 
@@ -59,6 +60,7 @@ def generate():
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     batches, labels = generate()
+    check_labels(batches, labels, "H")
     model = load("model")
     results = {}
     for threshold in (0.75, 0.50):
