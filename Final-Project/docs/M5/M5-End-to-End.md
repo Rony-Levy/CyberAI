@@ -13,7 +13,7 @@ Use Python 3.10+ from the repository's `Final-Project` directory. The CLI uses t
 | Requirement | Run | Evidence of success |
 |---|---|---|
 | Complete workflow | `python m5/run.py --input data/m4/demo.json` | C58 returns an urgent review, five supporting IDs, T1110, pending reviewer and zero calls |
-| Error handling | `python -m unittest discover -s m5 -v` | 11 tests including rejection, recovery, provider failures and repeated runs |
+| Error handling | `python -m unittest discover -s m5 -v` | 15 tests including rejection, recovery, provider failures and repeated runs |
 | Reproducible execution | `python m5/run.py` | Rebuilds and compares results and [SHA-256 manifest](../../outputs/m5/manifest.json) without writing files |
 
 Run the verification command before changing anything. To intentionally replace the three generated artifacts in a working copy, run `python m5/run.py --write`, inspect the diff, then verify again. The prior suites run with `python -m unittest discover -s tests` and `python -m unittest discover -s checks` (58 + 6 checks). The M5 tests are isolated so the M4 notebook stays reproducible.
@@ -57,6 +57,39 @@ Each set contains 35 malicious and 25 benign cases, including ten critical threa
 **What changed on prior validation.** H37 and H39 move from false alerts to watch. H10 (gateway) and H36 (legitimate recovery) remain false alerts. H14 is recovered, while H15 moves to watch and counts as missed. H07 and H57 remain missed. M4 issued 36 alerts. M5 issues 34 alerts plus three watch cases. If analysts inspect both queues they handle 37 cases, including four benign cases. The benefit is fewer interruptions, not a demonstrated reduction in total analyst work.
 
 **Limits.** Both earlier sets informed the M4 timing study. The [new stress generator](../../m5/cohort.py) uses seed 5012027, shuffled events, background logins, eight gateways and overlapping timing distributions. Class-specific generation can favor timing. S22 is missed and S36 is a false alert. A single benign error changes FPR by four percentage points. M5 detects 10/10 critical cases in each set. Technique precision is 42/44, 40/42 and 44/45 respectively. All ten paired text variants preserve the tested decision fields. These synthetic checks do not establish production performance or human approval.
+
+## Why four threats were missed
+
+The [diagnostics](../../m5/diagnostics.py) inspect every false negative in the three cohorts. All four are distributed failures. No single source/account pair reached three failures, so M3 had no rule to preserve. All four scored at least 0.50. The missing condition was temporal corroboration. The original cohort had no misses.
+
+| Case | Accounts | Score | Fastest five distinct accounts | What prevented an urgent alert |
+|---|---:|---:|---:|---|
+| H07 | 6 | 0.67148 | 81 s | The shortest span exceeds 75 s by six seconds. Six accounts cannot qualify for the seven-account path. Routine. |
+| H57 | 5 | 0.50740 | 80 s | Five seconds outside the inclusive window. H14 reached five in exactly 75 s and did trigger. Routine. |
+| H15 | 7 | 0.80221 | 126 s | The six gaps total 199 s, averaging 33.17 s against a 25 s ceiling. M4 alerted. M5 retains it in watch. |
+| S22 | 5 | 0.50740 | 85 s | Ten seconds beyond the short window, with too few accounts for the sustained path. Routine. |
+
+Only H15 appears in watch. H07, H57 and S22 would require a separate review of routine cases. H15 shares an M4 score with benign gateways H37 and H39. Before escalation, check whether the source is a known gateway and compare the affected accounts with their usual activity. Those context fields are unavailable in these samples.
+
+### Sensitivity to the timing rules
+
+Each row uses the same cases, weights, score thresholds and M3 rules. Entries show **threats detected out of 35 / false alerts out of 25**. The [evaluation file](../../outputs/m5/evaluation.json) records the event IDs, measured spans and changed decisions under `diagnostics`.
+
+| Five-account limit | Mean gap limit | Prior validation | Stress |
+|---:|---:|---:|---:|
+| 75 s | 25 s | 32 / 2 | 34 / 1 |
+| 80 s | 25 s | 33 / 3 | 34 / 1 |
+| 85 s | 25 s | 34 / 3 | 35 / 1 |
+| 75 s | 35 s | 33 / 4 | 34 / 5 |
+| 85 s | 35 s | 35 / 4 | 35 / 5 |
+
+At 85 s, H07 and H57 are recovered alongside a new false alert on H37. This raises validation FPR from 8% to 12%, above the 10% target. Raising the mean gap to 35 s recovers H15 but also alerts on both H37 and H39. Keep 75 s and 25 s for the submitted run. These comparisons use known errors and are exploratory. Freeze any proposed change before collecting a new test set.
+
+## Local event stream
+
+Run `python m5/diagnostics.py --demo-now`. Seven synthetic failures are created locally at roughly 0.2-second intervals using current UTC time. Each update is printed before the next event is read. On the recorded run the first urgent decision occurred on event five. No key or external service is involved. This exercises the handoff on incoming events, without measuring production latency or real-world accuracy.
+
+For an ordered local JSON Lines feed, `python m5/diagnostics.py --stdin` reads one incident of up to 200 events. It recomputes each prefix, rejects late events and stops on invalid input. Earlier updates remain provisional. The deterministic replay remains separate because wall-clock timestamps vary.
 
 ## Live evaluation
 

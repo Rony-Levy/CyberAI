@@ -6,9 +6,11 @@ Rony Levy and Noa Cohen · Group 09
 
 [Submission report](docs/M5/M5-End-to-End.md) · [Executed notebook](notebooks/M5-End-to-End.ipynb) · [Open in Colab](https://colab.research.google.com/github/Rony-Levy/CyberAI/blob/main/Final-Project/notebooks/M5-End-to-End.ipynb) · [Offline results](outputs/m5/evaluation.json) · [Example reports](outputs/m5/walkthrough.json)
 
-Run `python m5/run.py` from `Final-Project` with Python 3.10+ to verify all offline evidence. Use `python m5/run.py --input data/m4/demo.json` for one investigation and `python -m unittest discover -s m5 -v` for 11 workflow checks.
+Run `python m5/run.py` from `Final-Project` with Python 3.10+ to verify all offline evidence. Use `python m5/run.py --input data/m4/demo.json` for one investigation and `python -m unittest discover -s m5 -v` for 15 workflow checks.
 
 On prior validation, M5 reduces urgent false alerts from 4/25 to 2/25 while retaining 32/35 threat detections. Three additional reports enter watch. The report accounts for all three and separates simulated findings from the unmeasured live path.
+
+Run `python m5/diagnostics.py --demo-now` for a local stream of seven synthetic events. [Miss analysis](docs/M5/M5-End-to-End.md#why-four-threats-were-missed) compares timing changes and their false-alert costs. External reputation service results remain unmeasured.
 
 ### M4 references
 
