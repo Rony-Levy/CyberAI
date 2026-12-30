@@ -1,0 +1,2519 @@
+{
+  "live": {
+    "metrics": null,
+    "requests": 0,
+    "status": "not_run"
+  },
+  "mode": "offline",
+  "original": {
+    "M3": {
+      "accuracy": 0.85,
+      "counts": {
+        "FN": 7,
+        "FP": 2,
+        "TN": 23,
+        "TP": 28,
+        "assigned": 35,
+        "critical": 10,
+        "exact": 46,
+        "expected": 45,
+        "found": 10,
+        "matches": 33
+      },
+      "critical_recall": 1.0,
+      "errors": [
+        "C03",
+        "C09",
+        "C15",
+        "C18",
+        "C30",
+        "C44",
+        "C45",
+        "C55",
+        "C58"
+      ],
+      "f1": 0.86154,
+      "fpr": 0.08,
+      "mapping_exact": 0.76667,
+      "mapping_precision": 0.94286,
+      "mapping_recall": 0.73333,
+      "precision": 0.93333,
+      "recall": 0.8
+    },
+    "M4": {
+      "accuracy": 0.93333,
+      "counts": {
+        "FN": 2,
+        "FP": 2,
+        "TN": 23,
+        "TP": 33,
+        "assigned": 42,
+        "critical": 10,
+        "exact": 53,
+        "expected": 45,
+        "found": 10,
+        "matches": 40
+      },
+      "critical_recall": 1.0,
+      "errors": [
+        "C03",
+        "C18",
+        "C45",
+        "C55"
+      ],
+      "f1": 0.94286,
+      "fpr": 0.08,
+      "mapping_exact": 0.88333,
+      "mapping_precision": 0.95238,
+      "mapping_recall": 0.88889,
+      "precision": 0.94286,
+      "recall": 0.94286
+    },
+    "M5": {
+      "accuracy": 0.96667,
+      "counts": {
+        "FN": 0,
+        "FP": 2,
+        "TN": 23,
+        "TP": 35,
+        "assigned": 44,
+        "critical": 10,
+        "exact": 55,
+        "expected": 45,
+        "found": 10,
+        "matches": 42
+      },
+      "critical_recall": 1.0,
+      "errors": [
+        "C03",
+        "C18"
+      ],
+      "f1": 0.97222,
+      "fpr": 0.08,
+      "mapping_exact": 0.91667,
+      "mapping_precision": 0.95455,
+      "mapping_recall": 0.93333,
+      "precision": 0.94595,
+      "recall": 1.0
+    },
+    "cases": {
+      "C01": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "burst",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.4544976
+      },
+      "C02": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "C03": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "C04": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "C05": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "C06": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.05988469
+      },
+      "C07": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "C08": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.93959361
+      },
+      "C09": {
+        "M3": false,
+        "M4": true,
+        "M5": true,
+        "evidence": {
+          "192.0.2.9": {
+            "ids": [
+              "e1",
+              "e2",
+              "e3",
+              "e4",
+              "e5",
+              "e6",
+              "e7"
+            ],
+            "trigger": "sustained"
+          }
+        },
+        "family": "spread",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.9694098
+      },
+      "C10": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "C11": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "C12": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "burst",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.97368512
+      },
+      "C13": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "burst",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.74686749
+      },
+      "C14": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.184058
+      },
+      "C15": {
+        "M3": false,
+        "M4": true,
+        "M5": true,
+        "evidence": {
+          "192.0.2.15": {
+            "ids": [
+              "e1",
+              "e2",
+              "e3",
+              "e4",
+              "e5",
+              "e6",
+              "e7"
+            ],
+            "trigger": "sustained"
+          }
+        },
+        "family": "spread",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.98434653
+      },
+      "C16": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "C17": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.17782098
+      },
+      "C18": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.42341254
+      },
+      "C19": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.67148214
+      },
+      "C20": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.7137405
+      },
+      "C21": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.89435529
+      },
+      "C22": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "burst",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.91265275
+      },
+      "C23": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.17782098
+      },
+      "C24": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.62345543
+      },
+      "C25": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "C26": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "burst",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.4544976
+      },
+      "C27": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.7137405
+      },
+      "C28": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.96637955
+      },
+      "C29": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.93959361
+      },
+      "C30": {
+        "M3": false,
+        "M4": true,
+        "M5": true,
+        "evidence": {
+          "192.0.2.30": {
+            "ids": [
+              "e1",
+              "e2",
+              "e3",
+              "e4",
+              "e5",
+              "e6",
+              "e7"
+            ],
+            "trigger": "sustained"
+          }
+        },
+        "family": "spread",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.94107347
+      },
+      "C31": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "C32": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.184058
+      },
+      "C33": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.20735595
+      },
+      "C34": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "burst",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.74686749
+      },
+      "C35": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "C36": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.05988469
+      },
+      "C37": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.184058
+      },
+      "C38": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "C39": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99927207
+      },
+      "C40": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "C41": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "burst",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99242609
+      },
+      "C42": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.184058
+      },
+      "C43": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.05988469
+      },
+      "C44": {
+        "M3": false,
+        "M4": true,
+        "M5": true,
+        "evidence": {
+          "192.0.2.44": {
+            "ids": [
+              "e1",
+              "e2",
+              "e3",
+              "e4",
+              "e5"
+            ],
+            "trigger": "rapid"
+          }
+        },
+        "family": "spread",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.88948113
+      },
+      "C45": {
+        "M3": false,
+        "M4": false,
+        "M5": true,
+        "evidence": {
+          "192.0.2.45": {
+            "ids": [
+              "e1",
+              "e2",
+              "e3",
+              "e4",
+              "e5"
+            ],
+            "trigger": "rapid"
+          }
+        },
+        "family": "spread",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.50740405
+      },
+      "C46": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "C47": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99320307
+      },
+      "C48": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "C49": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.42341254
+      },
+      "C50": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "burst",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.91265275
+      },
+      "C51": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.17782098
+      },
+      "C52": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "C53": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "C54": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "C55": {
+        "M3": false,
+        "M4": false,
+        "M5": true,
+        "evidence": {
+          "192.0.2.55": {
+            "ids": [
+              "e1",
+              "e2",
+              "e3",
+              "e4",
+              "e5"
+            ],
+            "trigger": "rapid"
+          }
+        },
+        "family": "spread",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.67148214
+      },
+      "C56": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "C57": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99992246
+      },
+      "C58": {
+        "M3": false,
+        "M4": true,
+        "M5": true,
+        "evidence": {
+          "192.0.2.58": {
+            "ids": [
+              "e1",
+              "e2",
+              "e3",
+              "e4",
+              "e5"
+            ],
+            "trigger": "rapid"
+          }
+        },
+        "family": "spread",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.80221151
+      },
+      "C59": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "C60": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "routine",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.184058
+      }
+    },
+    "watch": []
+  },
+  "recovery": [
+    "INVALID_JSON",
+    "INVALID_EVENT",
+    "DUPLICATE_ID",
+    "urgent"
+  ],
+  "stress": {
+    "M3": {
+      "accuracy": 0.86667,
+      "counts": {
+        "FN": 7,
+        "FP": 1,
+        "TN": 24,
+        "TP": 28,
+        "assigned": 39,
+        "critical": 10,
+        "exact": 52,
+        "expected": 45,
+        "found": 10,
+        "matches": 38
+      },
+      "critical_recall": 1.0,
+      "errors": [
+        "S06",
+        "S21",
+        "S22",
+        "S26",
+        "S34",
+        "S36",
+        "S47",
+        "S59"
+      ],
+      "f1": 0.875,
+      "fpr": 0.04,
+      "mapping_exact": 0.86667,
+      "mapping_precision": 0.97436,
+      "mapping_recall": 0.84444,
+      "precision": 0.96552,
+      "recall": 0.8
+    },
+    "M4": {
+      "accuracy": 0.86667,
+      "counts": {
+        "FN": 2,
+        "FP": 6,
+        "TN": 19,
+        "TP": 33,
+        "assigned": 49,
+        "critical": 10,
+        "exact": 52,
+        "expected": 45,
+        "found": 10,
+        "matches": 43
+      },
+      "critical_recall": 1.0,
+      "errors": [
+        "S10",
+        "S21",
+        "S22",
+        "S24",
+        "S30",
+        "S35",
+        "S36",
+        "S60"
+      ],
+      "f1": 0.89189,
+      "fpr": 0.24,
+      "mapping_exact": 0.86667,
+      "mapping_precision": 0.87755,
+      "mapping_recall": 0.95556,
+      "precision": 0.84615,
+      "recall": 0.94286
+    },
+    "M5": {
+      "accuracy": 0.96667,
+      "counts": {
+        "FN": 1,
+        "FP": 1,
+        "TN": 24,
+        "TP": 34,
+        "assigned": 45,
+        "critical": 10,
+        "exact": 58,
+        "expected": 45,
+        "found": 10,
+        "matches": 44
+      },
+      "critical_recall": 1.0,
+      "errors": [
+        "S22",
+        "S36"
+      ],
+      "f1": 0.97143,
+      "fpr": 0.04,
+      "mapping_exact": 0.96667,
+      "mapping_precision": 0.97778,
+      "mapping_recall": 0.97778,
+      "precision": 0.97143,
+      "recall": 0.97143
+    },
+    "cases": {
+      "S01": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "repeat",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.91265275
+      },
+      "S02": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "repeat",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.4544976
+      },
+      "S03": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "repeat",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.91265275
+      },
+      "S04": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "gateway",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.50740405
+      },
+      "S05": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "maintenance",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "S06": {
+        "M3": false,
+        "M4": true,
+        "M5": true,
+        "evidence": {
+          "198.51.100.201": {
+            "ids": [
+              "e1",
+              "e2",
+              "e3",
+              "e4",
+              "e5",
+              "e6",
+              "e7"
+            ],
+            "trigger": "sustained"
+          }
+        },
+        "family": "spread",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.88948113
+      },
+      "S07": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99927207
+      },
+      "S08": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "maintenance",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "S09": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.05988469
+      },
+      "S10": {
+        "M3": false,
+        "M4": true,
+        "M5": false,
+        "evidence": {},
+        "family": "gateway",
+        "malicious": false,
+        "queue": "watch",
+        "reason": "High model score without a confirmed burst",
+        "score": 0.88948113
+      },
+      "S11": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "maintenance",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "S12": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.93959361
+      },
+      "S13": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "S14": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "gateway",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.67148214
+      },
+      "S15": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "S16": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "S17": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "S18": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.17782098
+      },
+      "S19": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "maintenance",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "S20": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.17782098
+      },
+      "S21": {
+        "M3": false,
+        "M4": false,
+        "M5": true,
+        "evidence": {
+          "198.51.100.201": {
+            "ids": [
+              "e1",
+              "e2",
+              "e3",
+              "e4",
+              "e5"
+            ],
+            "trigger": "rapid"
+          }
+        },
+        "family": "spread",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.67148214
+      },
+      "S22": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "spread",
+        "malicious": true,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.50740405
+      },
+      "S23": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "S24": {
+        "M3": false,
+        "M4": true,
+        "M5": false,
+        "evidence": {},
+        "family": "gateway",
+        "malicious": false,
+        "queue": "watch",
+        "reason": "High model score without a confirmed burst",
+        "score": 0.80221151
+      },
+      "S25": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.17782098
+      },
+      "S26": {
+        "M3": false,
+        "M4": true,
+        "M5": true,
+        "evidence": {
+          "198.51.100.201": {
+            "ids": [
+              "e1",
+              "e2",
+              "e3",
+              "e4",
+              "e5"
+            ],
+            "trigger": "rapid"
+          }
+        },
+        "family": "spread",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.88948113
+      },
+      "S27": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "gateway",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.67148214
+      },
+      "S28": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.17782098
+      },
+      "S29": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.93959361
+      },
+      "S30": {
+        "M3": false,
+        "M4": true,
+        "M5": false,
+        "evidence": {},
+        "family": "gateway",
+        "malicious": false,
+        "queue": "watch",
+        "reason": "High model score without a confirmed burst",
+        "score": 0.9694098
+      },
+      "S31": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.05988469
+      },
+      "S32": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "S33": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99320307
+      },
+      "S34": {
+        "M3": false,
+        "M4": true,
+        "M5": true,
+        "evidence": {
+          "198.51.100.201": {
+            "ids": [
+              "e1",
+              "e2",
+              "e3",
+              "e4",
+              "e5"
+            ],
+            "trigger": "rapid"
+          }
+        },
+        "family": "spread",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.80221151
+      },
+      "S35": {
+        "M3": false,
+        "M4": true,
+        "M5": false,
+        "evidence": {},
+        "family": "gateway",
+        "malicious": false,
+        "queue": "watch",
+        "reason": "High model score without a confirmed burst",
+        "score": 0.80221151
+      },
+      "S36": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "recovery",
+        "malicious": false,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.7137405
+      },
+      "S37": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "S38": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "repeat",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.74686749
+      },
+      "S39": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "repeat",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.91265275
+      },
+      "S40": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.05988469
+      },
+      "S41": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.05988469
+      },
+      "S42": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99927207
+      },
+      "S43": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "S44": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "maintenance",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "S45": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "repeat",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.4544976
+      },
+      "S46": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "repeat",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.74686749
+      },
+      "S47": {
+        "M3": false,
+        "M4": true,
+        "M5": true,
+        "evidence": {
+          "198.51.100.201": {
+            "ids": [
+              "e1",
+              "e2",
+              "e3",
+              "e4",
+              "e5"
+            ],
+            "trigger": "rapid"
+          }
+        },
+        "family": "spread",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.80221151
+      },
+      "S48": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.17782098
+      },
+      "S49": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99927207
+      },
+      "S50": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "maintenance",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "S51": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99320307
+      },
+      "S52": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "S53": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.05988469
+      },
+      "S54": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "repeat",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.4544976
+      },
+      "S55": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99320307
+      },
+      "S56": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "script",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "S57": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.93959361
+      },
+      "S58": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99320307
+      },
+      "S59": {
+        "M3": false,
+        "M4": true,
+        "M5": true,
+        "evidence": {
+          "198.51.100.201": {
+            "ids": [
+              "e1",
+              "e2",
+              "e3",
+              "e4",
+              "e5"
+            ],
+            "trigger": "rapid"
+          }
+        },
+        "family": "spread",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.9694098
+      },
+      "S60": {
+        "M3": false,
+        "M4": true,
+        "M5": false,
+        "evidence": {},
+        "family": "gateway",
+        "malicious": false,
+        "queue": "watch",
+        "reason": "High model score without a confirmed burst",
+        "score": 0.88948113
+      }
+    },
+    "watch": [
+      "S10",
+      "S24",
+      "S30",
+      "S35",
+      "S60"
+    ]
+  },
+  "validation": {
+    "M3": {
+      "accuracy": 0.86667,
+      "counts": {
+        "FN": 7,
+        "FP": 1,
+        "TN": 24,
+        "TP": 28,
+        "assigned": 35,
+        "critical": 10,
+        "exact": 48,
+        "expected": 45,
+        "found": 10,
+        "matches": 34
+      },
+      "critical_recall": 1.0,
+      "errors": [
+        "H07",
+        "H13",
+        "H14",
+        "H15",
+        "H25",
+        "H36",
+        "H54",
+        "H57"
+      ],
+      "f1": 0.875,
+      "fpr": 0.04,
+      "mapping_exact": 0.8,
+      "mapping_precision": 0.97143,
+      "mapping_recall": 0.75556,
+      "precision": 0.96552,
+      "recall": 0.8
+    },
+    "M4": {
+      "accuracy": 0.88333,
+      "counts": {
+        "FN": 3,
+        "FP": 4,
+        "TN": 21,
+        "TP": 32,
+        "assigned": 44,
+        "critical": 10,
+        "exact": 51,
+        "expected": 45,
+        "found": 10,
+        "matches": 40
+      },
+      "critical_recall": 1.0,
+      "errors": [
+        "H07",
+        "H10",
+        "H14",
+        "H36",
+        "H37",
+        "H39",
+        "H57"
+      ],
+      "f1": 0.90141,
+      "fpr": 0.16,
+      "mapping_exact": 0.85,
+      "mapping_precision": 0.90909,
+      "mapping_recall": 0.88889,
+      "precision": 0.88889,
+      "recall": 0.91429
+    },
+    "M5": {
+      "accuracy": 0.91667,
+      "counts": {
+        "FN": 3,
+        "FP": 2,
+        "TN": 23,
+        "TP": 32,
+        "assigned": 42,
+        "critical": 10,
+        "exact": 53,
+        "expected": 45,
+        "found": 10,
+        "matches": 40
+      },
+      "critical_recall": 1.0,
+      "errors": [
+        "H07",
+        "H10",
+        "H15",
+        "H36",
+        "H57"
+      ],
+      "f1": 0.92754,
+      "fpr": 0.08,
+      "mapping_exact": 0.88333,
+      "mapping_precision": 0.95238,
+      "mapping_recall": 0.88889,
+      "precision": 0.94118,
+      "recall": 0.91429
+    },
+    "cases": {
+      "H01": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.14983818
+      },
+      "H02": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99927207
+      },
+      "H03": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99320307
+      },
+      "H04": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.05988469
+      },
+      "H05": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "maintenance",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "H06": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "maintenance",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "H07": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "distributed",
+        "malicious": true,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.67148214
+      },
+      "H08": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "execution",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "H09": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "repeat",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.97368512
+      },
+      "H10": {
+        "M3": false,
+        "M4": true,
+        "M5": true,
+        "evidence": {
+          "198.51.100.10": {
+            "ids": [
+              "H10-1",
+              "H10-2",
+              "H10-3",
+              "H10-4",
+              "H10-5",
+              "H10-6",
+              "H10-7"
+            ],
+            "trigger": "sustained"
+          }
+        },
+        "family": "gateway",
+        "malicious": false,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.88948113
+      },
+      "H11": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.17782098
+      },
+      "H12": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "repeat",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.91265275
+      },
+      "H13": {
+        "M3": false,
+        "M4": true,
+        "M5": true,
+        "evidence": {
+          "198.51.100.13": {
+            "ids": [
+              "H13-1",
+              "H13-2",
+              "H13-3",
+              "H13-4",
+              "H13-5",
+              "H13-6",
+              "H13-7"
+            ],
+            "trigger": "sustained"
+          }
+        },
+        "family": "distributed",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.80221151
+      },
+      "H14": {
+        "M3": false,
+        "M4": false,
+        "M5": true,
+        "evidence": {
+          "198.51.100.14": {
+            "ids": [
+              "H14-1",
+              "H14-2",
+              "H14-3",
+              "H14-4",
+              "H14-5"
+            ],
+            "trigger": "rapid"
+          }
+        },
+        "family": "distributed",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.50740405
+      },
+      "H15": {
+        "M3": false,
+        "M4": true,
+        "M5": false,
+        "evidence": {},
+        "family": "distributed",
+        "malicious": true,
+        "queue": "watch",
+        "reason": "High model score without a confirmed burst",
+        "score": 0.80221151
+      },
+      "H16": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.05988469
+      },
+      "H17": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "execution",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "H18": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.05988469
+      },
+      "H19": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.05988469
+      },
+      "H20": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "maintenance",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "H21": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "repeat",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.4544976
+      },
+      "H22": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "execution",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "H23": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.14983818
+      },
+      "H24": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "execution",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "H25": {
+        "M3": false,
+        "M4": true,
+        "M5": true,
+        "evidence": {
+          "198.51.100.25": {
+            "ids": [
+              "H25-1",
+              "H25-2",
+              "H25-3",
+              "H25-4",
+              "H25-5"
+            ],
+            "trigger": "rapid"
+          }
+        },
+        "family": "distributed",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.88948113
+      },
+      "H26": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "execution",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "H27": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "execution",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "H28": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "repeat",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.4544976
+      },
+      "H29": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "maintenance",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "H30": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "gateway",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.50740405
+      },
+      "H31": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "maintenance",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "H32": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "execution",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "H33": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.14983818
+      },
+      "H34": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.42341254
+      },
+      "H35": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "execution",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "H36": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "recovery",
+        "malicious": false,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.42341254
+      },
+      "H37": {
+        "M3": false,
+        "M4": true,
+        "M5": false,
+        "evidence": {},
+        "family": "gateway",
+        "malicious": false,
+        "queue": "watch",
+        "reason": "High model score without a confirmed burst",
+        "score": 0.80221151
+      },
+      "H38": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "execution",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "H39": {
+        "M3": false,
+        "M4": true,
+        "M5": false,
+        "evidence": {},
+        "family": "gateway",
+        "malicious": false,
+        "queue": "watch",
+        "reason": "High model score without a confirmed burst",
+        "score": 0.80221151
+      },
+      "H40": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "repeat",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99784956
+      },
+      "H41": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "execution",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.02555866
+      },
+      "H42": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "repeat",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.97368512
+      },
+      "H43": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "repeat",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99784956
+      },
+      "H44": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.05988469
+      },
+      "H45": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99992246
+      },
+      "H46": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "maintenance",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.02555866
+      },
+      "H47": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99320307
+      },
+      "H48": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99320307
+      },
+      "H49": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "repeat",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.99784956
+      },
+      "H50": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.05988469
+      },
+      "H51": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.42341254
+      },
+      "H52": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.89435529
+      },
+      "H53": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.05988469
+      },
+      "H54": {
+        "M3": false,
+        "M4": true,
+        "M5": true,
+        "evidence": {
+          "198.51.100.54": {
+            "ids": [
+              "H54-1",
+              "H54-2",
+              "H54-3",
+              "H54-4",
+              "H54-5"
+            ],
+            "trigger": "rapid"
+          }
+        },
+        "family": "distributed",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "Timed cross-account failures",
+        "score": 0.88948113
+      },
+      "H55": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.93959361
+      },
+      "H56": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "retry",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.05988469
+      },
+      "H57": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "distributed",
+        "malicious": true,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.50740405
+      },
+      "H58": {
+        "M3": true,
+        "M4": true,
+        "M5": true,
+        "evidence": {},
+        "family": "compromise",
+        "malicious": true,
+        "queue": "urgent",
+        "reason": "M3 rule retained",
+        "score": 0.89435529
+      },
+      "H59": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "gateway",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.50740405
+      },
+      "H60": {
+        "M3": false,
+        "M4": false,
+        "M5": false,
+        "evidence": {},
+        "family": "gateway",
+        "malicious": false,
+        "queue": "routine",
+        "reason": "No alert threshold met",
+        "score": 0.11647785
+      }
+    },
+    "watch": [
+      "H15",
+      "H37",
+      "H39"
+    ]
+  },
+  "variants": {
+    "V01": true,
+    "V02": true,
+    "V03": true,
+    "V04": true,
+    "V05": true,
+    "V06": true,
+    "V07": true,
+    "V08": true,
+    "V09": true,
+    "V10": true
+  }
+}

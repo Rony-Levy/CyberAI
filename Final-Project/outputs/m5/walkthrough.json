@@ -1,0 +1,432 @@
+{
+  "C58": {
+    "alert": true,
+    "baseline": {
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "event_count": 7,
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "mitre_techniques": [],
+      "mode": "baseline_prototype",
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ],
+      "risk_score": 0,
+      "severity": "Low",
+      "successful_logins": 0,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "abuse_confidence_score": 0,
+          "ip": "192.0.2.58",
+          "note": "Offline fixture score only. Unknown addresses contribute no points.",
+          "source": "simulated"
+        }
+      ]
+    },
+    "candidate_techniques": [
+      "T1110"
+    ],
+    "classification": "suspicious",
+    "containment_executed": false,
+    "mode": "offline",
+    "model_score": 0.80221151,
+    "model_source": "192.0.2.58",
+    "network_calls": 0,
+    "offline_m4_alert": true,
+    "queue": "urgent",
+    "reason": "Timed cross-account failures",
+    "recommendation": "Check session history and ownership before escalation.",
+    "reviewer_status": "pending",
+    "sources": [
+      {
+        "candidate_techniques": [
+          "T1110"
+        ],
+        "evidence_ids": {
+          "accounts": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7"
+          ],
+          "night_recovery": [],
+          "peak_pair": [
+            "e1"
+          ],
+          "peak_source": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7"
+          ],
+          "recovery_depth": []
+        },
+        "model_alert": true,
+        "model_score": 0.80221151,
+        "source_ip": "192.0.2.58"
+      }
+    ],
+    "timed_evidence": {
+      "192.0.2.58": {
+        "ids": [
+          "e1",
+          "e2",
+          "e3",
+          "e4",
+          "e5"
+        ],
+        "trigger": "rapid"
+      }
+    }
+  },
+  "H15": {
+    "alert": false,
+    "baseline": {
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "event_count": 8,
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "mitre_techniques": [],
+      "mode": "baseline_prototype",
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ],
+      "risk_score": 0,
+      "severity": "Low",
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "abuse_confidence_score": 0,
+          "ip": "198.51.100.115",
+          "note": "Offline fixture score only. Unknown addresses contribute no points.",
+          "source": "simulated"
+        },
+        {
+          "abuse_confidence_score": 0,
+          "ip": "198.51.100.15",
+          "note": "Offline fixture score only. Unknown addresses contribute no points.",
+          "source": "simulated"
+        }
+      ]
+    },
+    "candidate_techniques": [],
+    "classification": "benign",
+    "containment_executed": false,
+    "mode": "offline",
+    "model_score": 0.80221151,
+    "model_source": "198.51.100.15",
+    "network_calls": 0,
+    "offline_m4_alert": true,
+    "queue": "watch",
+    "reason": "High model score without a confirmed burst",
+    "recommendation": "Check for a shared gateway or slow attack in the next review.",
+    "reviewer_status": "pending",
+    "sources": [
+      {
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "accounts": [],
+          "night_recovery": [],
+          "peak_pair": [],
+          "peak_source": [],
+          "recovery_depth": []
+        },
+        "model_alert": false,
+        "model_score": 0.02555866,
+        "source_ip": "198.51.100.115"
+      },
+      {
+        "candidate_techniques": [
+          "T1110"
+        ],
+        "evidence_ids": {
+          "accounts": [
+            "H15-1",
+            "H15-2",
+            "H15-3",
+            "H15-4",
+            "H15-5",
+            "H15-6",
+            "H15-7"
+          ],
+          "night_recovery": [],
+          "peak_pair": [
+            "H15-1"
+          ],
+          "peak_source": [
+            "H15-1",
+            "H15-2",
+            "H15-3",
+            "H15-4",
+            "H15-5",
+            "H15-6",
+            "H15-7"
+          ],
+          "recovery_depth": []
+        },
+        "model_alert": true,
+        "model_score": 0.80221151,
+        "source_ip": "198.51.100.15"
+      }
+    ],
+    "timed_evidence": {}
+  },
+  "H37": {
+    "alert": false,
+    "baseline": {
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "event_count": 8,
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "mitre_techniques": [],
+      "mode": "baseline_prototype",
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ],
+      "risk_score": 0,
+      "severity": "Low",
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "abuse_confidence_score": 0,
+          "ip": "198.51.100.137",
+          "note": "Offline fixture score only. Unknown addresses contribute no points.",
+          "source": "simulated"
+        },
+        {
+          "abuse_confidence_score": 0,
+          "ip": "198.51.100.37",
+          "note": "Offline fixture score only. Unknown addresses contribute no points.",
+          "source": "simulated"
+        }
+      ]
+    },
+    "candidate_techniques": [],
+    "classification": "benign",
+    "containment_executed": false,
+    "mode": "offline",
+    "model_score": 0.80221151,
+    "model_source": "198.51.100.37",
+    "network_calls": 0,
+    "offline_m4_alert": true,
+    "queue": "watch",
+    "reason": "High model score without a confirmed burst",
+    "recommendation": "Check for a shared gateway or slow attack in the next review.",
+    "reviewer_status": "pending",
+    "sources": [
+      {
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "accounts": [],
+          "night_recovery": [],
+          "peak_pair": [],
+          "peak_source": [],
+          "recovery_depth": []
+        },
+        "model_alert": false,
+        "model_score": 0.02555866,
+        "source_ip": "198.51.100.137"
+      },
+      {
+        "candidate_techniques": [
+          "T1110"
+        ],
+        "evidence_ids": {
+          "accounts": [
+            "H37-1",
+            "H37-2",
+            "H37-3",
+            "H37-4",
+            "H37-5",
+            "H37-6",
+            "H37-7"
+          ],
+          "night_recovery": [],
+          "peak_pair": [
+            "H37-1"
+          ],
+          "peak_source": [
+            "H37-1",
+            "H37-2",
+            "H37-3",
+            "H37-4",
+            "H37-5",
+            "H37-6",
+            "H37-7"
+          ],
+          "recovery_depth": []
+        },
+        "model_alert": true,
+        "model_score": 0.80221151,
+        "source_ip": "198.51.100.37"
+      }
+    ],
+    "timed_evidence": {}
+  },
+  "critical": {
+    "alert": true,
+    "baseline": {
+      "autonomous_containment_executed": false,
+      "classification": "malicious",
+      "event_count": 5,
+      "evidence": [
+        "evt-003: repeated failed_login from 203.0.113.44 for svc_deploy",
+        "evt-004: off-hours successful_login after brute-force (2026-12-20T02:12:45Z)",
+        "evt-005: suspicious PowerShell command -> powershell.exe -EncodedCommand SQBuAHYAbwBrAGUALQBXAGUAYgBSAGUAcQB1AGUAcwB0AA=="
+      ],
+      "mitre_techniques": [
+        "T1059.001",
+        "T1078",
+        "T1110"
+      ],
+      "mode": "baseline_prototype",
+      "rationale": "Detected 3 MITRE technique(s) with max TI confidence 78; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "Review source IP and consider containment with analyst approval",
+        "Inspect session logs and assess whether a credential reset is warranted"
+      ],
+      "risk_score": 100,
+      "severity": "Critical",
+      "successful_logins": 1,
+      "suspicious_powershell_count": 1,
+      "threat_intelligence": [
+        {
+          "abuse_confidence_score": 78,
+          "ip": "203.0.113.44",
+          "note": "Offline fixture score only. Unknown addresses contribute no points.",
+          "source": "simulated"
+        }
+      ]
+    },
+    "candidate_techniques": [
+      "T1059.001",
+      "T1078",
+      "T1110"
+    ],
+    "classification": "malicious",
+    "containment_executed": false,
+    "mode": "offline",
+    "model_score": 0.93959361,
+    "model_source": "203.0.113.44",
+    "network_calls": 0,
+    "offline_m4_alert": true,
+    "queue": "urgent",
+    "reason": "M3 rule retained",
+    "recommendation": "Check session history and ownership before escalation.",
+    "reviewer_status": "pending",
+    "sources": [
+      {
+        "candidate_techniques": [
+          "T1110",
+          "T1078"
+        ],
+        "evidence_ids": {
+          "accounts": [
+            "evt-001"
+          ],
+          "night_recovery": [
+            "evt-001",
+            "evt-002",
+            "evt-003",
+            "evt-004"
+          ],
+          "peak_pair": [
+            "evt-001",
+            "evt-002",
+            "evt-003"
+          ],
+          "peak_source": [
+            "evt-001",
+            "evt-002",
+            "evt-003"
+          ],
+          "recovery_depth": [
+            "evt-001",
+            "evt-002",
+            "evt-003",
+            "evt-004"
+          ]
+        },
+        "model_alert": true,
+        "model_score": 0.93959361,
+        "source_ip": "203.0.113.44"
+      }
+    ],
+    "timed_evidence": {}
+  },
+  "routine": {
+    "alert": false,
+    "baseline": {
+      "autonomous_containment_executed": false,
+      "classification": "benign",
+      "event_count": 2,
+      "evidence": [
+        "No high-risk correlation rules triggered in baseline checks."
+      ],
+      "mitre_techniques": [],
+      "mode": "baseline_prototype",
+      "rationale": "Detected 0 MITRE technique(s) with max TI confidence 0; final remediation requires human-in-the-loop review.",
+      "recommended_actions": [
+        "No containment required; log for routine baseline monitoring"
+      ],
+      "risk_score": 0,
+      "severity": "Low",
+      "successful_logins": 1,
+      "suspicious_powershell_count": 0,
+      "threat_intelligence": [
+        {
+          "abuse_confidence_score": 0,
+          "ip": "203.0.113.22",
+          "note": "Offline fixture score only. Unknown addresses contribute no points.",
+          "source": "simulated"
+        }
+      ]
+    },
+    "candidate_techniques": [],
+    "classification": "benign",
+    "containment_executed": false,
+    "mode": "offline",
+    "model_score": 0.02555866,
+    "model_source": "203.0.113.22",
+    "network_calls": 0,
+    "offline_m4_alert": false,
+    "queue": "routine",
+    "reason": "No alert threshold met",
+    "recommendation": "Retain for routine monitoring.",
+    "reviewer_status": "pending",
+    "sources": [
+      {
+        "candidate_techniques": [],
+        "evidence_ids": {
+          "accounts": [],
+          "night_recovery": [],
+          "peak_pair": [],
+          "peak_source": [],
+          "recovery_depth": []
+        },
+        "model_alert": false,
+        "model_score": 0.02555866,
+        "source_ip": "203.0.113.22"
+      }
+    ],
+    "timed_evidence": {}
+  }
+}
